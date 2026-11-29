@@ -147,5 +147,71 @@
     "format": "carousel-steps",
     "cta": "save + send to friend",
     "instagram_media_id": "18125399495064954"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "reel-1",
+    "type": "reel",
+    "keyword": "career affirmations",
+    "folder": "daily/2026-11-29/reel-1",
+    "posted_at_utc": "2026-11-29T02:46Z",
+    "hook": "\"I am successful\" won't get you through Monday's interview.",
+    "format": "story-voice (Pexels + Kokoro af_heart)",
+    "duration_s": 42.8,
+    "cta": "write your line down tonight (day, time, one action, one number)",
+    "instagram_media_id": "18119239124157416",
+    "instagram_url": "https://www.instagram.com/reel/DgTyJFUMtIU/",
+    "youtube_id": "22AUH2sh4wQ",
+    "youtube_url": "https://www.youtube.com/shorts/22AUH2sh4wQ",
+    "clips": [
+      {
+        "id": 7644024,
+        "url": "https://www.pexels.com/video/woman-on-a-job-interview-7644024/",
+        "by": "MART  PRODUCTION",
+        "query": "young woman nervous waiting for job interview"
+      },
+      {
+        "id": 7986737,
+        "url": "https://www.pexels.com/video/woman-using-smartphone-7986737/",
+        "by": "SHVETS production",
+        "query": "woman lying in bed looking at phone at night"
+      },
+      {
+        "id": 5439077,
+        "url": "https://www.pexels.com/video/man-reading-an-applicant-s-resume-5439077/",
+        "by": "Tima Miroshnichenko",
+        "query": "man reading resume papers at desk"
+      },
+      {
+        "id": 6563972,
+        "url": "https://www.pexels.com/video/woman-sitting-by-the-glass-window-holding-a-disposable-coffee-cup-6563972/",
+        "by": "Mikhail Nilov",
+        "query": "woman thinking looking out window"
+      },
+      {
+        "id": 39425781,
+        "url": "https://www.pexels.com/video/cozy-evening-writing-scene-with-laptop-39425781/",
+        "by": "Sergei Starostin",
+        "query": "hand writing in notebook at desk"
+      },
+      {
+        "id": 7326751,
+        "url": "https://www.pexels.com/video/a-man-looking-at-himself-in-the-mirror-7326751/",
+        "by": "PNW Production",
+        "query": "man looking at reflection in bathroom mirror"
+      },
+      {
+        "id": 15689201,
+        "url": "https://www.pexels.com/video/close-up-view-of-a-person-using-a-smartphone-15689201/",
+        "by": "Ali  Alcántara",
+        "query": "person typing on smartphone close up"
+      },
+      {
+        "id": 6533038,
+        "url": "https://www.pexels.com/video/elegant-woman-posing-with-briefcase-6533038/",
+        "by": "cottonbro studio",
+        "query": "confident woman walking into office building"
+      }
+    ]
   }
 ]
