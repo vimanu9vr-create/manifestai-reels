@@ -1,0 +1,37 @@
+{
+ "name": "ManifestAI_2026-11-29_reel-1",
+ "hook": {
+  "text": "\"I am successful\" won't get you through Monday's interview.",
+  "query": "young woman nervous waiting for job interview"
+ },
+ "beats": [
+  {
+   "text": "You've said your career affirmations every night this week. Monday still feels like a coin toss.",
+   "query": "woman lying in bed looking at phone at night"
+  },
+  {
+   "text": "The problem: \"I am successful\" never mentions the role, the panel, or the question you keep fumbling.",
+   "query": "man reading resume papers at desk"
+  },
+  {
+   "text": "Your brain can't rehearse a sentence that has no scene in it.",
+   "query": "woman thinking looking out window"
+  },
+  {
+   "text": "Try this: \"Monday, 11 AM. I answer the salary question calmly. I ask for 18 lakh.\"",
+   "query": "hand writing in notebook at desk"
+  },
+  {
+   "text": "Now it's a plan you can practise in the mirror tonight. Two minutes, out loud.",
+   "query": "man looking at reflection in bathroom mirror"
+  },
+  {
+   "text": "ManifestAI writes lines like this from one sentence you type about your goal.",
+   "query": "person typing on smartphone close up"
+  },
+  {
+   "text": "Write it down tonight: day, time, one action, one number. Then say it before your next interview.",
+   "query": "confident woman walking into office building"
+  }
+ ]
+}
