@@ -1,3 +1,5 @@
 _build/
 *.wav
 models/
+_build_toon/
+__pycache__/
