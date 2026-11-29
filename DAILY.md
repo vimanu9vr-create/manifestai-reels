@@ -86,7 +86,7 @@ If QC fails twice, do NOT post — report instead.
    If it returns "Video is still processing", wait 3 min, then check "New Media" — only retry if today's post is NOT there (no duplicates).
 3. YouTube: Zapier `youtube_upload_video`, privacy_status public, made_for_kids false, notify_subscribers true, tags, default_language en.
 4. Append to `log.json` (date, slot, keyword, type, folder, hook, format `"cartoon (build_toon + Kokoro af_heart)"`, cta, duration,
-   instagram_media_id, youtube_id, `scenes` = the scene of each shot in order, `clips: []`) and push.
+   instagram_media_id, youtube_id, `scenes` = the scene of each shot in order, `outfits` = the outfit of each shot, `clips: []`) and push.
 
 ## 5b. Carousel slot (instead of steps 4–5)
 Write `daily/YYYY-MM-DD/carousel/carousel.json` (see header of `tools/build_carousel.py`): slide 1 = hook (≤8 words),

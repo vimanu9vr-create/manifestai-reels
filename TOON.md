@@ -26,7 +26,8 @@ so `hook_check.py script` and `seo_check.py` work exactly as before.
 ## Vocabulary
 | field | values |
 |---|---|
-| `scene` | `path` (outdoor dusk forest path) · `desk` (study desk, desk in front of her) · `room_night` (bedroom at night, fairy lights) · `room_morning` (sunny room, yoga mat) · `office` (interview / career, city window, table in front) · `balcony` (night city skyline, money / home dreams) · `phone` (app close-up, she waves from the corner) |
+| `scene` | `path` (outdoor dusk forest path: journeys, quitting, reflection) · `desk` (study desk: studying, writing, planning) · `room_night` (bedroom at night: skipping, overthinking, sleep) · `room_morning` (sunny room + yoga mat: routines, breathing, fresh start) · `office` (interview, salary, boss, career) · `balcony` (night city skyline: money, own home, big dreams) · `mirror` (bathroom mirror + sticky notes: mirror affirmations, self-talk, confidence) · `classroom` (chalkboard "EXAM 9 AM": exams, results, students) · `kitchen` (Indian home kitchen: family, parents, everyday life) · `cafe` (friends, dating, love, comparison, weekend) · `street` (city street + auto-rickshaw: commute, Mumbai/Bengaluru hustle, job hunt) · `park` (morning park + bench: walks, health, slow reflection) · `terrace` (sunset rooftop, water tank, clothes line: evening thoughts, family, goals for the year) · `phone` (app close-up, she waves from the corner) |
+| `outfit` | `kurta_teal` · `kurta_mustard` · `kurta_maroon` · `office` (blazer, trousers, glasses) · `casual` (tee + jeans) · `student` (hoodie + jeans, glasses) · `pajamas` · `yoga` · `saree` · `festive` (lehenga). Set a reel-level `"outfit"` and override per shot with `"outfit"` when the story moves. Or a dict to recolour: `{"preset": "casual", "c1": [0.3, 0.6, 0.9], "hair": "open", "glasses": true}` (hair: bun · ponytail · braid · open) |
 | `mood` | `happy` · `sad` · `tired` · `calm` (eyes closed) · `think` · `determined` · `surprised`; a list `[a, b]` switches halfway through the line |
 | `pose` | `down` · `hold` (holds a notebook if a `notebook` prop is set) · `wave` · `phone` (small phone in hand) · `namaste` · `think` (hand on chin) |
 
@@ -43,6 +44,12 @@ Props (`props` list; x/y are optional pixel positions in the 1080×1920 frame):
 - `comment` — speech bubble with `text` (e.g. `"DAY ?"`, `"YOUR LINE?"`), for the last CTA beat
 
 ## Rules
+- **Scene and outfit follow the script.** Dress her for where she is and what's happening: interview/salary → `office` in
+  `office`; exam → `student` in `classroom`/`desk`; night, skipping, sleep → `pajamas` in `room_night`; breathing / morning
+  routine → `yoga` in `room_morning`/`park`; family, parents, functions → `saree`/kurta in `kitchen`/`terrace`;
+  Diwali/wedding/new year → `festive`; friends, love, weekend → `casual` in `cafe`/`street`.
+  Change outfit only when the scene or the moment changes (same place = same clothes), at most 3 outfits per reel.
+- Don't reuse yesterday's reel-level outfit or the other reel of the day's (check log.json `outfits`).
 - Every shot must ACT OUT its line: the scene, mood and prop should show what is being said, readable with the sound off.
 - Use at least 4 different scenes per reel. Don't open on the same scene as the other reel of the day (check log.json `scenes`).
 - Don't put two big props in one shot (thought + icons, say). They overlap the title or her head.

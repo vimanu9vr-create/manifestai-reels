@@ -2,21 +2,175 @@
  "name": "ManifestAI_toon_sample_day4",
  "title": "YOU QUIT ON\nDAY 4",
  "shots": [
-  {"text": "You never quit on day 1. You quit on day 4, again.", "scene": "path", "mood": ["happy", "tired"], "pose": "down",
-   "props": [{"type": "calendar", "text": ["DAY 1", "DAY 4"], "switch": 0.5, "x": 900, "y": 560}], "emph": ["quit"]},
-  {"text": "Day 1 of your 21 day challenge felt electric. By day 4, the same affirmations feel like homework.", "scene": "desk",
-   "mood": ["happy", "tired"], "pose": "hold", "props": [{"type": "notebook"}, {"type": "sparkles"}], "emph": ["electric", "homework"]},
-  {"text": "So you skip one night. Then two. Then you promise yourself you'll restart on Monday.", "scene": "room_night",
-   "mood": "sad", "pose": "phone", "props": [{"type": "crossdays", "y": 330}, {"type": "zzz", "x": 250, "y": 1050}], "emph": ["skip", "Monday"]},
-  {"text": "But it wasn't laziness. Day 4 is when a borrowed sentence stops meaning anything to you.", "scene": "path",
-   "mood": "think", "pose": "think", "props": [{"type": "thought", "text": "I AM\nABUNDANT", "faded": true, "x": 800, "y": 300}], "emph": ["laziness", "borrowed"]},
-  {"text": "Lines about your own goal last longer. Your exam, your savings target in ₹, your next salary.", "scene": "desk",
-   "mood": "determined", "pose": "down", "props": [{"type": "icons", "items": ["book", "rupee", "briefcase"], "y": 330}], "emph": ["own", "goal"]},
-  {"text": "And keep day 4 tiny: breathe, read your line once, do one small action. Five minutes.", "scene": "room_morning",
-   "mood": "calm", "pose": "namaste", "props": [{"type": "rings"}], "emph": ["tiny", "breathe", "five", "minutes"]},
-  {"text": "ManifestAI writes those lines from one sentence you type, and tracks your streak for 21 days.", "scene": "phone",
-   "mood": "happy", "pose": "wave", "props": [{"type": "phone_ui", "lines": ["I finish one chapter", "of exam prep by", "9 PM tonight."], "streak": 4}], "emph": ["ManifestAI", "streak"]},
-  {"text": "Comment the day you usually quit. I'll tell you what to change on that day.", "scene": "path",
-   "mood": "happy", "pose": "wave", "props": [{"type": "comment", "text": "DAY ?", "x": 760, "y": 470}], "emph": ["comment"]}
- ]
+  {
+   "text": "You never quit on day 1. You quit on day 4, again.",
+   "scene": "street",
+   "mood": [
+    "happy",
+    "tired"
+   ],
+   "pose": "down",
+   "props": [
+    {
+     "type": "calendar",
+     "text": [
+      "DAY 1",
+      "DAY 4"
+     ],
+     "switch": 0.5,
+     "x": 880,
+     "y": 520
+    }
+   ],
+   "emph": [
+    "quit"
+   ],
+   "outfit": "casual"
+  },
+  {
+   "text": "Day 1 of your 21 day challenge felt electric. By day 4, the same affirmations feel like homework.",
+   "scene": "desk",
+   "mood": [
+    "happy",
+    "tired"
+   ],
+   "pose": "hold",
+   "props": [
+    {
+     "type": "notebook"
+    },
+    {
+     "type": "sparkles"
+    }
+   ],
+   "emph": [
+    "electric",
+    "homework"
+   ],
+   "outfit": "student"
+  },
+  {
+   "text": "So you skip one night. Then two. Then you promise yourself you'll restart on Monday.",
+   "scene": "room_night",
+   "mood": "sad",
+   "pose": "phone",
+   "props": [
+    {
+     "type": "crossdays",
+     "y": 330
+    },
+    {
+     "type": "zzz",
+     "x": 250,
+     "y": 1050
+    }
+   ],
+   "emph": [
+    "skip",
+    "Monday"
+   ],
+   "outfit": "pajamas"
+  },
+  {
+   "text": "But it wasn't laziness. Day 4 is when a borrowed sentence stops meaning anything to you.",
+   "scene": "mirror",
+   "mood": "think",
+   "pose": "think",
+   "props": [
+    {
+     "type": "thought",
+     "text": "I AM\nABUNDANT",
+     "faded": true,
+     "x": 820,
+     "y": 320
+    }
+   ],
+   "emph": [
+    "laziness",
+    "borrowed"
+   ],
+   "outfit": "kurta_mustard"
+  },
+  {
+   "text": "Lines about your own goal last longer. Your exam, your savings target in ₹, your next salary.",
+   "scene": "classroom",
+   "mood": "determined",
+   "pose": "down",
+   "props": [
+    {
+     "type": "icons",
+     "items": [
+      "book",
+      "rupee",
+      "briefcase"
+     ],
+     "y": 330
+    }
+   ],
+   "emph": [
+    "own",
+    "goal"
+   ],
+   "outfit": "student"
+  },
+  {
+   "text": "And keep day 4 tiny: breathe, read your line once, do one small action. Five minutes.",
+   "scene": "room_morning",
+   "mood": "calm",
+   "pose": "namaste",
+   "props": [
+    {
+     "type": "rings"
+    }
+   ],
+   "emph": [
+    "tiny",
+    "breathe",
+    "five",
+    "minutes"
+   ],
+   "outfit": "yoga"
+  },
+  {
+   "text": "ManifestAI writes those lines from one sentence you type, and tracks your streak for 21 days.",
+   "scene": "phone",
+   "mood": "happy",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "phone_ui",
+     "lines": [
+      "I finish one chapter",
+      "of exam prep by",
+      "9 PM tonight."
+     ],
+     "streak": 4
+    }
+   ],
+   "emph": [
+    "ManifestAI",
+    "streak"
+   ],
+   "outfit": "casual"
+  },
+  {
+   "text": "Comment the day you usually quit. I'll tell you what to change on that day.",
+   "scene": "terrace",
+   "mood": "happy",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "comment",
+     "text": "DAY ?",
+     "x": 760,
+     "y": 470
+    }
+   ],
+   "emph": [
+    "comment"
+   ],
+   "outfit": "kurta_teal"
+  }
+ ],
+ "outfit": "casual"
 }

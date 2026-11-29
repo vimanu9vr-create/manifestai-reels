@@ -262,7 +262,149 @@ def scene_balcony(rnd):
         x = -60 + k * 125; glow(c, x, 1320, 50, (1, .75, .3), .6); c.arc(x, 1320, 10, 0, TAU); rgb(c, (1, .85, .4)); c.fill()
     return dict(back=[(far, .4)], front=[(front, 1.0)], char=(560, 1700, 1.15), cap_y=1200)
 
-SCENES = dict(office=scene_office, balcony=scene_balcony, path=scene_path, room_night=scene_room_night, desk=scene_desk, room_morning=scene_room_morning, phone=scene_phone)
+def scene_mirror(rnd):
+    far, c = surf()
+    vgrad(c, 0, H, [(0, (0.80, 0.93, 0.92)), (1, (0.66, 0.84, 0.84))])
+    for x in range(-160, W + 160, 90): c.move_to(x, 0); c.line_to(x, 1350)
+    for y in range(0, 1350, 90): c.move_to(-160, y); c.line_to(W + 160, y)
+    rgb(c, (1, 1, 1), .45); c.set_line_width(4); c.stroke()
+    ell(c, 230, 620, 240, 330); fs(c, (0.86, 0.95, 1.0), 14, out=(0.85, 0.62, 0.30))     # mirror
+    for k in range(3): c.move_to(110 + k * 45, 430); c.line_to(200 + k * 45, 330); rgb(c, (1, 1, 1), .8); c.set_line_width(10); c.stroke()
+    for k, (dx, dy) in enumerate([(-80, 560), (60, 640), (-40, 760)]):                   # sticky notes
+        c.save(); c.translate(230 + dx, dy); c.rotate((k - 1) * 0.12); rr(c, -55, -50, 110, 100, 6); fs(c, [(1, .9, .4), (1, .7, .75), (.7, .95, .7)][k], 4)
+        for j in range(3): c.move_to(-35, -20 + j * 20); c.line_to(35, -20 + j * 20)
+        rgb(c, OUT, .5); c.set_line_width(4); c.stroke(); c.restore()
+    for k in range(6): c.arc(900 + (k % 3) * 60, 330 + (k // 3) * 60, 22, 0, TAU); glow(c, 900 + (k % 3) * 60, 330 + (k // 3) * 60, 60, (1, .95, .7), .5)
+    front, c = surf()
+    rr(c, -160, 1330, 620, 70, 14); fs(c, (0.98, 0.98, 1.0), 7)                          # basin counter (left)
+    vgrad(c, 1400, H, [(0, (0.62, 0.78, 0.80)), (1, (0.50, 0.66, 0.70))], x1=460)
+    rr(c, 250, 1250, 60, 85, 10); fs(c, (0.6, 0.8, 1.0), 5)
+    for k in range(2): c.move_to(265 + k * 22, 1250); c.line_to(258 + k * 30, 1190); rgb(c, [(.95, .4, .5), (.3, .6, .9)][k]); c.set_line_width(9); c.stroke()
+    return dict(back=[(far, .35)], front=[(front, 1.0)], char=(660, 1720, 1.15), cap_y=1230)
+
+def scene_classroom(rnd):
+    far, c = surf()
+    vgrad(c, 0, H, [(0, (0.98, 0.93, 0.80)), (1, (0.92, 0.82, 0.66))])
+    rr(c, 60, 260, 960, 520, 16); fs(c, (0.20, 0.40, 0.32), 14, out=(0.55, 0.36, 0.20))   # chalkboard
+    for txt, x, y, sz in (("a² + b² = c²", 330, 380, 56), ("EXAM", 760, 360, 64), ("9 AM", 760, 440, 56)):
+        text(c, txt, x, y, sz, (0.95, 0.97, 0.92), font=UI_FONT)
+    c.move_to(140, 560); c.curve_to(260, 470, 380, 650, 520, 560); rgb(c, (1, 1, .9), .8); c.set_line_width(5); c.stroke()
+    c.arc(900, 140, 70, 0, TAU); fs(c, (1, 1, 1), 8)
+    front, c = surf()
+    for row, (y, sc) in enumerate(((1430, 1.0),)):
+        for k in range(-1, 3):
+            x = k * 520 - 60
+            rr(c, x, y, 460, 60, 10); fs(c, (0.80, 0.58, 0.36), 7)
+            c.rectangle(x + 30, y + 60, 26, 500); fs(c, (0.40, 0.40, 0.45), 5); c.rectangle(x + 404, y + 60, 26, 500); fs(c, (0.40, 0.40, 0.45), 5)
+    rr(c, 660, 1380, 230, 56, 6); fs(c, (1, 1, 1), 5); c.move_to(690, 1395); c.line_to(860, 1395); c.move_to(690, 1415); c.line_to(820, 1415); rgb(c, (0.5, 0.6, 0.85)); c.set_line_width(4); c.stroke()
+    return dict(back=[(far, .35)], front=[(front, 1.0)], char=(540, 1790, 1.18), cap_y=1220)
+
+def scene_kitchen(rnd):
+    far, c = surf()
+    vgrad(c, 0, H, [(0, (1.0, 0.94, 0.86)), (1, (0.96, 0.86, 0.74))])
+    for k in range(-1, 6): rr(c, k * 230 - 60, 120, 210, 300, 14); fs(c, (0.95, 0.62, 0.40), 6); c.arc(k * 230 + 120, 380, 10, 0, TAU); fs(c, (0.9, 0.8, 0.5), 3)
+    for x in range(-160, W + 160, 70):
+        for y in range(560, 1080, 70): rr(c, x + 3, y + 3, 64, 64, 6); rgb(c, (0.70, 0.86, 0.90) if (x // 70 + y // 70) % 2 else (0.96, 0.97, 0.97)); c.fill()
+    rr(c, 700, 600, 260, 260, 14); fs(c, (0.70, 0.88, 1.0), 10, out=(1, 1, 1)); c.arc(780, 690, 40, 0, TAU); rgb(c, (1, .9, .5)); c.fill()
+    front, c = surf()
+    rr(c, -160, 1300, W + 320, 60, 8); fs(c, (0.45, 0.40, 0.42), 7)                          # granite counter
+    vgrad(c, 1360, H, [(0, (0.93, 0.68, 0.44)), (1, (0.80, 0.55, 0.34))])
+    for k in range(-1, 6): rr(c, k * 230 - 50, 1400, 200, 420, 12); fs(c, (0.95, 0.70, 0.48), 5)
+    rr(c, 60, 1180, 150, 120, 30); fs(c, (0.82, 0.84, 0.88), 6); rr(c, 95, 1150, 80, 34, 12); fs(c, (0.25, 0.25, 0.3), 5)   # pressure cooker
+    c.rectangle(130, 1110, 12, 44); fs(c, (0.25, 0.25, 0.3), 3)
+    for k in range(3): ell(c, 860 + k * 70, 1280, 34, 18); fs(c, (0.85, 0.87, 0.92), 5)        # steel katoris
+    return dict(back=[(far, .35)], front=[(front, 1.0)], char=(560, 1720, 1.15), cap_y=1200)
+
+def scene_cafe(rnd):
+    far, c = surf()
+    vgrad(c, 0, H, [(0, (0.52, 0.34, 0.26)), (1, (0.40, 0.25, 0.20))])
+    for x in range(-160, W + 160, 60): c.move_to(x, 0); c.line_to(x, H)
+    rgb(c, (0, 0, 0), .08); c.set_line_width(20); c.stroke()
+    rr(c, 600, 260, 380, 440, 16); fs(c, (0.15, 0.17, 0.16), 12, out=(0.70, 0.50, 0.30))        # menu board
+    text(c, "MENU", 790, 330, 56, (1, 1, 1))
+    for k, ln in enumerate(("Chai", "Cold coffee", "Maggi", "Sandwich")):
+        text(c, ln, 640, 410 + k * 66, 38, (0.95, 0.92, 0.85), font=UI_FONT, align="l")
+    for x in (180, 470, 900):
+        c.move_to(x, 0); c.line_to(x, 150); rgb(c, OUT); c.set_line_width(4); c.stroke()
+        glow(c, x, 190, 200, (1, .85, .5), .45); c.move_to(x - 60, 200); c.line_to(x + 60, 200); c.line_to(x + 30, 150); c.line_to(x - 30, 150); c.close_path(); fs(c, (0.20, 0.45, 0.40), 5)
+    rr(c, -100, 820, 220, 260, 16); fs(c, (0.30, 0.55, 0.35), 0)
+    front, c = surf()
+    ell(c, 540, 1420, 620, 90); fs(c, (0.78, 0.55, 0.36), 8)                                  # round table
+    vgrad(c, 1500, H, [(0, (0.30, 0.20, 0.16)), (1, (0.22, 0.14, 0.12))])
+    for k, x in enumerate((300, 760)):
+        rr(c, x - 45, 1300, 90, 100, 16); fs(c, [(1, 1, 1), (0.95, 0.85, 0.65)][k], 6)
+        for j in range(2): c.move_to(x - 15 + j * 25, 1285); c.curve_to(x - 30 + j * 25, 1250, x + j * 25, 1230, x - 15 + j * 25, 1195)
+        rgb(c, (1, 1, 1), .6); c.set_line_width(5); c.stroke()
+    return dict(back=[(far, .35)], front=[(front, 1.0)], char=(540, 1720, 1.15), cap_y=1200)
+
+def scene_street(rnd):
+    far, c = surf()
+    vgrad(c, 0, 900, [(0, (0.55, 0.80, 0.98)), (1, (0.90, 0.95, 1.0))])
+    for _ in range(5): ell(c, rnd.uniform(-100, 1150), rnd.uniform(100, 380), rnd.uniform(80, 140), 34); rgb(c, (1, 1, 1), .9); c.fill()
+    x = -160
+    while x < W + 160:                                                                       # colourful buildings
+        w = rnd.uniform(170, 260); h = rnd.uniform(420, 720); col = rnd.choice([(0.98, 0.75, 0.50), (0.75, 0.85, 0.65), (0.95, 0.62, 0.62), (0.70, 0.75, 0.95), (0.98, 0.90, 0.55)])
+        c.rectangle(x, 1150 - h, w, h); fs(c, col, 6)
+        for wy in range(int(1180 - h), 1080, 110):
+            for wx in range(int(x + 25), int(x + w - 50), 70): rr(c, wx, wy, 44, 60, 6); fs(c, (0.55, 0.75, 0.92), 4)
+        rr(c, x + 15, 1150 - h + 30, w - 30, 0, 0)
+        x += w + 6
+    near, c = surf()
+    c.rectangle(-160, 1150, W + 320, 330); fs(c, (0.78, 0.76, 0.74), 0)                          # footpath
+    for x in range(-160, W + 160, 120): c.move_to(x, 1150); c.line_to(x - 40, 1480)
+    rgb(c, OUT, .15); c.set_line_width(4); c.stroke()
+    c.rectangle(-160, 1480, W + 320, 30); fs(c, (0.95, 0.85, 0.30), 0)
+    vgrad(c, 1510, H, [(0, (0.36, 0.36, 0.40)), (1, (0.28, 0.28, 0.32))])
+    for x in range(-100, W + 160, 260): c.rectangle(x, 1700, 140, 18); rgb(c, (1, 1, 1), .8); c.fill()
+    ax, ay = 870, 1560                                                                       # auto-rickshaw
+    c.move_to(ax - 150, ay); c.line_to(ax - 150, ay - 210); c.curve_to(ax - 120, ay - 280, ax + 60, ay - 290, ax + 140, ay - 200); c.line_to(ax + 180, ay); c.close_path(); fs(c, (0.98, 0.82, 0.20), 7)
+    c.move_to(ax - 150, ay - 200); c.curve_to(ax - 110, ay - 300, ax + 80, ay - 300, ax + 140, ay - 200); c.line_to(ax + 140, ay - 230); c.curve_to(ax + 60, ay - 320, ax - 120, ay - 320, ax - 150, ay - 230); c.close_path(); fs(c, (0.15, 0.15, 0.18), 6)
+    c.rectangle(ax - 150, ay - 80, 330, 80); fs(c, (0.20, 0.55, 0.30), 6)
+    for wx in (ax - 100, ax + 130): c.arc(wx, ay + 10, 45, 0, TAU); fs(c, (0.15, 0.15, 0.18), 6); c.arc(wx, ay + 10, 16, 0, TAU); fs(c, (0.75, 0.75, 0.78), 3)
+    return dict(back=[(far, .35), (near, 1.0)], front=[], char=(380, 1480, 1.08), cap_y=1180)
+
+def scene_park(rnd):
+    far, c = surf()
+    vgrad(c, 0, 1050, [(0, (0.60, 0.82, 0.98)), (1, (0.92, 0.96, 0.90))])
+    glow(c, 860, 260, 220, (1, .95, .6), .7); c.arc(860, 260, 70, 0, TAU); rgb(c, (1, .9, .45)); c.fill()
+    for k in range(9):
+        x = -120 + k * 150 + rnd.uniform(-30, 30)
+        tree(c, x, 1060, rnd.uniform(720, 820), rnd.uniform(120, 160), rnd.choice([(0.33, 0.66, 0.30), (0.20, 0.55, 0.30), (0.45, 0.72, 0.35)]), rnd)
+    near, c = surf()
+    vgrad(c, 1040, H, [(0, (0.50, 0.80, 0.38)), (1, (0.32, 0.62, 0.26))])
+    c.move_to(-160, 1250); c.curve_to(300, 1180, 700, 1320, W + 160, 1240); c.line_to(W + 160, 1420); c.curve_to(700, 1500, 300, 1360, -160, 1430); c.close_path(); fs(c, (0.86, 0.78, 0.62), 0)
+    rr(c, 640, 1060, 360, 30, 8); fs(c, (0.70, 0.42, 0.25), 5); rr(c, 640, 1110, 360, 30, 8); fs(c, (0.70, 0.42, 0.25), 5)   # bench
+    for bx in (670, 950): c.rectangle(bx, 1140, 20, 80); fs(c, (0.30, 0.30, 0.34), 4)
+    c.rectangle(130, 900, 18, 330); fs(c, (0.25, 0.25, 0.3), 4); glow(c, 139, 890, 60, (1, .95, .7), .5); c.arc(139, 890, 26, 0, TAU); fs(c, (1, .97, .8), 5)
+    for _ in range(30):
+        x, y = rnd.uniform(-150, W + 150), rnd.uniform(1450, H)
+        c.arc(x, y, 9, 0, TAU); fs(c, rnd.choice([(1, .45, .55), (1, .9, .3), (1, 1, 1), (.7, .6, 1)]), 3)
+    return dict(back=[(far, .35), (near, 1.0)], front=[], char=(520, 1640, 1.12), cap_y=1250)
+
+def scene_terrace(rnd):
+    far, c = surf()
+    vgrad(c, 0, 1100, [(0, (0.45, 0.30, 0.62)), (0.5, (0.98, 0.55, 0.40)), (1, (1.0, 0.80, 0.50))])
+    glow(c, 300, 900, 260, (1, .85, .55), .8); c.arc(300, 900, 95, 0, TAU); rgb(c, (1, .82, .45)); c.fill()
+    x = -160
+    while x < W + 160:
+        w = rnd.uniform(90, 170); h = rnd.uniform(120, 330)
+        c.rectangle(x, 1100 - h, w, h + 50); rgb(c, (0.36, 0.24, 0.40)); c.fill(); x += w + 4
+    near, c = surf()
+    vgrad(c, 1100, H, [(0, (0.82, 0.62, 0.52)), (1, (0.70, 0.50, 0.42))])
+    c.move_to(-160, 1000); c.line_to(W + 160, 1000); rgb(c, OUT); c.set_line_width(4); c.stroke()            # clothesline
+    for k, col in enumerate([(0.9, 0.3, 0.35), (0.3, 0.6, 0.9), (0.98, 0.8, 0.3), (0.5, 0.8, 0.5)]):
+        x = -60 + k * 180; c.move_to(x, 1000); c.line_to(x + 110, 1000); c.line_to(x + 100, 1140); c.line_to(x + 10, 1140); c.close_path(); fs(c, col, 5)
+    rr(c, 830, 850, 230, 280, 30); fs(c, (0.15, 0.15, 0.17), 6)                                    # black water tank
+    for k in range(4): c.move_to(840, 900 + k * 60); c.line_to(1050, 900 + k * 60)
+    rgb(c, (0.3, 0.3, 0.33)); c.set_line_width(5); c.stroke()
+    front, c = surf()
+    c.rectangle(-160, 1560, W + 320, 360); fs(c, (0.93, 0.85, 0.75), 7)                             # parapet wall
+    for x in range(-160, W + 160, 140): c.move_to(x, 1560); c.line_to(x, H)
+    rgb(c, OUT, .2); c.set_line_width(4); c.stroke()
+    for x in (80, 980): rr(c, x - 50, 1470, 100, 90, 14); fs(c, (0.85, 0.45, 0.30), 5); ell(c, x, 1450, 70, 40); fs(c, (0.30, 0.62, 0.30), 5)
+    return dict(back=[(far, .3), (near, 1.0)], front=[(front, 1.0)], char=(560, 1760, 1.15), cap_y=1220)
+
+SCENES = dict(mirror=scene_mirror, classroom=scene_classroom, kitchen=scene_kitchen, cafe=scene_cafe, street=scene_street, park=scene_park, terrace=scene_terrace, office=scene_office, balcony=scene_balcony, path=scene_path, room_night=scene_room_night, desk=scene_desk, room_morning=scene_room_morning, phone=scene_phone)
 
 # ---------------------------------------------------------------- character ("Asha", original)
 SKIN, SKIN_D = (0.80, 0.55, 0.38), (0.68, 0.44, 0.29)
@@ -286,32 +428,146 @@ def arm_pts(pose, side, t):
     if pose == "think" and side > 0: return sh, (128, -380), (52, -545)
     return sh, (112 * side + sway * .3, -330), (118 * side + sway, -215)
 
-def draw_char(c, x, y, s, t, mood, mouth, blink, pose, held=None):
+# outfits: preset name, or a dict {"preset": ..., any field below to override}
+#  top: kurta | blazer | tee | hoodie | pajama | tank | saree | lehenga
+#  bottom: leggings | trousers | jeans | pajama | skirt (saree/lehenga draw their own skirt)
+#  sleeve: 3q | full | short | none ; hair: bun | ponytail | braid | open ; glasses: bool ; dupatta: colour or None
+OUTFITS = {
+    "kurta_teal":    dict(top="kurta", c1=KURTA, trim=KBORD, c3=(0.85, 0.25, 0.30), dupatta=DUP, bottom="leggings", c2=LEG, sleeve="3q", hair="bun", shoes=(0.55, 0.30, 0.18)),
+    "kurta_mustard": dict(top="kurta", c1=(0.96, 0.72, 0.20), trim=(0.62, 0.15, 0.25), c3=(0.62, 0.15, 0.25), dupatta=(0.55, 0.20, 0.50), bottom="leggings", c2=(0.98, 0.95, 0.88), sleeve="3q", hair="braid", shoes=(0.55, 0.30, 0.18)),
+    "kurta_maroon":  dict(top="kurta", c1=(0.58, 0.14, 0.24), trim=(0.98, 0.78, 0.25), c3=(0.98, 0.78, 0.25), dupatta=(0.98, 0.78, 0.25), bottom="leggings", c2=(0.98, 0.93, 0.85), sleeve="3q", hair="open", shoes=(0.55, 0.30, 0.18)),
+    "office":        dict(top="blazer", c1=(0.18, 0.24, 0.42), c3=(0.97, 0.97, 1.0), bottom="trousers", c2=(0.16, 0.20, 0.34), sleeve="full", hair="ponytail", glasses=True, shoes=(0.12, 0.12, 0.15), dupatta=None),
+    "casual":        dict(top="tee", c1=(0.96, 0.45, 0.42), c3=(1, 0.92, 0.4), bottom="jeans", c2=(0.26, 0.42, 0.72), sleeve="short", hair="ponytail", shoes=(0.98, 0.98, 0.98), dupatta=None),
+    "student":       dict(top="hoodie", c1=(0.55, 0.45, 0.86), c3=(0.98, 0.98, 1.0), bottom="jeans", c2=(0.24, 0.30, 0.48), sleeve="full", hair="bun", glasses=True, shoes=(0.98, 0.98, 0.98), dupatta=None),
+    "pajamas":       dict(top="pajama", c1=(0.68, 0.80, 0.98), c3=(1, 1, 1), bottom="pajama", c2=(0.68, 0.80, 0.98), sleeve="full", hair="braid", shoes=(0.95, 0.60, 0.70), dupatta=None),
+    "yoga":          dict(top="tank", c1=(0.25, 0.74, 0.64), c3=(1, 1, 1), bottom="leggings", c2=(0.25, 0.24, 0.36), sleeve="none", hair="ponytail", shoes=None, dupatta=None),
+    "saree":         dict(top="saree", c1=(0.86, 0.18, 0.42), trim=(0.99, 0.80, 0.25), c3=(0.62, 0.10, 0.30), bottom="skirt", c2=(0.86, 0.18, 0.42), sleeve="short", hair="braid", shoes=(0.85, 0.65, 0.25), dupatta=None),
+    "festive":       dict(top="lehenga", c1=(0.62, 0.20, 0.58), trim=(0.99, 0.80, 0.25), c3=(0.98, 0.55, 0.20), bottom="skirt", c2=(0.62, 0.20, 0.58), sleeve="short", hair="open", shoes=(0.85, 0.65, 0.25), dupatta=(0.98, 0.55, 0.20)),
+}
+
+def outfit_spec(o):
+    if isinstance(o, dict):
+        base = dict(OUTFITS[o.get("preset", "kurta_teal")])
+        base.update({k: tuple(v) if isinstance(v, list) else v for k, v in o.items() if k != "preset"}); return base
+    return OUTFITS.get(o or "kurta_teal", OUTFITS["kurta_teal"])
+
+def dark(col, k=0.8): return tuple(v * k for v in col)
+
+def draw_lower(c, o):
+    b, c2, sh = o["bottom"], o.get("c2", LEG), o.get("shoes")
+    top_y = {"leggings": -175 if o["top"] == "kurta" else -300, "trousers": -300, "jeans": -290, "pajama": -280}.get(b)
+    if top_y is not None:
+        wd = {"leggings": 42, "trousers": 56, "jeans": 52, "pajama": 60}[b]
+        for side in (-1, 1):
+            rr(c, side * 38 - wd / 2, top_y, wd, -top_y + 2, 16); fs(c, c2, 6)
+            if b == "jeans": c.move_to(side * 38 + side * 10, top_y + 30); c.line_to(side * 38 + side * 10, -10); rgb(c, dark(c2, .7)); c.set_line_width(3); c.stroke()
+            if b == "pajama":
+                for k in range(5): c.new_sub_path(); c.arc(side * 38 + ((k % 2) * 2 - 1) * 12, top_y + 30 + k * 50, 6, 0, TAU)
+                rgb(c, o.get("c3", (1, 1, 1))); c.fill()
+    else:
+        for side in (-1, 1): rr(c, side * 34 - 18, -60, 36, 60, 14); fs(c, SKIN, 5)
+    for side in (-1, 1):
+        if sh is None: ell(c, side * 46, -6, 30, 13); fs(c, SKIN, 5)
+        else: ell(c, side * 46, -4, 36 if b in ("trousers", "jeans") else 34, 16); fs(c, sh, 5)
+    if o["top"] == "saree":
+        c.move_to(-95, -330); c.line_to(95, -330); c.curve_to(120, -200, 150, -80, 160, -14); c.line_to(-160, -14); c.curve_to(-150, -80, -120, -200, -95, -330); c.close_path(); fs(c, o["c1"], 7)
+        for k in range(4): c.move_to(-60 + k * 40, -320); c.curve_to(-70 + k * 45, -200, -90 + k * 55, -100, -100 + k * 60, -20)
+        rgb(c, dark(o["c1"], .8)); c.set_line_width(4); c.stroke()
+        c.move_to(-160, -14); c.line_to(160, -14); c.line_to(156, -46); c.line_to(-156, -46); c.close_path(); fs(c, o["trim"], 4)
+    if o["top"] == "lehenga":
+        c.move_to(-90, -345); c.line_to(90, -345); c.curve_to(150, -220, 200, -90, 215, -14); c.line_to(-215, -14); c.curve_to(-200, -90, -150, -220, -90, -345); c.close_path(); fs(c, o["c1"], 7)
+        for k in range(18): c.new_sub_path(); c.arc(-170 + (k % 6) * 68 + (k // 6) * 20, -260 + (k // 6) * 80, 7, 0, TAU)
+        rgb(c, o["trim"]); c.fill()
+        c.move_to(-215, -14); c.line_to(215, -14); c.line_to(208, -52); c.line_to(-208, -52); c.close_path(); fs(c, o["trim"], 4)
+
+def draw_top(c, o):
+    tp, c1, c3 = o["top"], o["c1"], o.get("c3", (1, 1, 1))
+    if tp == "kurta":
+        c.move_to(-58, -470); c.line_to(58, -470); c.curve_to(110, -380, 140, -250, 145, -150)
+        c.curve_to(60, -130, -60, -130, -145, -150); c.curve_to(-140, -250, -110, -380, -58, -470); c.close_path(); fs(c, c1, 7)
+        c.move_to(-145, -150); c.curve_to(-60, -130, 60, -130, 145, -150); c.line_to(141, -185); c.curve_to(60, -165, -60, -165, -141, -185); c.close_path(); fs(c, o["trim"], 5)
+        for k in range(5): c.arc(-90 + k * 45, -162, 6, 0, TAU); rgb(c, c3); c.fill()
+    elif tp == "blazer":
+        c.move_to(-40, -470); c.line_to(40, -470); c.line_to(30, -300); c.line_to(-30, -300); c.close_path(); fs(c, c3, 5)
+        for sd in (-1, 1):
+            c.move_to(sd * 30, -472); c.line_to(sd * 68, -470); c.curve_to(sd * 110, -400, sd * 118, -320, sd * 120, -255)
+            c.line_to(0, -255); c.line_to(sd * 4, -300); c.close_path(); fs(c, c1, 7)
+            c.move_to(sd * 32, -470); c.line_to(sd * 62, -400); c.line_to(sd * 14, -330); rgb(c, dark(c1, .7)); c.set_line_width(5); c.stroke()
+        for k in range(2): c.arc(10, -320 + k * 40, 7, 0, TAU); fs(c, (0.85, 0.75, 0.4), 3)
+        c.move_to(-8, -470); c.line_to(8, -470); c.line_to(12, -400); c.line_to(0, -380); c.line_to(-12, -400); c.close_path(); fs(c, o.get("tie", (0.85, 0.30, 0.35)), 4)
+    elif tp in ("tee", "hoodie", "pajama", "tank"):
+        hem = {"tee": -270, "hoodie": -240, "pajama": -255, "tank": -285}[tp]; tw = 70 if tp == "tank" else 95
+        if tp == "hoodie": ell(c, 0, -478, 105, 42); fs(c, dark(c1, .85), 6)
+        c.move_to(-tw, -470); c.line_to(tw, -470); c.curve_to(tw + 15, -400, tw + 20, -330, tw + 18, hem)
+        c.curve_to(40, hem + 12, -40, hem + 12, -tw - 18, hem); c.curve_to(-tw - 20, -330, -tw - 15, -400, -tw, -470); c.close_path(); fs(c, c1, 7)
+        if tp == "tee":
+            c.move_to(-32, -470); c.curve_to(-20, -440, 20, -440, 32, -470); rgb(c, OUT); c.set_line_width(5); c.stroke()
+            star4(c, 0, -370, 46, c3)
+        if tp == "hoodie":
+            rr(c, -60, -330, 120, 60, 18); fs(c, dark(c1, .9), 5)
+            for sd in (-1, 1): c.move_to(sd * 16, -462); c.line_to(sd * 20, -390); rgb(c, c3); c.set_line_width(6); c.stroke()
+        if tp == "pajama":
+            for sd in (-1, 1): c.move_to(0, -470); c.line_to(sd * 50, -470); c.line_to(sd * 30, -430); c.close_path(); fs(c, c3, 5)
+            for k in range(4): c.arc(0, -420 + k * 45, 6, 0, TAU); fs(c, c3, 3)
+            for k in range(10): c.new_sub_path(); c.arc(-70 + (k % 4) * 46, -440 + (k // 4) * 70 + (k % 2) * 20, 7, 0, TAU)
+            rgb(c, c3, .9); c.fill()
+        if tp == "tank":
+            c.move_to(-tw + 5, -330); c.line_to(tw - 5, -330); rgb(c, c3); c.set_line_width(8); c.stroke()
+    elif tp in ("saree", "lehenga"):
+        bot = -330 if tp == "saree" else -345
+        c.move_to(-85, -470); c.line_to(85, -470); c.curve_to(98, -420, 100, -380, 96, bot); c.line_to(-96, bot); c.curve_to(-100, -380, -98, -420, -85, -470); c.close_path(); fs(c, c3, 7)
+        if tp == "saree":   # pallu over the left shoulder
+            c.move_to(-90, -472); c.line_to(-30, -472); c.line_to(105, -300); c.line_to(120, -150); c.line_to(60, -150); c.line_to(40, -280); c.close_path(); fs(c, c1, 6)
+            c.move_to(-30, -472); c.line_to(105, -300); c.line_to(120, -150); rgb(c, o["trim"]); c.set_line_width(12); c.stroke()
+
+def draw_back_hair(c, o):
+    hs = o.get("hair", "bun")
+    if hs == "ponytail":
+        c.move_to(110, -760); c.curve_to(260, -720, 250, -560, 190, -470); c.curve_to(230, -580, 190, -680, 90, -700); c.close_path(); fs(c, HAIR, 7)
+    if hs == "open":
+        c.move_to(-165, -660); c.curve_to(-190, -520, -175, -420, -150, -360); c.line_to(150, -360); c.curve_to(175, -420, 190, -520, 165, -660); c.close_path(); fs(c, HAIR, 7)
+
+def draw_char(c, x, y, s, t, mood, mouth, blink, pose, held=None, outfit=None):
+    o = outfit_spec(outfit)
     c.save(); c.translate(x, y + 6 * math.sin(t * 2.6)); c.scale(s, s)
     c.set_line_cap(cairo.LINE_CAP_ROUND); c.set_line_join(cairo.LINE_JOIN_ROUND)
-    ell(c, 0, 4, 170, 26); rgb(c, (0, 0, 0), .18); c.fill()
-    for side in (-1, 1):                                                   # legs + sandals
-        rr(c, side * 38 - 21, -160, 42, 160, 18); fs(c, LEG, 6)
-        ell(c, side * 46, -4, 34, 15); fs(c, (0.55, 0.30, 0.18), 5)
-    c.move_to(-58, -470); c.line_to(58, -470); c.curve_to(110, -380, 140, -250, 145, -150)   # kurta
-    c.curve_to(60, -130, -60, -130, -145, -150); c.curve_to(-140, -250, -110, -380, -58, -470); c.close_path(); fs(c, KURTA, 7)
-    c.move_to(-145, -150); c.curve_to(-60, -130, 60, -130, 145, -150); c.line_to(141, -185); c.curve_to(60, -165, -60, -165, -141, -185); c.close_path(); fs(c, KBORD, 5)
-    for k in range(5): c.arc(-90 + k * 45, -162, 6, 0, TAU); rgb(c, (0.85, 0.25, 0.3)); c.fill()
-    c.move_to(-62, -468); c.line_to(-20, -468); c.line_to(130, -230); c.line_to(95, -200); c.close_path(); fs(c, DUP, 5)  # dupatta
+    ell(c, 0, 4, 190, 28); rgb(c, (0, 0, 0), .18); c.fill()
+    tilt = 0.05 * math.sin(t * 1.7) + (0.12 if mood == "think" else 0) - (0.06 if mood == "sad" else 0)
+    c.save(); c.translate(0, -500); c.rotate(tilt * 0.5); c.translate(0, 500); draw_back_hair(c, o); c.restore()
+    draw_lower(c, o)
+    draw_top(c, o)
+    if o.get("dupatta"):
+        c.move_to(-62, -468); c.line_to(-20, -468); c.line_to(130, -230); c.line_to(95, -200); c.close_path(); fs(c, o["dupatta"], 5)
+    if o.get("hair") == "braid":
+        for k in range(6): ell(c, 112 + k * 5, -540 + k * 42, 26 - k * 1.5, 26); fs(c, HAIR, 5)
+        c.arc(140, -290, 10, 0, TAU); fs(c, o.get("trim", DUP), 3)
+    sl = o.get("sleeve", "3q"); c1 = o["c1"]
+    if o["top"] == "blazer": c1 = o["c1"]
     arms = [arm_pts(pose, sd, t) for sd in (-1, 1)]
-    for a in arms: limb(c, [a[0], a[1]], KURTA, 40); limb(c, [a[1], a[2]], SKIN, 32)
+    for a in arms:
+        up = c1 if sl in ("3q", "full") else SKIN
+        lo = c1 if sl == "full" else SKIN
+        limb(c, [a[0], a[1]], up, 40); limb(c, [a[1], a[2]], lo, 32 if lo == SKIN else 38)
+        if sl == "short": c.arc(a[0][0], a[0][1] + 10, 30, 0, TAU); fs(c, o["c3"] if o["top"] in ("saree", "lehenga") else c1, 5)
+        if sl == "full": c.arc(a[2][0], a[2][1], 22, 0, TAU); fs(c, dark(c1, .85), 4)
     if held: held(c)
     for a in arms: c.arc(a[2][0], a[2][1], 24, 0, TAU); fs(c, SKIN, 6)
     rr(c, -22, -515, 44, 60, 10); fs(c, SKIN_D, 6)                          # neck
-    tilt = 0.05 * math.sin(t * 1.7) + (0.12 if mood == "think" else 0) - (0.06 if mood == "sad" else 0)
+    if o["top"] in ("saree", "lehenga", "kurta"):
+        c.move_to(-40, -478); c.curve_to(-20, -430, 20, -430, 40, -478); rgb(c, (0.99, 0.80, 0.25)); c.set_line_width(6); c.stroke()  # necklace
     c.save(); c.translate(0, -500); c.rotate(tilt); c.translate(0, 500)
     ell(c, 0, -655, 172, 170); fs(c, HAIR, 7)                               # back hair
-    c.arc(0, -838, 72, 0, TAU); fs(c, HAIR, 7); ell(c, 0, -790, 60, 16); fs(c, (0.95, 0.35, 0.45), 5)  # bun + band
-    for sd in (-1, 1): c.arc(sd * 150, -625, 24, 0, TAU); fs(c, SKIN, 6); c.arc(sd * 152, -585, 11, 0, TAU); fs(c, KBORD, 4)
+    hs = o.get("hair", "bun")
+    if hs == "bun": c.arc(0, -838, 72, 0, TAU); fs(c, HAIR, 7); ell(c, 0, -790, 60, 16); fs(c, (0.95, 0.35, 0.45), 5)
+    if hs == "ponytail": ell(c, 128, -742, 22, 30); fs(c, o.get("c1", DUP), 5)
+    if hs == "open" or hs == "braid":
+        c.arc(-95, -770, 22, 0, TAU); fs(c, o.get("trim") or (0.95, 0.35, 0.45), 4)   # hair clip
+    ear = o.get("trim") or KBORD
+    for sd in (-1, 1): c.arc(sd * 150, -625, 24, 0, TAU); fs(c, SKIN, 6); c.arc(sd * 152, -585, 11, 0, TAU); fs(c, ear, 4)
     ell(c, 0, -630, 150, 140); fs(c, SKIN, 7)                               # face
     c.move_to(-152, -640); c.curve_to(-150, -820, 150, -820, 152, -640)    # fringe
     c.curve_to(120, -700, 60, -735, 8, -705); c.curve_to(-50, -740, -120, -700, -152, -640); c.close_path(); fs(c, HAIR, 0)
-    c.arc(0, -672, 7, 0, TAU); rgb(c, (0.85, 0.1, 0.15)); c.fill()        # bindi
+    if o["top"] in ("kurta", "saree", "lehenga"): c.arc(0, -672, 7, 0, TAU); rgb(c, (0.85, 0.1, 0.15)); c.fill()        # bindi
     for sd in (-1, 1): c.arc(sd * 88, -575, 24, 0, TAU); rgb(c, (1, .45, .5), .38); c.fill()
     brow = dict(sad=-.32, tired=-.15, determined=.32, surprised=0, think=.15).get(mood, 0)
     by = -700 if mood == "surprised" else -688
@@ -334,6 +590,9 @@ def draw_char(c, x, y, s, t, mood, mouth, blink, pose, held=None):
                 c.rectangle(ex - 32, ey - 42, 64, 24); rgb(c, SKIN); c.fill()
                 c.move_to(ex - 29, ey - 18); c.line_to(ex + 29, ey - 18); rgb(c, OUT); c.set_line_width(6); c.stroke()
     c.move_to(-6, -600); c.curve_to(0, -592, 6, -592, 10, -600); rgb(c, SKIN_D); c.set_line_width(5); c.stroke()
+    if o.get("glasses"):
+        for sd in (-1, 1): c.arc(sd * 56, -628, 44, 0, TAU); rgb(c, (0.20, 0.14, 0.12)); c.set_line_width(7); c.stroke()
+        c.move_to(-14, -632); c.curve_to(-5, -642, 5, -642, 14, -632); c.stroke()
     my = -552
     if mouth > 0.1:
         w, h = 22 + 16 * mouth, 8 + 34 * mouth
@@ -599,7 +858,7 @@ def main():
         if pose == "hold" and any(p["type"] == "notebook" for p in props):
             held = lambda cc: prop_notebook(cc, 0, -385, 0.75)
         if pose == "phone": held = lambda cc: prop_phone_small(cc, 85, -470, 0.9)
-        draw_char(c, cx + pan * 110, cy, cs, tt, mood, mouth, blink, pose, held)
+        draw_char(c, cx + pan * 110, cy, cs, tt, mood, mouth, blink, pose, held, sh.get("outfit", cfg.get("outfit", "kurta_teal")))
         for layer, par in sc["front"]:
             c.set_source_surface(layer, -160 + pan * 110 * par, 0); c.paint()
         c.restore()
