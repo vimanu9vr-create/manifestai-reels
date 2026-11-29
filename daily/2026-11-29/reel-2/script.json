@@ -1,0 +1,37 @@
+{
+ "name": "ManifestAI_2026-11-29_reel-2",
+ "hook": {
+  "text": "You never quit on day 1. You quit on day 4, again.",
+  "query": "woman tired closing notebook at desk"
+ },
+ "beats": [
+  {
+   "text": "Day 1 of your 21 day challenge felt electric. By day 4, the same affirmations feel like homework.",
+   "query": "woman writing in journal at night"
+  },
+  {
+   "text": "So you skip one night. Then two. Then you promise yourself you'll restart on Monday.",
+   "query": "woman lying on bed scrolling phone"
+  },
+  {
+   "text": "But it wasn't laziness. Day 4 is when a borrowed sentence stops meaning anything to you.",
+   "query": "woman staring out window thoughtful"
+  },
+  {
+   "text": "Lines about your own goal last longer. Your exam, your savings target in ₹, your next salary.",
+   "query": "student studying with books at desk"
+  },
+  {
+   "text": "And keep day 4 tiny: breathe, read your line once, do one small action. Five minutes.",
+   "query": "woman breathing meditating on bed morning"
+  },
+  {
+   "text": "ManifestAI writes those lines from one sentence you type, and tracks your streak for 21 days.",
+   "query": "person using smartphone app close up"
+  },
+  {
+   "text": "Comment the day you usually quit. I'll tell you what to change on that day.",
+   "query": "young woman smiling typing message on smartphone sofa"
+  }
+ ]
+}
