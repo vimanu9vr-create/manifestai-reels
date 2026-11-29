@@ -15,13 +15,26 @@ toon.json:
     "emph": ["words", "to", "colour", "yellow"]}
  ]
 }
+Scenes also: office (interview/career, desk in front), balcony (night city view, money/home dreams).
+Writes <name>.mp4, <name>_Cover.jpg, script.json + clips.json (for hook_check.py / seo_check.py), _build_toon/contact.jpg.
 Prop types: calendar, notebook, thought (text / faded), icons (book, rupee, briefcase), rings, sparkles, zzz,
 crossdays, phone_ui (lines), comment (text).
 Everything is drawn in code (no stock or AI footage), so it costs nothing and never reuses anyone's characters.
 Needs: pycairo, kokoro-onnx, soundfile, ffmpeg, the "Luckiest Guy" font installed for fontconfig.
 """
 import json, math, os, random, re, subprocess, sys
-import numpy as np, soundfile as sf, cairo
+import numpy as np, soundfile as sf
+try:
+    import cairo
+except ImportError:
+    subprocess.run([sys.executable, "-m", "pip", "install", "--break-system-packages", "-q", "pycairo"], check=True); import cairo
+
+def ensure_font():
+    p = os.path.expanduser("~/.fonts/LuckiestGuy.ttf")
+    if not os.path.exists(p) or os.path.getsize(p) < 10000:
+        os.makedirs(os.path.dirname(p), exist_ok=True)
+        subprocess.run(["curl", "-sL", "-o", p, "https://raw.githubusercontent.com/google/fonts/main/apache/luckiestguy/LuckiestGuy-Regular.ttf"], check=True)
+        subprocess.run(["fc-cache", "-f"], check=False)
 
 W, H, FPS = 1080, 1920, 30
 SR = 24000
@@ -203,7 +216,53 @@ def scene_phone(rnd):
         glow(c, rnd.uniform(-150, W + 150), rnd.uniform(0, H), rnd.uniform(40, 130), rnd.choice([(1, .8, .6), (1, .6, .8), (.7, .7, 1)]), .35)
     return dict(back=[(far, .4)], front=[], char=(190, 1940, 0.8), cap_y=1560)
 
-SCENES = dict(path=scene_path, room_night=scene_room_night, desk=scene_desk, room_morning=scene_room_morning, phone=scene_phone)
+def scene_office(rnd):
+    far, c = surf()
+    vgrad(c, 0, H, [(0, (0.80, 0.88, 0.95)), (1, (0.68, 0.78, 0.88))])
+    rr(c, 80, 260, 920, 560, 20); fs(c, (0.55, 0.75, 0.95), 10, out=(0.95, 0.97, 1))
+    for k in range(14):                                                    # skyline
+        x = 90 + k * 66; h = rnd.uniform(150, 420)
+        c.rectangle(x, 810 - h, 58, h); fs(c, rnd.choice([(0.38, 0.45, 0.62), (0.45, 0.52, 0.70), (0.32, 0.38, 0.55)]), 0)
+        for wy in range(int(810 - h + 20), 790, 40):
+            for wx in (x + 10, x + 34): c.rectangle(wx, wy, 14, 18); rgb(c, (1, .95, .7), .7); c.fill()
+    c.move_to(540, 260); c.line_to(540, 820); rgb(c, (0.95, 0.97, 1)); c.set_line_width(12); c.stroke()
+    rr(c, -120, 900, 260, 200, 12); fs(c, (1, 1, 1), 7)                   # whiteboard with chart
+    c.move_to(-90, 1060); c.line_to(-30, 1000); c.line_to(20, 1030); c.line_to(100, 940); rgb(c, (0.2, 0.7, 0.4)); c.set_line_width(9); c.stroke()
+    rr(c, 900, 1050, 150, 170, 18); fs(c, (0.9, 0.55, 0.35), 6)
+    for k in range(6):
+        c.save(); c.translate(975, 1050); c.rotate(-0.9 + k * 0.36); ell(c, 0, -90, 28, 90); fs(c, (0.25, 0.6, 0.3), 5); c.restore()
+    front, c = surf()
+    rr(c, -160, 1400, W + 320, 80, 10); fs(c, (0.85, 0.87, 0.92), 8)       # glass table
+    vgrad(c, 1480, H, [(0, (0.40, 0.44, 0.55)), (1, (0.30, 0.33, 0.42))])
+    rr(c, 700, 1290, 230, 115, 10); fs(c, (0.25, 0.27, 0.33), 6); rr(c, 790, 1395, 50, 10, 4); fs(c, (0.25, 0.27, 0.33), 4)  # laptop
+    rr(c, 150, 1340, 180, 60, 6); fs(c, (1, 1, 1), 5)                       # papers
+    return dict(back=[(far, .35)], front=[(front, 1.0)], char=(520, 1780, 1.18), cap_y=1200)
+
+def scene_balcony(rnd):
+    far, c = surf()
+    vgrad(c, 0, 1200, [(0, (0.10, 0.10, 0.30)), (1, (0.45, 0.25, 0.50))])
+    for _ in range(40): star4(c, rnd.uniform(-150, W + 150), rnd.uniform(40, 600), rnd.uniform(5, 11), (1, 1, .9), .8)
+    glow(c, 820, 330, 170, (1, 1, .85), .35); c.arc(820, 330, 70, 0, TAU); rgb(c, (1, .97, .85)); c.fill()
+    for k, (col, top) in enumerate([((0.22, 0.20, 0.42), 700), ((0.15, 0.13, 0.30), 820)]):
+        x = -160
+        while x < W + 160:
+            w = rnd.uniform(70, 140); h = rnd.uniform(150, 420)
+            c.rectangle(x, top + 300 - h, w, h + 600); rgb(c, col); c.fill()
+            for wy in range(int(top + 320 - h), int(top + 280), 36):
+                for wx in range(int(x + 12), int(x + w - 18), 30):
+                    if rnd.random() < .45: c.rectangle(wx, wy, 14, 18); rgb(c, (1, .85, .45), .85); c.fill()
+            x += w + 8
+    vgrad(c, 1300, H, [(0, (0.55, 0.42, 0.40)), (1, (0.42, 0.30, 0.30))])
+    front, c = surf()
+    c.rectangle(-160, 1330, W + 320, 26); fs(c, (0.30, 0.22, 0.20), 6)     # railing
+    for k in range(-2, 15): c.rectangle(k * 80, 1356, 14, 250); fs(c, (0.30, 0.22, 0.20), 4)
+    c.rectangle(-160, 1600, W + 320, 30); fs(c, (0.30, 0.22, 0.20), 6)
+    vgrad(c, 1630, H, [(0, (0.50, 0.38, 0.36)), (1, (0.40, 0.29, 0.28))])
+    for k in range(10):                                                    # string of diyas/lights on railing
+        x = -60 + k * 125; glow(c, x, 1320, 50, (1, .75, .3), .6); c.arc(x, 1320, 10, 0, TAU); rgb(c, (1, .85, .4)); c.fill()
+    return dict(back=[(far, .4)], front=[(front, 1.0)], char=(560, 1700, 1.15), cap_y=1200)
+
+SCENES = dict(office=scene_office, balcony=scene_balcony, path=scene_path, room_night=scene_room_night, desk=scene_desk, room_morning=scene_room_morning, phone=scene_phone)
 
 # ---------------------------------------------------------------- character ("Asha", original)
 SKIN, SKIN_D = (0.80, 0.55, 0.38), (0.68, 0.44, 0.29)
@@ -480,6 +539,7 @@ def chunks(ws, times, emph):
 def main():
     path = sys.argv[1]; d = os.path.dirname(path); cfg = json.load(open(path))
     bdir = os.path.join(d, "_build_toon"); os.makedirs(bdir, exist_ok=True)
+    ensure_font()
     from build_story import ensure_kokoro, tts_text
     k = ensure_kokoro()
     audio, shots, t = [], [], 0.0
@@ -512,6 +572,7 @@ def main():
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                            "-i", os.path.join(bdir, "voice.wav"), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
                            "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", out_mp4], stdin=subprocess.PIPE)
+    thumbs = {}
     blinks = sorted(rnd.uniform(0, total) for _ in range(int(total / 2.8)))
     frame = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
     for fi in range(nfr):
@@ -567,9 +628,21 @@ def main():
                 x += wd
             c.restore()
         frame.flush(); ff.stdin.write(bytes(frame.get_data()))
-        if fi == int(0.9 * FPS): frame.write_to_png(os.path.join(d, cfg["name"] + "_Cover.png"))
+        if fi == int(0.9 * FPS): frame.write_to_png(os.path.join(bdir, "cover.png"))
+        if si not in thumbs and f >= 0.62:
+            frame.write_to_png(os.path.join(bdir, f"shot{si:02d}.png")); thumbs[si] = True
     ff.stdin.close(); ff.wait()
-    json.dump(dict(duration=round(total, 2), hook_seconds=round(shots[0]["speech_end"], 2)), open(os.path.join(d, "toon_meta.json"), "w"))
+    from PIL import Image
+    Image.open(os.path.join(bdir, "cover.png")).convert("RGB").save(os.path.join(d, cfg["name"] + "_Cover.jpg"), quality=90)
+    ims = [Image.open(os.path.join(bdir, f"shot{i:02d}.png")).convert("RGB").resize((270, 480)) for i in sorted(thumbs)]
+    sheet = Image.new("RGB", (270 * min(5, len(ims)), 480 * ((len(ims) + 4) // 5)))
+    for i, im in enumerate(ims): sheet.paste(im, ((i % 5) * 270, (i // 5) * 480))
+    sheet.save(os.path.join(bdir, "contact.jpg"), quality=85)
+    # files the existing QC tools read (hook_check.py script / seo_check.py)
+    json.dump({"name": cfg["name"], "style": "toon", "hook": {"text": cfg["shots"][0]["text"]},
+               "beats": [{"text": s["text"]} for s in cfg["shots"][1:]]}, open(os.path.join(d, "script.json"), "w"), indent=1, ensure_ascii=False)
+    json.dump({"clips": [], "style": "toon", "duration": round(total, 2), "hook_seconds": round(shots[0]["speech_end"], 2)},
+              open(os.path.join(d, "clips.json"), "w"), indent=1)
     print(out_mp4, round(total, 2), "s")
 
 if __name__ == "__main__":

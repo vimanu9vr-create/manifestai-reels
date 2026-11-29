@@ -4,9 +4,9 @@ Three posts a day, each made by its own scheduled run. Every run is told its SLO
 
 | slot | goes live (IST) | what | where | folder |
 |---|---|---|---|---|
-| `reel-1` | ~8:30 AM | story-voice reel | Instagram Reels + YouTube Shorts | `daily/YYYY-MM-DD/reel-1/` |
+| `reel-1` | ~8:30 AM | cartoon reel (see TOON.md) | Instagram Reels + YouTube Shorts | `daily/YYYY-MM-DD/reel-1/` |
 | `carousel` | ~1:00 PM | 6–10 slide carousel | Instagram only | `daily/YYYY-MM-DD/carousel/` |
-| `reel-2` | ~7:30 PM | story-voice reel, DIFFERENT angle | Instagram Reels + YouTube Shorts | `daily/YYYY-MM-DD/reel-2/` |
+| `reel-2` | ~7:30 PM | cartoon reel, DIFFERENT angle | Instagram Reels + YouTube Shorts | `daily/YYYY-MM-DD/reel-2/` |
 
 **Audience: India first.** Indian English, ₹ amounts, Indian examples (salary in lakh, job offers in Bengaluru/Mumbai, exams, family expectations), while staying understandable worldwide. Captions may mix in light Hinglish when natural.
 
@@ -15,15 +15,18 @@ If `log.json` already has an entry with today's date AND this slot, stop: it is 
 Variety rule: read today's and yesterday's log entries first. Never reuse a hook family, topic or CTA from the last 3 posts.
 Reel 2 must differ from reel 1 in angle (e.g. reel 1 = generic-affirmation problem, reel 2 = a specific goal like a job, money in ₹, confidence, consistency/day-4 quitting, a 55x5 / scripting / future-self technique done properly).
 The carousel should be save-worthy: a list, a framework, a before→after rewrite, a "5 X that…" — teach something, end with the app.
-Style: matches the user's "story-voice" reels — one Pexels clip per line, bold uppercase white hook, one white caption
-sentence per shot, Kokoro `af_heart` narration reading every line, ~35–50 s.
+Style (since 2026-11-30, the owner's choice): **both reels are cartoon reels** — our own character Asha in drawn scenes,
+one scene/prop per line that acts the line out, a ≤ 6-word title on screen during the hook, big word-by-word pop captions,
+Kokoro `af_heart` narration reading every line, ~35–50 s. Read **TOON.md** before writing. `tools/build_story.py` (Pexels
+story-voice) is kept only as a fallback if `build_toon.py` itself breaks; say so in the report if you had to use it.
 
 ## 0. Setup (fresh machine)
 ```
 pip install --break-system-packages -q kokoro-onnx soundfile
 git config user.name "ManifestAI reels bot"; git config user.email "reels-bot@users.noreply.github.com"
 ```
-`tools/build_story.py` downloads the Kokoro model from GitHub releases on first run. It needs `PEXELS_API_KEY` in the env.
+`tools/build_toon.py` installs pycairo + the Luckiest Guy font itself if missing, and reuses build_story.py's Kokoro
+download (GitHub releases, first run). Reels don't need Pexels any more (the carousel and blog still do).
 
 ## 1. Learn from what already ran
 - Read `log.json` (every past post, its hook, format, CTA, clips).
@@ -54,23 +57,24 @@ Honesty: you cannot see other accounts' view counts. Never state a view count, t
 - Script = hook + 5–8 beats, each one or two short sentences (≤ ~20 words). Every line is narrated AND shown.
 - The emotion must BE the app's argument: build the problem (generic affirmations aren't yours → you quit by day 2–4),
   and the app is the answer (ManifestAI writes your affirmations from the one sentence you type about your own goal).
-- Each beat's `query` describes what is VISIBLE (e.g. "hand writing in notebook close up"), never the meaning.
+- Each shot's `scene` + `mood` + `props` must SHOW the line (see TOON.md), not just decorate it.
 - Brand facts only: personalised affirmations from one typed goal, 5-minute daily practice (breathe · intention · one action),
   21-day journey, vision boards, sleep tracks, meditations, journal, habits & streaks, AI coach.
   India prices if mentioned: ₹99/week, ₹249/month, ₹999/year. Never claim affirmations cause money/jobs/houses.
   No fake testimonials, user counts, results or guarantees. No URL on screen ("link in bio").
-- Write `daily/YYYY-MM-DD/<slot>/script.json` and `daily/YYYY-MM-DD/<slot>/post.json`
+- Write `daily/YYYY-MM-DD/<slot>/toon.json` (TOON.md; the builder generates `script.json` from it) and `daily/YYYY-MM-DD/<slot>/post.json`
   following **SEO.md** (`keyword`, `secondary_keywords`, `instagram_caption` with 3–5 hashtags, `youtube_title`, `youtube_description`, `youtube_tags`).
 - Read SEO.md BEFORE writing the script: the primary keyword has to be spoken in the hook or first 2 beats and shown on screen.
 - Run `python3 tools/seo_check.py daily/YYYY-MM-DD/<slot>/post.json daily/YYYY-MM-DD/<slot>/script.json` — must print SEO OK before posting.
 
 ## 4. Build + QC
 ```
-python3 tools/build_story.py daily/YYYY-MM-DD/<slot>/script.json
+python3 tools/build_toon.py daily/YYYY-MM-DD/<slot>/toon.json
 ```
-Open `daily/YYYY-MM-DD/<slot>/_build/contact.jpg` and LOOK at it: captions readable on every shot, footage matches the line,
-nothing off-topic (wrong gender/age is fine, wrong mood or weird content is not), hook frame works with sound off.
-If a clip is wrong, change that beat's `query`, delete `_build/raw0N.mp4` and its entry in `clips.json`, rebuild.
+Open `daily/YYYY-MM-DD/<slot>/_build_toon/contact.jpg` (one frame per shot) and LOOK at it: captions readable, props not
+covering her face or the title, the scene/prop matches the line, hook frame works with sound off.
+If a shot is wrong, change its scene/mood/pose/props in toon.json and rebuild.
+Run `python3 tools/seo_check.py` with the generated `script.json` AFTER building.
 ffprobe: 1080x1920, 30 fps, h264 + aac, 20–50 s.
 Run `python3 tools/hook_check.py script daily/YYYY-MM-DD/<slot>/script.json` AFTER building (it reads the measured hook audio length) — must print SCRIPT OK.
 Carousel: `python3 tools/hook_check.py carousel .../carousel.json` must print CAROUSEL OK (cover slide is the hook).
@@ -81,7 +85,8 @@ If QC fails twice, do NOT post — report instead.
 2. Instagram: Zapier `instagram_for_business_publish_video` with instagramPageId 17841438571126703, video URL, caption.
    If it returns "Video is still processing", wait 3 min, then check "New Media" — only retry if today's post is NOT there (no duplicates).
 3. YouTube: Zapier `youtube_upload_video`, privacy_status public, made_for_kids false, notify_subscribers true, tags, default_language en.
-4. Append to `log.json` (date, slot, keyword, type, folder, hook, format, cta, duration, instagram_media_id, youtube_id, clips) and push.
+4. Append to `log.json` (date, slot, keyword, type, folder, hook, format `"cartoon (build_toon + Kokoro af_heart)"`, cta, duration,
+   instagram_media_id, youtube_id, `scenes` = the scene of each shot in order, `clips: []`) and push.
 
 ## 5b. Carousel slot (instead of steps 4–5)
 Write `daily/YYYY-MM-DD/carousel/carousel.json` (see header of `tools/build_carousel.py`): slide 1 = hook (≤8 words),

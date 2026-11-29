@@ -1,0 +1,30 @@
+{
+ "name": "ManifestAI_toon_sample_day4",
+ "style": "toon",
+ "hook": {
+  "text": "You never quit on day 1. You quit on day 4, again."
+ },
+ "beats": [
+  {
+   "text": "Day 1 of your 21 day challenge felt electric. By day 4, the same affirmations feel like homework."
+  },
+  {
+   "text": "So you skip one night. Then two. Then you promise yourself you'll restart on Monday."
+  },
+  {
+   "text": "But it wasn't laziness. Day 4 is when a borrowed sentence stops meaning anything to you."
+  },
+  {
+   "text": "Lines about your own goal last longer. Your exam, your savings target in ₹, your next salary."
+  },
+  {
+   "text": "And keep day 4 tiny: breathe, read your line once, do one small action. Five minutes."
+  },
+  {
+   "text": "ManifestAI writes those lines from one sentence you type, and tracks your streak for 21 days."
+  },
+  {
+   "text": "Comment the day you usually quit. I'll tell you what to change on that day."
+  }
+ ]
+}
