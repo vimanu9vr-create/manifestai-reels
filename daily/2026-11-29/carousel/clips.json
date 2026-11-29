@@ -1,0 +1,62 @@
+{
+ "photos": [
+  {
+   "id": 3831863,
+   "url": "https://www.pexels.com/photo/a-woman-sticking-photos-and-notes-on-a-wall-3831863/",
+   "by": "cottonbro studio",
+   "query": "woman making vision board collage on floor"
+  },
+  {
+   "id": 8084481,
+   "url": "https://www.pexels.com/photo/fashion-magazines-on-a-table-8084481/",
+   "by": "Anastasia  Shuraeva",
+   "query": "magazine cutouts scattered on table"
+  },
+  {
+   "id": 34022039,
+   "url": "https://www.pexels.com/photo/close-up-of-handwriting-in-outdoor-setting-34022039/",
+   "by": "Stephen Tettey Atsu",
+   "query": "hand writing list in notebook"
+  },
+  {
+   "id": 8640075,
+   "url": "https://www.pexels.com/photo/a-woman-in-white-hijab-using-a-laptop-8640075/",
+   "by": "Pavel Danilyuk",
+   "query": "woman working on laptop in cafe"
+  },
+  {
+   "id": 3782144,
+   "url": "https://www.pexels.com/photo/notes-on-board-3782144/",
+   "by": "Polina Zimmerman",
+   "query": "sticky note on cork board"
+  },
+  {
+   "id": 6029166,
+   "url": "https://www.pexels.com/photo/a-woman-sitting-on-a-couch-with-her-laptop-6029166/",
+   "by": "kaboompics",
+   "query": "tired woman sitting on sofa evening"
+  },
+  {
+   "id": 30327742,
+   "url": "https://www.pexels.com/photo/cozy-morning-mug-on-a-sunlit-table-30327742/",
+   "by": "Caleb Oquendo",
+   "query": "cup of tea on table morning"
+  },
+  {
+   "id": 38310882,
+   "url": "https://www.pexels.com/photo/38310882/",
+   "by": "Joost van Os",
+   "query": "sunrise over calm water"
+  }
+ ],
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg",
+  "slide_07.jpg",
+  "slide_08.jpg"
+ ]
+}
