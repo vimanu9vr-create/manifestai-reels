@@ -26,7 +26,7 @@ so `hook_check.py script` and `seo_check.py` work exactly as before.
             "want": "to stop running out before payday",
             "stakes": "same panic every month; borrows from her brother again",
             "loop": "what does she do differently on the 1st?",
-            "payoff_shot": 4}
+            "payoff_shot": 4, "app_turn": 3}
   ```
   `payoff_shot` = index of the shot (hook = 0) where the loop is answered on screen (her new action + the exact new line).
   It must land by ~60% of the shots. The hook must contain a detail from `moment` (a number, day or quoted line).

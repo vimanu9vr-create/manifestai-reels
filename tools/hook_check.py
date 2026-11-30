@@ -86,6 +86,12 @@ def script(path):
             if not story.get(k) and story.get(k) != 0: errs.append(f"story.{k} missing")
         ps = story.get("payoff_shot"); n = len(beats) + 1
         if isinstance(ps, int) and not 2 <= ps <= round(0.6 * n): errs.append(f"payoff at shot {ps} of {n}: must land by shot {round(0.6*n)} (~60%), after the turn")
+        # the app must be the story's turning point, not an ad at the end (owner, 2026-11-30)
+        at = story.get("app_turn")
+        if not isinstance(at, int): errs.append("story.app_turn missing: index of the shot where she starts using ManifestAI")
+        elif not 2 <= at <= round(0.45 * n): errs.append(f"app enters at shot {at} of {n}: it must turn the story by shot {round(0.45*n)}")
+        appish = sum(1 for b in beats if re.search(r"manifestai|streak|coach|five minutes|5-minute|journal|21-day|her line|own line|typed", b["text"].lower()))
+        if appish < 3: errs.append(f"only {appish} beats show the app doing something; show >=3 (typed goal -> her own line -> daily practice/streak/coach)")
         md = set(re.findall(r"\d+|₹\d+|\b(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday|day \d+)\b", str(story.get("moment", "")).lower()))
         hd = set(re.findall(r"\d+|₹\d+|\b(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday|day \d+)\b", hook.lower()))
         if md and not (md & hd) and '"' not in hook: errs.append("hook doesn't carry a detail from story.moment (its number/day or a quoted line)")
