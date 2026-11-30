@@ -286,5 +286,52 @@
   "type": "blog",
   "keyword": "new year affirmations",
   "url": "https://vimanu9vr-create.github.io/manifestai-reels/posts/new-year-affirmations.html"
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "reel-1",
+  "type": "reel",
+  "keyword": "mirror affirmations",
+  "folder": "daily/2026-11-30/reel-1",
+  "posted_at_utc": "2026-11-30T02:47Z",
+  "hook": "Your mirror affirmations feel fake. You're not wrong.",
+  "format": "cartoon (build_toon + Kokoro af_heart)",
+  "duration_s": 41.42,
+  "cta": "comment the one mirror line you could actually believe today -> I'll help shrink it",
+  "instagram_media_id": "18120223007021983",
+  "instagram_url": "https://www.instagram.com/reel/DgWXJhTA_7I/",
+  "youtube_id": "_b9buh4vTmE",
+  "youtube_url": "https://www.youtube.com/shorts/_b9buh4vTmE",
+  "scenes": [
+   "mirror",
+   "mirror",
+   "room_night",
+   "room_night",
+   "room_morning",
+   "office",
+   "phone",
+   "terrace"
+  ],
+  "outfits": [
+   "kurta_maroon",
+   "kurta_maroon",
+   "pajamas",
+   "pajamas",
+   "kurta_maroon",
+   "office",
+   "kurta_maroon",
+   "kurta_maroon"
+  ],
+  "clips": [],
+  "metrics_seen": {
+   "ig_likes": {
+    "2026-11-29 reel-2 (pexels)": 2,
+    "2026-11-29 reel-1 (pexels)": 0
+   },
+   "yt_views": {
+    "22AUH2sh4wQ": 14,
+    "RWNt72mL6UM": 12
+   }
+  }
  }
 ]
