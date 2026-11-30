@@ -1,0 +1,69 @@
+{
+ "photos": [
+  {
+   "id": 7550892,
+   "url": "https://www.pexels.com/photo/a-woman-thinking-while-looking-at-paper-7550892/",
+   "by": "Hanna Pad",
+   "query": "tired woman looking at wall calendar"
+  },
+  {
+   "id": 7578754,
+   "url": "https://www.pexels.com/photo/focused-asian-employee-writing-in-diary-at-office-desk-7578754/",
+   "by": "John Diez",
+   "query": "woman writing in notebook at desk"
+  },
+  {
+   "id": 8576783,
+   "url": "https://www.pexels.com/photo/close-up-photo-of-coins-and-banknotes-8576783/",
+   "by": "Ravi Roshan",
+   "query": "indian rupee notes and coins on table"
+  },
+  {
+   "id": 6293199,
+   "url": "https://www.pexels.com/photo/woman-in-gray-hoodie-jogging-on-sidewalk-6293199/",
+   "by": "cottonbro studio",
+   "query": "woman jogging in park sunny morning"
+  },
+  {
+   "id": 3987020,
+   "url": "https://www.pexels.com/photo/person-using-macbook-pro-on-table-3987020/",
+   "by": "Anna Shvets",
+   "query": "woman typing on laptop at home desk"
+  },
+  {
+   "id": 7647961,
+   "url": "https://www.pexels.com/photo/female-professional-standing-in-front-of-a-business-meeting-7647961/",
+   "by": "RDNE Stock project",
+   "query": "woman speaking in office meeting"
+  },
+  {
+   "id": 5199744,
+   "url": "https://www.pexels.com/photo/woman-in-white-sweater-sitting-on-bed-5199744/",
+   "by": "Tima Miroshnichenko",
+   "query": "woman reading book in bed with lamp"
+  },
+  {
+   "id": 28353121,
+   "url": "https://www.pexels.com/photo/a-black-and-white-calendar-with-a-pen-on-top-28353121/",
+   "by": "Natalia S",
+   "query": "open planner notebook with pen on desk"
+  },
+  {
+   "id": 2806697,
+   "url": "https://www.pexels.com/photo/high-rise-buildings-during-sunset-2806697/",
+   "by": "Aldiyar Seitkassymov",
+   "query": "sunrise over city skyline"
+  }
+ ],
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg",
+  "slide_07.jpg",
+  "slide_08.jpg",
+  "slide_09.jpg"
+ ]
+}
