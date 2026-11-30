@@ -13,7 +13,7 @@ From reports/2026-W48.md — tiny numbers, treat as early signals. Account media
   - Asha is a recurring character with a life people follow (like Finch or Duolingo's Duo), not a new stick figure per lecture.
     Prefer story arcs that can continue ("Asha's 21 days", "Day 4 again").
   - Never promise money, a job, marriage or a cure, and never use fake urgency (ASCI / CCPA, see MARKETING.md §5).
-- Evening reel-2 beat morning reel-1 on 29 Nov: give reel-2 the strongest topic. Never post the carousel within 30 min of a reel; keep it at ~1 PM.
+- Only one reel a day now, so it always gets the strongest topic and the most care. Never post the carousel within 30 min of a reel; keep it at ~1 PM.
 - YouTube gives 12–42 views per Short; the median for new channels is ~1,350 (vidIQ). The problem is the opening
   seconds and the swipe-away rate, not the topic. Shorts description links are NOT clickable; see SEO.md §3.
 - December: lead with seasonal keywords (new year affirmations, manifest 2027, vision board 2027); untested clusters to try this week: money (₹), sleep, 369 method.
