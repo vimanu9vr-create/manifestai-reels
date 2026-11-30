@@ -9,7 +9,8 @@ From reports/2026-W48.md — tiny numbers, treat as early signals. Account media
 - Evening reel-2 beat morning reel-1 on 29 Nov: give reel-2 the strongest topic. Never post the carousel within 30 min of a reel; keep it at ~1 PM.
 - YouTube gives 12–16 views per Short whatever the topic; career/generic-affirmation titles got the most. Keep keyword-first YouTube titles.
 - December: lead with seasonal keywords (new year affirmations, manifest 2027, vision board 2027); untested clusters to try this week: money (₹), sleep, 369 method.
-- Try two reels at 25–30 s this week (current 39–46 s) to compare.
+- Retention is the weak point: YouTube shows viewers leaving at 5–14 s (right after the hook). Since 30 Nov every reel is
+  a 20–30 s story (hook = first line of Asha's story, payoff by ~60%); the checker enforces it. See §3.
 
 Three posts a day, each made by its own scheduled run. Every run is told its SLOT:
 
@@ -57,15 +58,32 @@ Honesty: you cannot see other accounts' view counts. Never state a view count, t
   If none does, write a second round from different formulas (don't polish a weak one). Expect two rounds.
 - Strong-hook formulas that work for this niche: name the exact thing they've been doing ("\"I am abundant\" for 3 weeks…");
   the day/moment they fail ("Day 4 is when you quit."); a cost in rupees/time ("Your dream home costs 40 lakh…");
-  contradiction of common advice ("Stop writing new affirmations."); the hidden reason ("Your brain is quietly rejecting…").
+  contradiction of common advice ("Stop writing new affirmations."); the hidden reason ("Your brain is quietly rejecting…");
+  best for retention: drop them INTO the moment of the story ("It's the 20th and you're broke again." scored 85).
+  Worked example that passes every check (26.5 s, 7 shots): hook "It's the 20th and you're broke again." →
+  "2400 rupees left, after a month of 'I am a money magnet.'" → "But that line never told you what to do on the 1st."
+  → "So next salary day, she changed one line before spending anything." → PAYOFF (shot 4) "'On the 1st, I move 2000
+  rupees to savings first.'" → app line → "What's left on your 20th? Comment the number."
 - The hook must carry its own STAKES (what they lose / keep failing at) and a SPECIFIC detail (number, day, quoted line).
   Never open with "stop scrolling", "POV", "hey", "did you know". Never promise results.
 - First 3 seconds: the hook is on screen from frame 0, readable with sound off (≤ 12 words; the builder centres it in the
   upper third), fully SPOKEN within ~3 s (the checker measures this from the real audio), over footage that is already
   moving and visually matches the claim (a person mid-action, not a slow landscape).
-- Retention: beat 1 escalates the hook (no setup), a turn/open loop by beat 3–4 ("But…", "The problem…", "It wasn't…"),
-  one idea per shot (≤ 24 words), payoff near the end, last beat = comment/save/send trigger. 20–50 s total.
-- Script = hook + 5–8 beats, each one or two short sentences (≤ ~20 words). Every line is narrated AND shown.
+- **The hook opens a STORY, not a lecture (owner's rule, 2026-11-30).** People only stay past the hook if it drops them
+  into a story they need to see finish. So before writing hooks, write the story spine (toon.json `story`, see TOON.md):
+  ONE moment in Asha's life (a day, a place, a number), what she wants, what it costs her if it fails again, and the
+  question the hook leaves open. The hook is the FIRST LINE OF THAT STORY, said to the viewer ("It's the 20th. Your
+  account says ₹2400. Again."), never a general claim about affirmations that the rest of the reel then explains.
+  Every beat after it continues the SAME story (same person, same day/goal, time moving forward), never switches to advice.
+- **Retention (YouTube data, 2026-11-30): viewers stayed for the first ~5 s, then half were gone by 8 s and 80% by 14 s**,
+  during beats 1–2, which re-explained the hook while the fix only came at 20–30 s. So, with timings:
+  0–3 s hook (opens the loop) → 3–7 s beat 1 makes it worse INSIDE the story (new detail, never repeat the hook)
+  → by beat 2 the turn ("But…", "The problem…", "It wasn't…") → by ~60% of the reel the payoff: SHOW what she does
+  differently and the exact new line → app beat (1 line) → CTA (1 short line, ideally echoing the hook so a replay flows).
+  Stop the moment the loop closes: nothing after the CTA. A new micro-question every ~5–7 s ("…and then the 21st came").
+- Script = hook + 5–7 beats, each ONE short sentence (≤ 14 words, ~3 s). The picture changes every beat (new scene,
+  mood or prop) so something moves every 2–3 s. **20–30 s total** (the checker fails anything over 32 s).
+  Every line is narrated AND shown.
 - The emotion must BE the app's argument: build the problem (generic affirmations aren't yours → you quit by day 2–4),
   and the app is the answer (ManifestAI writes your affirmations from the one sentence you type about your own goal).
 - Each shot's `scene` + `mood` + `props` must SHOW the line (see TOON.md), not just decorate it.

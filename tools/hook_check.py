@@ -9,6 +9,8 @@ Rubric (0-100), calibrated on this account's known hooks (see manifestai-hooks s
   claim-first 20 · stakes/cost 20 · specificity 20 · pattern-interrupt 15 · "you"-addressed 10 · length 15
 Dealbreakers (score capped at 40): opens with "stop scrolling"/"POV"/"hey"/"did you know"/"in this video",
   a question with no stakes, or a promise of guaranteed results.
+Script check also enforces the story rules (DAILY.md §3 / TOON.md): 20-30 s, 5-7 beats of <=14 words,
+  beat 1 adds a new detail, turn by beat 2, a `story` spine whose payoff lands by ~60%.
 A hook must score >= 75 to be used. Write more from different formulas instead of polishing a weak one.
 """
 import json, os, re, sys
@@ -61,15 +63,32 @@ def script(path):
     hw = len(hook.split())
     if hw > 12: errs.append(f"on-screen hook is {hw} words; must be readable in ~2s (<=12)")
     beats = s["beats"]
-    if not 5 <= len(beats) <= 9: errs.append(f"{len(beats)} beats (want 5-9)")
+    if not 5 <= len(beats) <= 7: errs.append(f"{len(beats)} beats (want 5-7: a 20-30 s story)")
     for i, b in enumerate(beats, 1):
         w = len(b["text"].split())
-        if w > 24: errs.append(f"beat {i} is {w} words (<=24: one idea per shot, ~5s)")
+        if w > 14: errs.append(f"beat {i} is {w} words (<=14: one sentence, ~3s, picture changes every beat)")
+    # beat 1 must move the story on, not re-explain the hook (viewers left at 5-14 s when it did)
+    cw = lambda t: {x for x in re.findall(r"[\w'₹]+", t.lower()) if len(x) > 3}
+    hk = cw(hook); b1 = cw(beats[0]["text"])
+    if hk and b1 and len(hk & b1) / len(b1) > 0.5: errs.append("beat 1 repeats the hook's words: add a NEW detail of the story instead")
     first = beats[0]["text"].lower()
     if any(first.startswith(x) for x in ("so ", "today", "hi", "hey", "in this")): errs.append("beat 1 wastes time — it must escalate the hook")
-    allt = " ".join(b["text"].lower() for b in beats[:4])
-    if not re.search(r"\b(but|and every time|that's why|here's the thing|the problem|it wasn't|not because|actually)\b", allt):
-        errs.append("no turn/open loop in beats 1-4 (a 'but…'/'the problem…' that makes them stay)")
+    allt = " ".join(b["text"].lower() for b in beats[:2])
+    if not re.search(r"\b(but|and every time|that's why|here's the thing|the problem|it wasn't|it isn't|not because|actually|until)\b", allt):
+        errs.append("no turn in beats 1-2 (a 'but…'/'the problem…' by ~7 s, or they swipe)")
+    # story spine (TOON.md): the hook must open a story whose payoff lands by ~60% of the shots
+    story = s.get("story")
+    tj = os.path.join(os.path.dirname(path), "toon.json")
+    if story is None and os.path.exists(tj): story = json.load(open(tj)).get("story")
+    if not story: errs.append("no story spine: add \"story\" {moment, want, stakes, loop, payoff_shot} to toon.json (TOON.md)")
+    else:
+        for k in ("moment", "want", "stakes", "loop", "payoff_shot"):
+            if not story.get(k) and story.get(k) != 0: errs.append(f"story.{k} missing")
+        ps = story.get("payoff_shot"); n = len(beats) + 1
+        if isinstance(ps, int) and not 2 <= ps <= round(0.6 * n): errs.append(f"payoff at shot {ps} of {n}: must land by shot {round(0.6*n)} (~60%), after the turn")
+        md = set(re.findall(r"\d+|₹\d+|\b(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday|day \d+)\b", str(story.get("moment", "")).lower()))
+        hd = set(re.findall(r"\d+|₹\d+|\b(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday|day \d+)\b", hook.lower()))
+        if md and not (md & hd) and '"' not in hook: errs.append("hook doesn't carry a detail from story.moment (its number/day or a quoted line)")
     last = beats[-1]["text"].lower()
     if not re.search(r"(comment|save|send|share|follow|link in bio|try|write|tag)", last): errs.append("last beat has no CTA / comment trigger")
     # measured audio: hook must be fully spoken inside 3 s
@@ -78,7 +97,7 @@ def script(path):
         c = json.load(open(cj)); hs = c.get("hook_seconds")
         if hs is not None and hs > 3.2: errs.append(f"hook takes {hs:.1f}s to say (must finish within ~3s: shorten it)")
         d = c.get("duration", 0)
-        if d and not 20 <= d <= 50: errs.append(f"duration {d}s (want 20-50s)")
+        if d and not 20 <= d <= 32: errs.append(f"duration {d}s (want 20-30s: viewers left at 5-14 s on longer reels)")
     if errs: print("SCRIPT FAIL:\n- " + "\n- ".join(errs)); sys.exit(1)
     print(f"SCRIPT OK  hook={sc}")
 

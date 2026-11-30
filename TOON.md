@@ -20,7 +20,18 @@ so `hook_check.py script` and `seo_check.py` work exactly as before.
 }
 ```
 - `title`: the hook boiled down to ≤ 6 words (use `\n` for a line break). It stays on screen during the whole hook, so the reel works with the sound off.
-- `shots`: shot 1 = hook, then 5–8 beats. Every line is narrated and captioned word by word. Same writing rules as DAILY.md §3.
+- `story` (required): the spine the hook opens, written BEFORE the hooks. `hook_check.py script` reads it from toon.json.
+  ```json
+  "story": {"moment": "20th of the month, 11 PM, Asha checks her account: ₹2400 left",
+            "want": "to stop running out before payday",
+            "stakes": "same panic every month; borrows from her brother again",
+            "loop": "what does she do differently on the 1st?",
+            "payoff_shot": 4}
+  ```
+  `payoff_shot` = index of the shot (hook = 0) where the loop is answered on screen (her new action + the exact new line).
+  It must land by ~60% of the shots. The hook must contain a detail from `moment` (a number, day or quoted line).
+- `shots`: shot 1 = hook, then 5–7 beats of ONE sentence each (≤ 14 words). 20–30 s total. Every line is narrated and
+  captioned word by word. The shots tell ONE continuous story (same person, same goal, time moving forward); see DAILY.md §3.
 - `emph`: words to colour yellow (numbers are yellow automatically). Pick 1–3 per line: the stakes word, the keyword.
 
 ## Vocabulary
@@ -44,6 +55,8 @@ Props (`props` list; x/y are optional pixel positions in the 1080×1920 frame):
 - `comment` — speech bubble with `text` (e.g. `"DAY ?"`, `"YOUR LINE?"`), for the last CTA beat
 
 ## Rules
+- **Story first.** The picture must move the story forward every shot (new scene, mood switch or prop), so something
+  changes every 2–3 s. Don't spend two shots on the same idea. The payoff shot shows her DOING the new thing.
 - **Scene and outfit follow the script.** Dress her for where she is and what's happening: interview/salary → `office` in
   `office`; exam → `student` in `classroom`/`desk`; night, skipping, sleep → `pajamas` in `room_night`; breathing / morning
   routine → `yoga` in `room_morning`/`park`; family, parents, functions → `saree`/kurta in `kitchen`/`terrace`;
