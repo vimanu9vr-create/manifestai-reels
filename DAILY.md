@@ -5,9 +5,17 @@ From reports/2026-W48.md — tiny numbers, treat as early signals. Account media
 - **Post every slot.** 25–28 Nov had no posts (12 of 21 slots missed). A short, good post beats a missed one.
 - Hooks that name one recognisable failure moment did best: "You quit on day 4" (21 day challenge) and "Your mirror affirmations feel fake" (3 likes in <8 h, best start yet). Prefer this over generic-affirmation hooks.
 - Cartoon reels started stronger than Pexels story-voice (median 1 like). Keep cartoon.
-- "Comment your generic affirmation / the day you quit" got 0 comments on every post. Test a one-word CTA instead: "Comment 2027 and I'll write your line" (the only comments ever on this account came from one-word/number CTAs or a direct question).
+- **Read MARKETING.md first** (how IG/YouTube distribution and app growth work, with sources). Key consequences:
+  - Instagram's top signal for reaching non-followers is **sends per reach**: every reel needs a moment people send to
+    a friend. Rotate CTAs between "Send this to the friend who…", a genuine open question, and "Type your one sentence
+    into ManifestAI, link in bio". **No bare one-word "comment X" CTAs** (Instagram treats them as engagement bait).
+  - Always say "ManifestAI" out loud at least twice (people search the app store by name).
+  - Asha is a recurring character with a life people follow (like Finch or Duolingo's Duo), not a new stick figure per lecture.
+    Prefer story arcs that can continue ("Asha's 21 days", "Day 4 again").
+  - Never promise money, a job, marriage or a cure, and never use fake urgency (ASCI / CCPA, see MARKETING.md §5).
 - Evening reel-2 beat morning reel-1 on 29 Nov: give reel-2 the strongest topic. Never post the carousel within 30 min of a reel; keep it at ~1 PM.
-- YouTube gives 12–16 views per Short whatever the topic; career/generic-affirmation titles got the most. Keep keyword-first YouTube titles.
+- YouTube gives 12–42 views per Short; the median for new channels is ~1,350 (vidIQ). The problem is the opening
+  seconds and the swipe-away rate, not the topic. Shorts description links are NOT clickable; see SEO.md §3.
 - December: lead with seasonal keywords (new year affirmations, manifest 2027, vision board 2027); untested clusters to try this week: money (₹), sleep, 369 method.
 - Retention is the weak point: YouTube shows viewers leaving at 5–14 s (right after the hook). Since 30 Nov every reel is
   a 20–30 s story (hook = first line of Asha's story, payoff by ~60%); the checker enforces it. See §3.
@@ -26,7 +34,9 @@ Instagram account: @try_manifestation, page id 17841438571126703 ("ManifestAI | 
 If `log.json` already has an entry with today's date AND this slot, stop: it is already posted.
 Variety rule: read today's and yesterday's log entries first. Never reuse a hook family, topic or CTA from the last 3 posts.
 Reel 2 must differ from reel 1 in angle (e.g. reel 1 = generic-affirmation problem, reel 2 = a specific goal like a job, money in ₹, confidence, consistency/day-4 quitting, a 55x5 / scripting / future-self technique done properly).
-The carousel should be save-worthy: a list, a framework, a before→after rewrite, a "5 X that…" — teach something, end with the app.
+The carousel should be save- and send-worthy: a list, a framework, a before→after rewrite, a "5 X that…". Slide 1 is a
+curiosity hook, every slide moves the story on, and the app appears around slide 4–6 as the tool that makes it easy,
+**never on the first or last slide** (the last slide is the save/send line).
 Style (since 2026-11-30, the owner's choice): **both reels are cartoon reels** — our own character Asha in drawn scenes,
 one scene/prop per line that acts the line out, a ≤ 6-word title on screen during the hook, big word-by-word pop captions,
 Kokoro `af_heart` narration reading every line, ~35–50 s. Read **TOON.md** before writing. `tools/build_story.py` (Pexels

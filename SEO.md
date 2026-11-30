@@ -16,7 +16,11 @@ and what is spoken (both apps transcribe audio). So the keyword must appear in t
   Put them at the end of the caption, not in a comment.
 
 ## 3. YouTube Shorts
-- Title: primary keyword at the START, ≤ 70 chars, ends with `#shorts`. e.g. `Affirmations That Actually Work (Why Yours Don't) #shorts`
+- Title: makes people curious first (most Shorts views come from the feed, not search), with the primary keyword in it,
+  ideally near the start; ≤ 70 chars, ends with `#shorts`. e.g. `Money Affirmations Die by the 20th (Here's the Fix) #shorts`
+- **Links in Shorts descriptions and comments are NOT clickable** (YouTube Help 13748639). Keep the URL in the
+  description for desktop viewers, but the CTA spoken in the video is "link in bio / on our channel". If a ManifestAI
+  walkthrough video exists on the channel, set it as the Short's Related video (owner sets this up once).
 - Description: first sentence repeats the primary keyword; 120–250 words total in plain sentences explaining the idea;
   secondary keywords used naturally; app link; then 2–3 hashtags on the last line (#shorts #affirmations #manifestation).
 - Tags: 5–10 — the primary + secondary keywords and close variants/misspellings ("manifest", "manifesting", "affirmation").
