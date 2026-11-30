@@ -408,5 +408,57 @@
     "query": "sunrise over city skyline"
    }
   ]
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "reel-2",
+  "type": "reel",
+  "keyword": "money affirmations",
+  "secondary_keywords": [
+   "manifest money",
+   "abundance affirmations"
+  ],
+  "folder": "daily/2026-11-30/reel-2",
+  "posted_at_utc": "2026-11-30T13:48Z",
+  "hook": "Your money affirmations don't last past the 20th.",
+  "format": "cartoon (build_toon + Kokoro af_heart)",
+  "duration_s": 38.35,
+  "cta": "comment 20TH if that's the day your salary runs out (one-word CTA test)",
+  "instagram_media_id": "18023188661951912",
+  "instagram_url": "https://www.instagram.com/reel/DgXiufnpwBk/",
+  "youtube_id": "DcSKEZE3LCs",
+  "youtube_url": "https://www.youtube.com/shorts/DcSKEZE3LCs",
+  "commit": "7b770f28cc2402700b30d18b4fd0f2627a241c3d",
+  "scenes": [
+   "balcony",
+   "room_night",
+   "desk",
+   "office",
+   "desk",
+   "phone",
+   "kitchen"
+  ],
+  "outfits": [
+   "kurta_mustard",
+   "pajamas",
+   "kurta_mustard",
+   "office",
+   "kurta_mustard",
+   "kurta_mustard",
+   "kurta_mustard"
+  ],
+  "clips": [],
+  "metrics_seen": {
+   "ig_likes": {
+    "2026-11-30 reel-1 (cartoon)": 7,
+    "2026-11-30 carousel": 0,
+    "2026-11-29 reel-2 (pexels)": 2
+   },
+   "yt_views": {
+    "_b9buh4vTmE": 42,
+    "RWNt72mL6UM": 13,
+    "22AUH2sh4wQ": 14
+   }
+  }
  }
 ]
