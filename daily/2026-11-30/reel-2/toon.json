@@ -1,0 +1,28 @@
+{
+ "name": "ManifestAI_2026-11-30_reel-2",
+ "title": "MONEY AFFIRMATIONS\nDIE BY THE 20TH",
+ "outfit": "kurta_mustard",
+ "shots": [
+  {"text": "Your money affirmations don't last past the 20th.",
+   "scene": "balcony", "mood": ["happy", "sad"], "pose": "down",
+   "props": [{"type": "calendar", "text": ["1ST", "20TH"], "switch": 0.5, "x": 880, "y": 600}], "emph": ["money", "20th"]},
+  {"text": "Salary lands on the 1st. You say \"I am a money magnet\". By the 20th, the account says 2400 rupees.",
+   "scene": "room_night", "mood": ["happy", "tired"], "pose": "phone", "outfit": "pajamas",
+   "props": [{"type": "thought", "text": "MONEY\nMAGNET", "faded": true, "x": 760, "y": 320}], "emph": ["magnet", "2400"]},
+  {"text": "The problem isn't that you're bad with money. The line has no number in it, so your brain has nothing to do.",
+   "scene": "desk", "mood": "think", "pose": "think",
+   "props": [{"type": "thought", "text": "WHAT DO\nI DO?", "x": 780, "y": 330}], "emph": ["number", "nothing"]},
+  {"text": "Give it an amount and a date: \"On the 1st, I move 2000 rupees to savings before I spend.\"",
+   "scene": "office", "mood": "determined", "pose": "down", "outfit": "office",
+   "props": [{"type": "icons", "items": ["rupee"], "y": 330}], "emph": ["amount", "date"]},
+  {"text": "Small enough to do this month. Specific enough to tick off.",
+   "scene": "desk", "mood": "happy", "pose": "hold",
+   "props": [{"type": "notebook"}], "emph": ["small", "tick"]},
+  {"text": "ManifestAI writes money affirmations like that from one sentence you type about your own goal.",
+   "scene": "phone", "mood": "happy", "pose": "wave",
+   "props": [{"type": "phone_ui", "lines": ["On the 1st, I move", "Rs 2000 to savings", "before I spend."], "streak": 1}], "emph": ["ManifestAI", "own"]},
+  {"text": "Comment 20th if that's the day your salary runs out too.",
+   "scene": "kitchen", "mood": "happy", "pose": "wave",
+   "props": [{"type": "comment", "text": "20TH?", "x": 760, "y": 470}], "emph": ["comment", "20th"]}
+ ]
+}
