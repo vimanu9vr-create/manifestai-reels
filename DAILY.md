@@ -20,13 +20,15 @@ From reports/2026-W48.md — tiny numbers, treat as early signals. Account media
 - Retention is the weak point: YouTube shows viewers leaving at 5–14 s (right after the hook). Since 30 Nov every reel is
   a 20–30 s story (hook = first line of Asha's story, payoff by ~60%); the checker enforces it. See §3.
 
-Three posts a day, each made by its own scheduled run. Every run is told its SLOT:
+**Two posts a day since 2026-12-01 (owner's choice: fewer, stronger posts): reel-1 at ~8:30 AM + the carousel at ~1 PM.**
+**If you are the `reel-2` run: do NOT build or post anything. Stop immediately and send no notification.**
+Each post is made by its own scheduled run. Every run is told its SLOT:
 
 | slot | goes live (IST) | what | where | folder |
 |---|---|---|---|---|
 | `reel-1` | ~8:30 AM | cartoon reel (see TOON.md) | Instagram Reels + YouTube Shorts | `daily/YYYY-MM-DD/reel-1/` |
 | `carousel` | ~1:00 PM | 6–10 slide carousel | Instagram only | `daily/YYYY-MM-DD/carousel/` |
-| `reel-2` | ~7:30 PM | cartoon reel, DIFFERENT angle | Instagram Reels + YouTube Shorts | `daily/YYYY-MM-DD/reel-2/` |
+| ~~`reel-2`~~ | ~~7:30 PM~~ | **PAUSED since 2026-12-01 (owner: one reel + one carousel a day)** | — | — |
 
 **Audience: India first.** Indian English, ₹ amounts, Indian examples (salary in lakh, job offers in Bengaluru/Mumbai, exams, family expectations), while staying understandable worldwide. Captions may mix in light Hinglish when natural.
 
