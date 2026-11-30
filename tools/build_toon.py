@@ -18,7 +18,8 @@ toon.json:
 Scenes also: office (interview/career, desk in front), balcony (night city view, money/home dreams).
 Writes <name>.mp4, <name>_Cover.jpg, script.json + clips.json (for hook_check.py / seo_check.py), _build_toon/contact.jpg.
 Prop types: calendar, notebook, thought (text / faded), icons (book, rupee, briefcase), rings, sparkles, zzz,
-crossdays, phone_ui (lines), comment (text).
+crossdays, phone_ui (lines), comment (text),
+app (real ManifestAI screens: screen=type{typed} | anchor{line, more} | practice{days} | done{days, action} | coach{ask, reply, action}).
 Everything is drawn in code (no stock or AI footage), so it costs nothing and never reuses anyone's characters.
 Needs: pycairo, kokoro-onnx, soundfile, ffmpeg, the "Luckiest Guy" font installed for fontconfig.
 """
@@ -211,7 +212,7 @@ def scene_room_morning(rnd):
 
 def scene_phone(rnd):
     far, c = surf()
-    vgrad(c, 0, H, [(0, (0.33, 0.20, 0.55)), (1, (0.85, 0.45, 0.62))])
+    vgrad(c, 0, H, [(0, (0.42, 0.17, 0.33)), (0.6, (0.62, 0.30, 0.45)), (1, (0.86, 0.50, 0.48))])
     for _ in range(26):
         glow(c, rnd.uniform(-150, W + 150), rnd.uniform(0, H), rnd.uniform(40, 130), rnd.choice([(1, .8, .6), (1, .6, .8), (.7, .7, 1)]), .35)
     return dict(back=[(far, .4)], front=[], char=(190, 1940, 0.8), cap_y=1560)
@@ -744,7 +745,164 @@ def prop_comment(c, pr, t, f):
     rr(c, -230, -110, 460, 200, 50); fs(c, (1, 1, 1), 8)
     c.move_to(-120, 85); c.line_to(-170, 160); c.line_to(-60, 88); fs(c, (1, 1, 1), 0)
     c.move_to(-122, 80); c.line_to(-170, 160); c.line_to(-60, 86); rgb(c, OUT); c.set_line_width(8); c.stroke()
-    text(c, pr.get("text", "DAY ?"), 0, -10, 90, (0.90, 0.25, 0.30))
+    tx = pr.get("text", "DAY ?"); c.select_font_face(CAP_FONT); c.set_font_size(90); wd = c.text_extents(tx).x_advance
+    text(c, tx, 0, -10, 90 * min(1, 400 / max(1, wd)), (0.90, 0.25, 0.30))
+    c.restore()
+
+
+# ---------------------------------------------------------------- real ManifestAI screens (match daily-purpose-pilot src/styles.css)
+PLUM, VIOLET, EMBER = (0.49, 0.20, 0.37), (0.60, 0.27, 0.48), (0.80, 0.37, 0.37)
+BLUSH, CARD, INK, MUTED = (0.97, 0.92, 0.92), (0.995, 0.975, 0.965), (0.27, 0.13, 0.19), (0.55, 0.42, 0.48)
+SERIF, SANS = "Playfair Display", "Inter"
+
+def ensure_app_fonts():
+    for fn in ("PlayfairDisplay[wght].ttf", "PlayfairDisplay-Italic[wght].ttf"):
+        p = os.path.expanduser("~/.fonts/" + fn)
+        if not os.path.exists(p) or os.path.getsize(p) < 10000:
+            os.makedirs(os.path.dirname(p), exist_ok=True)
+            url = "https://raw.githubusercontent.com/google/fonts/main/ofl/playfairdisplay/" + fn.replace("[", "%5B").replace("]", "%5D")
+            subprocess.run(["curl", "-sL", "-o", p, url], check=False)
+    subprocess.run(["fc-cache", "-f"], check=False, capture_output=True)
+
+def utext(c, s, x, y, size, col, font=SANS, bold=False, italic=False, align="l", a=1.0):
+    c.select_font_face(font, cairo.FONT_SLANT_ITALIC if italic else cairo.FONT_SLANT_NORMAL,
+                       cairo.FONT_WEIGHT_BOLD if bold else cairo.FONT_WEIGHT_NORMAL)
+    c.set_font_size(size); e = c.text_extents(s)
+    tx = x - e.x_advance / 2 if align == "c" else x - e.x_advance if align == "r" else x
+    c.move_to(tx, y); rgb(c, col, a); c.show_text(s); return e.x_advance
+
+def wrap(c, s, size, maxw, font=SANS, bold=False, italic=False):
+    c.select_font_face(font, cairo.FONT_SLANT_ITALIC if italic else cairo.FONT_SLANT_NORMAL,
+                       cairo.FONT_WEIGHT_BOLD if bold else cairo.FONT_WEIGHT_NORMAL); c.set_font_size(size)
+    out, cur = [], ""
+    for w in s.split():
+        t2 = (cur + " " + w).strip()
+        if c.text_extents(t2).x_advance > maxw and cur: out.append(cur); cur = w
+        else: cur = t2
+    if cur: out.append(cur)
+    return out
+
+def grad_fill(c, x0, y0, x1, y1, a=1.0):
+    g = cairo.LinearGradient(x0, y0, x1, y1)
+    for o, col in ((0, PLUM), (0.55, VIOLET), (1, EMBER)): g.add_color_stop_rgba(o, *col, a)
+    c.set_source(g)
+
+def flame(c, x, y, s):
+    c.save(); c.translate(x, y); c.scale(s, s)
+    c.move_to(0, -30); c.curve_to(-26, -2, -22, 26, 0, 28); c.curve_to(22, 26, 26, -2, 0, -30); rgb(c, (1, .5, .2)); c.fill()
+    c.move_to(0, -2); c.curve_to(-11, 10, -9, 25, 0, 26); c.curve_to(9, 25, 11, 10, 0, -2); rgb(c, (1, .88, .3)); c.fill(); c.restore()
+
+def wordmark(c, x, y):
+    rr(c, x, y - 34, 46, 46, 13); grad_fill(c, x, y - 34, x + 46, y + 12); c.fill()
+    star4(c, x + 23, y - 11, 15, (1, 1, 1))
+    utext(c, "ManifestAI", x + 60, y, 38, INK, font=SERIF, bold=True)
+
+def reveal_words(c, s, x, y, size, maxw, f0, f1, f, col, lh=1.3, **kw):
+    lines = wrap(c, s, size, maxw, **kw); total = sum(len(l.split()) for l in lines)
+    n = total if f >= f1 else max(0, int((f - f0) / max(1e-6, f1 - f0) * total) + (1 if f >= f0 else 0))
+    k = 0
+    for i, ln in enumerate(lines):
+        ws = ln.split(); show = ws[:max(0, n - k)]; k += len(ws)
+        if show: utext(c, " ".join(show), x, y + i * size * lh, size, col, **kw)
+    return y + len(lines) * size * lh
+
+def prop_app(c, pr, t, f):
+    """Real ManifestAI screens: screen = type | anchor | practice | coach | done."""
+    scr = pr.get("screen", "anchor"); k = pop(f * 4)
+    c.save(); c.translate(560, 760 + 8 * math.sin(t * 2)); c.scale(k, k)
+    rr(c, -310, -600, 620, 1200, 74); fs(c, (0.12, 0.10, 0.12), 10)
+    rr(c, -282, -570, 564, 1140, 54); g = cairo.LinearGradient(0, -570, 0, 570)
+    g.add_color_stop_rgb(0, *BLUSH); g.add_color_stop_rgb(1, 0.985, 0.94, 0.93); c.set_source(g); c.fill()
+    for gx, gy, gr, gc in ((-200, -420, 260, VIOLET), (220, 380, 300, EMBER)): glow(c, gx, gy, gr, gc, .10)
+    rr(c, -70, -556, 140, 30, 15); rgb(c, (0.12, 0.10, 0.12)); c.fill()
+    L, R, Wd = -240, 240, 480
+    name = pr.get("name", "Asha")
+    if scr == "type":
+        wordmark(c, L, -440)
+        utext(c, f"{name}, what do you", L, -330, 46, INK, font=SERIF, bold=True)
+        utext(c, "want to ", L, -272, 46, INK, font=SERIF, bold=True)
+        utext(c, "manifest?", L + 168, -272, 46, VIOLET, font=SERIF, bold=True, italic=True)
+        typed = pr.get("typed", ""); tf = max(0, min(1, (f - 0.08) / 0.62)); part = typed[:int(len(typed) * tf)]
+        lines = wrap(c, part or " ", 30, Wd - 120, italic=True); h = max(100, 50 + 40 * len(lines))
+        rr(c, L, -210, Wd, h, 50); rgb(c, CARD); c.fill_preserve(); rgb(c, VIOLET, .35); c.set_line_width(3); c.stroke()
+        if part:
+            for i, ln in enumerate(lines): utext(c, ln, L + 34, -152 + i * 40, 30, INK)
+        else: utext(c, "moving abroad...", L + 34, -152, 30, MUTED, italic=True)
+        if f < 0.75 and int(t * 3) % 2 == 0:
+            c.select_font_face(SANS); c.set_font_size(30); cw = c.text_extents(lines[-1] if part else "").x_advance
+            c.rectangle(L + 36 + cw, -178 + (len(lines) - 1) * 40, 3, 36); rgb(c, PLUM); c.fill()
+        bk = 1 + 0.15 * math.sin(min(1, max(0, (f - .7) * 6)) * math.pi)
+        c.save(); c.translate(R - 50, -210 + h / 2); c.scale(bk, bk); c.arc(0, 0, 34, 0, TAU); rgb(c, PLUM); c.fill()
+        c.move_to(0, 16); c.line_to(0, -14); c.move_to(-12, -2); c.line_to(0, -14); c.line_to(12, -2); rgb(c, (1, 1, 1)); c.set_line_width(5); c.stroke(); c.restore()
+        utext(c, "Trending manifestations", L, -210 + h + 80, 26, MUTED, bold=True)
+        for i, chip in enumerate(["a calmer mind", "moving abroad", "my own home"]):
+            x0 = L + i * 165 - (t * 30) % 60
+            rr(c, x0, -210 + h + 105, 150, 50, 25); rgb(c, CARD); c.fill(); utext(c, chip[:13], x0 + 14, -210 + h + 139, 19, INK)
+        if f > 0.78:
+            a = min(1, (f - .78) * 8)
+            rr(c, L, 140, Wd, 120, 30); rgb(c, CARD, a); c.fill()
+            utext(c, "Writing these from", L + 30, 192, 28, PLUM, italic=True, a=a)
+            utext(c, "your own words...", L + 30, 232, 28, PLUM, italic=True, a=a)
+            for d2 in range(3): c.arc(L + 300 + d2 * 26, 222, 7, 0, TAU); rgb(c, VIOLET, a * (0.4 + 0.6 * (int(t * 4) % 3 == d2))); c.fill()
+    elif scr == "anchor":
+        wordmark(c, L, -440)
+        utext(c, f"For {name}", L, -350, 30, MUTED, bold=True)
+        rr(c, L - 4, -324, Wd + 8, 470, 40); grad_fill(c, L, -324, R, 146); c.fill()
+        rr(c, L, -320, Wd, 462, 37); rgb(c, CARD); c.fill()
+        utext(c, "SAY THIS ONE", L + 36, -262, 24, VIOLET, bold=True)
+        reveal_words(c, pr.get("line", ""), L + 36, -190, 44, Wd - 72, 0.08, 0.6, f, INK, font=SERIF, italic=True)
+        utext(c, "Your affirmations", L, 210, 28, INK, bold=True); utext(c, "See all", R, 210, 24, VIOLET, align="r")
+        for i, m in enumerate(pr.get("more", [])[:3]):
+            a = min(1, max(0, (f - 0.6 - i * .08) * 8)); x0 = L + i * 170
+            rr(c, x0, 240, 155, 200, 24); grad_fill(c, x0, 240, x0 + 155, 440, a * .9); c.fill()
+            for j, ln in enumerate(wrap(c, m, 20, 125, font=SERIF, italic=True)[:5]): utext(c, ln, x0 + 14, 285 + j * 28, 20, (1, 1, 1), font=SERIF, italic=True, a=a)
+    elif scr in ("practice", "done"):
+        days = pr.get("days", 1)
+        wordmark(c, L, -440)
+        if scr == "practice":
+            rr(c, L, -360, Wd, 330, 36); rgb(c, CARD); c.fill()
+            utext(c, "Your daily practice", L + 34, -290, 38, INK, font=SERIF, bold=True)
+            utext(c, "5 minutes, 7 steps", L + 34, -240, 28, MUTED)
+            rr(c, R - 150, -280, 120, 52, 26); rgb(c, (1, .93, .85)); c.fill(); flame(c, R - 120, -254, .75); utext(c, str(days), R - 92, -243, 30, EMBER, bold=True)
+            rr(c, L + 30, -180, Wd - 60, 100, 50); grad_fill(c, L, -180, R, -80); c.fill()
+            utext(c, "Start today's practice", 0, -118, 30, (1, 1, 1), bold=True, align="c")
+            steps = [("Breathe", "30s"), ("Your intention", "30s"), ("Affirmation", "45s"), ("Visualise", "2m"), ("Write", "90s"), ("Gratitude", "1m"), ("Today's action", "30s")]
+            on = int(f * 1.6 * len(steps))
+            for i, (lab, dur) in enumerate(steps):
+                y = 0 + i * 68; done = i < on
+                c.arc(L + 24, y, 16, 0, TAU); (grad_fill(c, L, y - 16, L + 48, y + 16) if done else rgb(c, VIOLET, .25)); c.fill()
+                if done: c.move_to(L + 15, y); c.line_to(L + 22, y + 8); c.line_to(L + 33, y - 7); rgb(c, (1, 1, 1)); c.set_line_width(4); c.stroke()
+                utext(c, lab, L + 60, y + 10, 28, INK if done else MUTED, bold=done); utext(c, dur, R, y + 10, 24, MUTED, align="r")
+        else:
+            c.arc(0, -280, 90, 0, TAU); grad_fill(c, -90, -370, 90, -190); c.fill()
+            c.move_to(-38, -280); c.line_to(-10, -250); c.line_to(42, -312); rgb(c, (1, 1, 1)); c.set_line_width(14); c.stroke()
+            utext(c, "That's today done.", 0, -120, 46, INK, font=SERIF, bold=True, align="c")
+            dk = days if f > .35 else max(1, days - 1)
+            utext(c, f"5 minutes, {dk} days in a row.", 0, -60, 30, MUTED, align="c")
+            flame(c, 0, 40, 1.6 * (1 + 0.2 * math.sin(min(1, max(0, (f - .35) * 5)) * math.pi)))
+            utext(c, str(dk), 0, 150, 90, EMBER, font=SERIF, bold=True, align="c")
+            rr(c, L, 210, Wd, 200, 32); rgb(c, CARD); c.fill()
+            utext(c, "STILL WAITING ON YOU", L + 30, 262, 22, VIOLET, bold=True)
+            for j, ln in enumerate(wrap(c, pr.get("action", ""), 28, Wd - 60)[:3]): utext(c, ln, L + 30, 312 + j * 38, 28, INK)
+    elif scr == "coach":
+        utext(c, "Coach", L, -440, 44, INK, font=SERIF, bold=True)
+        utext(c, "Ends every reply with one next action.", L, -395, 22, MUTED)
+        ask = wrap(c, pr.get("ask", ""), 28, 330); ah = 40 + 38 * len(ask)
+        a1 = min(1, f * 6)
+        rr(c, R - 380, -350, 380, ah, 30); grad_fill(c, R - 380, -350, R, -350 + ah, a1); c.fill()
+        for j, ln in enumerate(ask): utext(c, ln, R - 356, -306 + j * 38, 28, (1, 1, 1), a=a1)
+        y0 = -350 + ah + 40
+        if f > .22:
+            rep = pr.get("reply", ""); lines = wrap(c, rep, 28, 380); rh = 50 + 38 * len(lines)
+            rr(c, L, y0, 430, rh, 30); rgb(c, CARD); c.fill()
+            reveal_words(c, rep, L + 26, y0 + 50, 28, 380, .25, .6, f, INK, lh=1.36)
+            y0 += rh + 30
+        if f > .62 and pr.get("action"):
+            a = min(1, (f - .62) * 6); al = wrap(c, pr["action"], 28, 380)
+            rr(c, L, y0, 430, 80 + 38 * len(al), 30); rgb(c, (1, .93, .88), a); c.fill()
+            utext(c, "ONE NEXT ACTION", L + 26, y0 + 44, 22, EMBER, bold=True, a=a)
+            for j, ln in enumerate(al): utext(c, ln, L + 26, y0 + 88 + j * 38, 28, INK, bold=True, a=a)
+        rr(c, L, 440, Wd, 80, 40); rgb(c, CARD); c.fill(); utext(c, "Ask your coach anything...", L + 30, 490, 26, MUTED, italic=True)
     c.restore()
 
 # ---------------------------------------------------------------- voice + timings
@@ -798,7 +956,7 @@ def chunks(ws, times, emph):
 def main():
     path = sys.argv[1]; d = os.path.dirname(path); cfg = json.load(open(path))
     bdir = os.path.join(d, "_build_toon"); os.makedirs(bdir, exist_ok=True)
-    ensure_font()
+    ensure_font(); ensure_app_fonts()
     from build_story import ensure_kokoro, tts_text
     k = ensure_kokoro()
     audio, shots, t = [], [], 0.0
@@ -872,6 +1030,7 @@ def main():
             elif ty == "crossdays": prop_crossdays(c, pr, tt, f)
             elif ty == "phone_ui": prop_phone_ui(c, pr, tt, f)
             elif ty == "comment": prop_comment(c, pr, tt, f)
+            elif ty == "app": prop_app(c, pr, tt, f)
         if si == 0 and cfg.get("title"):
             lines = cfg["title"].split("\n")
             for li, ln in enumerate(lines):

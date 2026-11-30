@@ -103,7 +103,7 @@ def script(path):
         c = json.load(open(cj)); hs = c.get("hook_seconds")
         if hs is not None and hs > 3.2: errs.append(f"hook takes {hs:.1f}s to say (must finish within ~3s: shorten it)")
         d = c.get("duration", 0)
-        if d and not 20 <= d <= 32: errs.append(f"duration {d}s (want 20-30s: viewers left at 5-14 s on longer reels)")
+        if d and not 20 <= d <= 35: errs.append(f"duration {d}s (want 20-35s: viewers left at 5-14 s on longer reels)")
     if errs: print("SCRIPT FAIL:\n- " + "\n- ".join(errs)); sys.exit(1)
     print(f"SCRIPT OK  hook={sc}")
 

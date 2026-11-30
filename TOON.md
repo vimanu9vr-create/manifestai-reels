@@ -52,6 +52,13 @@ Props (`props` list; x/y are optional pixel positions in the 1080×1920 frame):
 - `sparkles` — twinkles over the scene (excitement, day 1)
 - `zzz` — floating Z's (sleep, skipped nights)
 - `phone_ui` — big ManifestAI app screen: `lines` (2–3 short lines of the personalised affirmation, ≤ 22 chars each), `streak` (a number of days). Use with `scene: phone`, normally the app beat.
+- `app` — the REAL ManifestAI screens (same plum/blush colours, Playfair serif and copy as the app). Use with `scene: phone`, one screen per shot, 3–5 app shots per reel:
+  - `{"type": "app", "screen": "type", "typed": "her goal in her own words"}` — Home: "Asha, what do you want to manifest?", the goal being typed, ↑ button, then "Writing these from your own words..."
+  - `{"type": "app", "screen": "anchor", "line": "her personalised anchor line", "more": ["2-3 short extra affirmations"]}` — the "SAY THIS ONE" card (the aha moment: a line about HER life)
+  - `{"type": "app", "screen": "practice", "days": 3}` — "Your daily practice · 5 minutes, 7 steps", streak, the 7 steps ticking off
+  - `{"type": "app", "screen": "coach", "ask": "...", "reply": "...", "action": "..."}` — AI coach chat; every reply ends with ONE NEXT ACTION
+  - `{"type": "app", "screen": "done", "days": 5, "action": "..."}` — "That's today done. 5 minutes, N days in a row." + "Still waiting on you"
+  `phone_ui` is the old generic card: don't use it for new reels.
 - `comment` — speech bubble with `text` (e.g. `"DAY ?"`, `"YOUR LINE?"`), for the last CTA beat
 
 ## Rules

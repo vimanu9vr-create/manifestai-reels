@@ -60,11 +60,13 @@ Honesty: you cannot see other accounts' view counts. Never state a view count, t
   the day/moment they fail ("Day 4 is when you quit."); a cost in rupees/time ("Your dream home costs 40 lakh…");
   contradiction of common advice ("Stop writing new affirmations."); the hidden reason ("Your brain is quietly rejecting…");
   best for retention: drop them INTO the moment of the story ("It's the 20th and you're broke again." scored 85).
-  Worked example that passes every check (31.7 s, 8 shots, app_turn 2, payoff 3): hook "It's the 20th and you're broke again."
-  → "Every night: 'I am a money magnet.' But it never said what to do." → "So she typed her real goal into ManifestAI."
-  → "It wrote her own line: 'On salary day, 2000 rupees to savings first.'" → "Every morning, five minutes: breathe, say it,
-  do one money action." → "Day 4, when she'd quit, her streak and AI coach kept her going." → "Salary day: 2000 rupees
-  saved before spending anything." → "Type your own goal into ManifestAI. Link in bio."
+  Worked example that passes every check (31.9 s, 8 shots, app_turn 2, payoff 3; full toon.json in
+  docs/example-story-toon.json): "Broke on the 20th, and you told Mummy 'all good'." → "Every night: 'I am a money
+  magnet.' Nothing changes." → "But this time, you type what you really want into ManifestAI." [app type] → "And it
+  writes a line about your life. Not someone else's." [app anchor = the aha] → "Five minutes each morning: breathe,
+  say it, one small action." [app practice] → "Day 4, you want to quit. The coach gives you one tiny step." [app coach]
+  → "Day 5, still going. On the 1st, 2000 rupees went to savings." [app done] → "Type your one sentence into
+  ManifestAI. Link in bio."
 - The hook must carry its own STAKES (what they lose / keep failing at) and a SPECIFIC detail (number, day, quoted line).
   Never open with "stop scrolling", "POV", "hey", "did you know". Never promise results.
 - First 3 seconds: the hook is on screen from frame 0, readable with sound off (≤ 12 words; the builder centres it in the
@@ -73,7 +75,7 @@ Honesty: you cannot see other accounts' view counts. Never state a view count, t
 - **ManifestAI is the turning point of the story, not an ad at the end (owner, 2026-11-30).** A viewer must finish the
   reel knowing why they'd download it. Shape: her problem (hook + 1 beat) → she types her REAL goal into ManifestAI (by
   ~40%) → the app does things she couldn't do alone, each its own shot: writes HER line from that sentence, the 5-minute
-  morning practice (breathe · intention · one action), day-4 streak / AI coach when she'd normally quit, journal,
+  morning practice (7 steps), day-4 streak / AI coach when she'd normally quit, journal,
   21-day journey → the moment it paid off (her own action, never "the app made money appear") → CTA to try the app
   (alternate with a comment CTA no more than 1 in 3 reels). Story spine needs `app_turn` (shot index she opens the app).
 - **The hook opens a STORY, not a lecture (owner's rule, 2026-11-30).** People only stay past the hook if it drops them
@@ -94,7 +96,7 @@ Honesty: you cannot see other accounts' view counts. Never state a view count, t
 - The emotion must BE the app's argument: build the problem (generic affirmations aren't yours → you quit by day 2–4),
   and the app is the answer (ManifestAI writes your affirmations from the one sentence you type about your own goal).
 - Each shot's `scene` + `mood` + `props` must SHOW the line (see TOON.md), not just decorate it.
-- Brand facts only: personalised affirmations from one typed goal, 5-minute daily practice (breathe · intention · one action),
+- Brand facts only: personalised affirmations from one typed goal, 5-minute daily practice in 7 steps (breathe, intention, affirmation, visualise, write, gratitude, today's action),
   21-day journey, vision boards, sleep tracks, meditations, journal, habits & streaks, AI coach.
   India prices if mentioned: ₹99/week, ₹249/month, ₹999/year. Never claim affirmations cause money/jobs/houses.
   No fake testimonials, user counts, results or guarantees. No URL on screen ("link in bio").

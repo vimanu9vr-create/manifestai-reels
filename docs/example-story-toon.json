@@ -1,0 +1,175 @@
+{
+ "name": "ManifestAI_example_story",
+ "title": "BROKE ON THE 20TH.\n\"ALL GOOD, MUMMY.\"",
+ "outfit": "kurta_mustard",
+ "story": {
+  "moment": "the 20th, night call with Mummy, broke again",
+  "want": "to stop running out of salary and stop pretending she's fine",
+  "stakes": "lying to her family every month; 'money magnet' lines gave her nothing to do",
+  "loop": "what finally changed?",
+  "payoff_shot": 3,
+  "app_turn": 2
+ },
+ "shots": [
+  {
+   "text": "Broke on the 20th, and you told Mummy \"all good\".",
+   "scene": "room_night",
+   "outfit": "pajamas",
+   "mood": [
+    "happy",
+    "sad"
+   ],
+   "pose": "phone",
+   "props": [
+    {
+     "type": "calendar",
+     "text": [
+      "20TH"
+     ],
+     "x": 880,
+     "y": 600
+    }
+   ],
+   "emph": [
+    "broke",
+    "20th"
+   ]
+  },
+  {
+   "text": "Every night: \"I am a money magnet.\" Nothing changes.",
+   "scene": "mirror",
+   "outfit": "pajamas",
+   "mood": [
+    "happy",
+    "sad"
+   ],
+   "pose": "namaste",
+   "props": [
+    {
+     "type": "thought",
+     "text": "MONEY\nMAGNET",
+     "faded": true,
+     "x": 760,
+     "y": 320
+    }
+   ],
+   "emph": [
+    "nothing"
+   ]
+  },
+  {
+   "text": "But this time, you type what you really want into ManifestAI.",
+   "scene": "phone",
+   "mood": "think",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "app",
+     "screen": "type",
+     "typed": "Stop running out of salary by the 20th, and stop lying to my family that I'm fine"
+    }
+   ],
+   "emph": [
+    "actually",
+    "ManifestAI"
+   ]
+  },
+  {
+   "text": "And it writes a line about your life. Not someone else's.",
+   "scene": "phone",
+   "mood": "surprised",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "app",
+     "screen": "anchor",
+     "line": "On salary day, I pay my future self first. I don't have to pretend I'm fine.",
+     "more": [
+      "I check my balance without fear.",
+      "I can tell Mummy the truth.",
+      "Small savings, every single month."
+     ]
+    }
+   ],
+   "emph": [
+    "your",
+    "life"
+   ]
+  },
+  {
+   "text": "Five minutes each morning: breathe, say it, one small action.",
+   "scene": "phone",
+   "mood": "calm",
+   "pose": "namaste",
+   "props": [
+    {
+     "type": "app",
+     "screen": "practice",
+     "days": 3
+    }
+   ],
+   "emph": [
+    "five",
+    "action"
+   ]
+  },
+  {
+   "text": "Day 4, you want to quit. The coach gives you one tiny step.",
+   "scene": "phone",
+   "mood": [
+    "tired",
+    "determined"
+   ],
+   "pose": "phone",
+   "props": [
+    {
+     "type": "app",
+     "screen": "coach",
+     "ask": "Day 4. I already want to skip. Why bother?",
+     "reply": "Day 4 is where you usually stop, not where it stops working. Do the short version today.",
+     "action": "Set up a 2000 rupee auto-transfer for the 1st."
+    }
+   ],
+   "emph": [
+    "quit",
+    "tiny"
+   ]
+  },
+  {
+   "text": "Day 5, still going. On the 1st, 2000 rupees went to savings.",
+   "scene": "phone",
+   "mood": "happy",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "app",
+     "screen": "done",
+     "days": 5,
+     "action": "Tell Mummy the real number this time."
+    }
+   ],
+   "emph": [
+    "still",
+    "2000"
+   ]
+  },
+  {
+   "text": "Type your one sentence into ManifestAI. Link in bio.",
+   "scene": "terrace",
+   "mood": "happy",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "comment",
+     "text": "YOUR GOAL?",
+     "x": 760,
+     "y": 470
+    }
+   ],
+   "emph": [
+    "your",
+    "ManifestAI"
+   ]
+  }
+ ]
+}
