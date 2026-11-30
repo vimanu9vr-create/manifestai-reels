@@ -1,5 +1,16 @@
 # Daily ManifestAI content — runbook
 
+## What's working (updated 2026-11-30)
+From reports/2026-W48.md — tiny numbers, treat as early signals. Account median = 2 IG likes/post; beat that.
+- **Post every slot.** 25–28 Nov had no posts (12 of 21 slots missed). A short, good post beats a missed one.
+- Hooks that name one recognisable failure moment did best: "You quit on day 4" (21 day challenge) and "Your mirror affirmations feel fake" (3 likes in <8 h, best start yet). Prefer this over generic-affirmation hooks.
+- Cartoon reels started stronger than Pexels story-voice (median 1 like). Keep cartoon.
+- "Comment your generic affirmation / the day you quit" got 0 comments on every post. Test a one-word CTA instead: "Comment 2027 and I'll write your line" (the only comments ever on this account came from one-word/number CTAs or a direct question).
+- Evening reel-2 beat morning reel-1 on 29 Nov: give reel-2 the strongest topic. Never post the carousel within 30 min of a reel; keep it at ~1 PM.
+- YouTube gives 12–16 views per Short whatever the topic; career/generic-affirmation titles got the most. Keep keyword-first YouTube titles.
+- December: lead with seasonal keywords (new year affirmations, manifest 2027, vision board 2027); untested clusters to try this week: money (₹), sleep, 369 method.
+- Try two reels at 25–30 s this week (current 39–46 s) to compare.
+
 Three posts a day, each made by its own scheduled run. Every run is told its SLOT:
 
 | slot | goes live (IST) | what | where | folder |

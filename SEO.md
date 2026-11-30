@@ -25,17 +25,19 @@ and what is spoken (both apps transcribe audio). So the keyword must appear in t
 ## 4. Keyword bank (refresh with research; seasonal first)
 Seasonal now (Dec–Jan): `vision board 2027`, `manifest 2027`, `new year affirmations`, `2027 goals`, `new year manifestation`.
 
+Order updated 2026-11-30 (reports/2026-W48.md): seasonal first, then clusters with the best early signals (self-love/mirror, habits/day-4) and untested clusters to try (money, sleep, methods). Early signals only — small numbers.
+
 | cluster | primary keywords | niche hashtags |
 |---|---|---|
 | affirmations (highest volume) | affirmations, daily affirmations, positive affirmations, affirmations that actually work, why affirmations don't work | #affirmations #dailyaffirmations #positiveaffirmations |
-| money | money affirmations, abundance affirmations, manifest money, wealth mindset | #moneyaffirmations #abundancemindset #manifestmoney |
 | self-love / confidence | self love affirmations, confidence affirmations, mirror affirmations (rising) | #selflove #confidence #mirrorwork |
-| love | love affirmations, manifest love, manifest a relationship | #loveaffirmations #manifestlove |
+| habits | 21 day challenge, morning routine affirmations, consistency | #21daychallenge #morningroutine |
+| money | money affirmations, abundance affirmations, manifest money, wealth mindset | #moneyaffirmations #abundancemindset #manifestmoney |
 | career | manifest dream job, career affirmations, affirmations for success | #careergoals #successmindset |
 | methods | how to manifest, manifestation techniques, 369 method, 55x5 method, scripting manifestation, future self journaling | #369method #scripting #manifestationtips |
-| law of attraction | law of attraction, manifestation for beginners, manifesting tips | #lawofattraction #manifestation #manifesting |
 | sleep / night | sleep affirmations, night affirmations, affirmations before bed | #sleepaffirmations #nightroutine |
-| habits | 21 day challenge, morning routine affirmations, consistency | #21daychallenge #morningroutine |
+| love | love affirmations, manifest love, manifest a relationship | #loveaffirmations #manifestlove |
+| law of attraction | law of attraction, manifestation for beginners, manifesting tips | #lawofattraction #manifestation #manifesting |
 | app | manifestation app, affirmation app, AI affirmations | #manifestai #manifestationapp |
 
 ## 5. Check before posting
