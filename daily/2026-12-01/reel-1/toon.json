@@ -1,0 +1,184 @@
+{
+ "name": "ManifestAI_2026-12-01_reel-1",
+ "title": "NOT ON\nJAN 1ST.",
+ "outfit": "kurta_teal",
+ "story": {
+  "moment": "December 1st, January 1st again: Asha's 2026 list has zero ticks and she plans to start 'from January 1st', like every year",
+  "want": "to actually start her morning walk, instead of saving it for another new year",
+  "stakes": "a fourth year of the same list; new year affirmations that last until January 4th",
+  "loop": "what does she do differently this December?",
+  "payoff_shot": 4,
+  "app_turn": 2
+ },
+ "shots": [
+  {
+   "text": "You're not starting on January 1st. You never do.",
+   "scene": "desk",
+   "mood": [
+    "determined",
+    "sad"
+   ],
+   "pose": "hold",
+   "props": [
+    {
+     "type": "calendar",
+     "text": [
+      "JAN 1",
+      "JAN 4"
+     ],
+     "switch": 0.55,
+     "x": 880,
+     "y": 600
+    }
+   ],
+   "emph": [
+    "never"
+   ]
+  },
+  {
+   "text": "December 1st. Same new year affirmations, still zero ticks.",
+   "scene": "kitchen",
+   "mood": [
+    "think",
+    "tired"
+   ],
+   "pose": "think",
+   "props": [
+    {
+     "type": "thought",
+     "text": "NEW YEAR\nNEW ME",
+     "faded": true,
+     "x": 760,
+     "y": 330
+    }
+   ],
+   "emph": [
+    "new year affirmations",
+    "zero"
+   ]
+  },
+  {
+   "text": "But tonight, you type one goal into ManifestAI.",
+   "scene": "phone",
+   "mood": "think",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "app",
+     "screen": "type",
+     "typed": "Walk 20 minutes every morning. Start tomorrow, not on January 1st."
+    }
+   ],
+   "emph": [
+    "tonight",
+    "ManifestAI"
+   ]
+  },
+  {
+   "text": "It writes your own line: I don't wait for January.",
+   "scene": "phone",
+   "mood": "surprised",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "app",
+     "screen": "anchor",
+     "line": "I don't wait for January. At 7 AM, I walk for 20 minutes.",
+     "more": [
+      "Small steps still count.",
+      "My mornings are mine.",
+      "Day by day, not someday."
+     ]
+    }
+   ],
+   "emph": [
+    "own line",
+    "January"
+   ]
+  },
+  {
+   "text": "December 2nd, 7 AM. Twenty minutes walked.",
+   "scene": "park",
+   "outfit": "yoga",
+   "mood": "determined",
+   "pose": "down",
+   "props": [
+    {
+     "type": "calendar",
+     "text": [
+      "DEC 2"
+     ],
+     "x": 880,
+     "y": 600
+    }
+   ],
+   "emph": [
+    "Twenty",
+    "walked"
+   ]
+  },
+  {
+   "text": "Day 4, you want to quit. ManifestAI's coach says: ten minutes.",
+   "scene": "phone",
+   "mood": [
+    "tired",
+    "determined"
+   ],
+   "pose": "phone",
+   "props": [
+    {
+     "type": "app",
+     "screen": "coach",
+     "ask": "Day 4. It's cold. Can I skip today?",
+     "reply": "Day 4 is where you usually stop, not where it stops working. Do the short version.",
+     "action": "Walk 10 minutes. Shoes by the door tonight."
+    }
+   ],
+   "emph": [
+    "quit",
+    "ten"
+   ]
+  },
+  {
+   "text": "December 31st, you're not starting. You're on day 30.",
+   "scene": "terrace",
+   "outfit": "festive",
+   "mood": "happy",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "calendar",
+     "text": [
+      "DEC 31",
+      "DAY 30"
+     ],
+     "switch": 0.5,
+     "x": 880,
+     "y": 600
+    }
+   ],
+   "emph": [
+    "not starting"
+   ]
+  },
+  {
+   "text": "Send this to your \"from January\" friend.",
+   "scene": "terrace",
+   "outfit": "festive",
+   "mood": "happy",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "comment",
+     "text": "FROM\nJAN 1?",
+     "x": 760,
+     "y": 470
+    }
+   ],
+   "emph": [
+    "send",
+    "January"
+   ]
+  }
+ ]
+}
