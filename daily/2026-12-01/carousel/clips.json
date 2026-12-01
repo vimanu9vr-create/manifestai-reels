@@ -1,0 +1,62 @@
+{
+ "photos": [
+  {
+   "id": 7429463,
+   "url": "https://www.pexels.com/photo/person-writing-on-a-paper-7429463/",
+   "by": "cottonbro studio",
+   "query": "notebook full of handwriting on desk"
+  },
+  {
+   "id": 7080726,
+   "url": "https://www.pexels.com/photo/anonymous-woman-writing-with-feather-7080726/",
+   "by": "furkanfdemir",
+   "query": "woman writing in journal by window morning"
+  },
+  {
+   "id": 8139402,
+   "url": "https://www.pexels.com/photo/close-up-photo-of-indian-bank-notes-clipped-on-rope-8139402/",
+   "by": "DEV ROY",
+   "query": "indian rupee notes in hand"
+  },
+  {
+   "id": 12899137,
+   "url": "https://www.pexels.com/photo/blonde-businesswoman-in-white-shirt-12899137/",
+   "by": "Mizuno K",
+   "query": "woman eyes closed calm thinking"
+  },
+  {
+   "id": 29509515,
+   "url": "https://www.pexels.com/photo/minimalist-september-calendar-page-29509515/",
+   "by": "Matheus Bertelli",
+   "query": "calendar with days crossed off"
+  },
+  {
+   "id": 12679992,
+   "url": "https://www.pexels.com/photo/a-woman-using-smartphone-12679992/",
+   "by": "Anna Shvets",
+   "query": "woman typing on phone smiling"
+  },
+  {
+   "id": 37972517,
+   "url": "https://www.pexels.com/photo/active-woman-tying-running-shoes-outdoors-37972517/",
+   "by": "CRISTIAN CAMILO  ESTRADA",
+   "query": "woman lacing running shoes morning"
+  },
+  {
+   "id": 25524240,
+   "url": "https://www.pexels.com/photo/open-book-on-nightstand-25524240/",
+   "by": "Book Hut",
+   "query": "candle and notebook on bedside table at night"
+  }
+ ],
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg",
+  "slide_07.jpg",
+  "slide_08.jpg"
+ ]
+}

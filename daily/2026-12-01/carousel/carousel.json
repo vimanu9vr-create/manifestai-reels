@@ -1,0 +1,13 @@
+{
+ "name": "ManifestAI_2026-12-01_Carousel",
+ "slides": [
+  {"title": "Your 369 notebook is full. Your life isn't.", "query": "notebook full of handwriting on desk"},
+  {"title": "The 369 method, done properly", "body": "One line: 3 times in the morning, 6 in the afternoon, 9 before bed. Most people get the line wrong, not the count.", "query": "woman writing in journal by window morning"},
+  {"title": "Mistake 1: a line with no life in it", "body": "Before: \"I am rich.\" After: \"On the 1st, I move 3,000 rupees to savings before I spend anything.\"", "query": "indian rupee notes in hand"},
+  {"title": "Mistake 2: copying on autopilot", "body": "Eighteen lines while scrolling is just handwriting practice. Write slowly. On the last 9, picture the moment it is done.", "query": "woman eyes closed calm thinking"},
+  {"title": "Mistake 3: a new line every day", "body": "A new line each morning is a new start each morning. Keep one line for all 21 days.", "query": "calendar with days crossed off"},
+  {"title": "Stuck on what to write?", "body": "Type your goal into ManifestAI in one sentence. It writes a line about your own life, plus a streak for the day you'd quit.", "query": "woman typing on phone smiling"},
+  {"title": "Mistake 4: writing, then nothing", "body": "After the 9 at night, add one small step for tomorrow. The method helps you plan it. You still have to do it.", "query": "woman lacing running shoes morning"},
+  {"title": "Save this for tonight's 9", "body": "Your checklist: one specific line, same line for 21 days, written slowly, one small step after.", "query": "candle and notebook on bedside table at night", "cta": true}
+ ]
+}
