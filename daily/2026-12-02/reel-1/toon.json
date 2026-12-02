@@ -1,0 +1,166 @@
+{
+ "name": "ManifestAI_2026-12-02_reel-1",
+ "title": "1:40 AM.\nBIG DAY TOMORROW.",
+ "outfit": "pajamas",
+ "story": {
+  "moment": "1:40 AM, the night before Asha's 10 AM presentation, still awake",
+  "want": "to fall asleep before a big day instead of replaying it all night",
+  "stakes": "walks into every big day exhausted; 'I sleep deeply' just makes her brain argue",
+  "loop": "what does she do differently tonight?",
+  "payoff_shot": 4,
+  "app_turn": 2
+ },
+ "shots": [
+  {
+   "text": "1:40 AM. You never sleep before big days.",
+   "scene": "room_night",
+   "mood": [
+    "think",
+    "tired"
+   ],
+   "pose": "down",
+   "props": [
+    {
+     "type": "icons",
+     "items": [
+      "briefcase"
+     ],
+     "x": 870,
+     "y": 700
+    }
+   ],
+   "emph": [
+    "never",
+    "sleep"
+   ]
+  },
+  {
+   "text": "But your sleep affirmations? Your brain just replays the 10 AM slides.",
+   "scene": "room_night",
+   "mood": [
+    "calm",
+    "sad"
+   ],
+   "pose": "namaste",
+   "props": [
+    {
+     "type": "thought",
+     "text": "I SLEEP\nDEEPLY",
+     "faded": true,
+     "x": 760,
+     "y": 320
+    }
+   ],
+   "emph": [
+    "sleep",
+    "affirmations"
+   ]
+  },
+  {
+   "text": "So she types the real worry into ManifestAI.",
+   "scene": "phone",
+   "mood": "think",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "app",
+     "screen": "type",
+     "typed": "I can't sleep before my 10 AM presentation. I keep replaying the slides."
+    }
+   ],
+   "emph": [
+    "real",
+    "ManifestAI"
+   ]
+  },
+  {
+   "text": "It writes her own line for tonight.",
+   "scene": "phone",
+   "mood": "surprised",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "app",
+     "screen": "anchor",
+     "line": "My slides are ready. Tomorrow's 10 AM can wait until morning.",
+     "more": [
+      "I wrote it down, so I can let it go.",
+      "Rest is part of my preparation.",
+      "One slow breath at a time."
+     ]
+    }
+   ],
+   "emph": [
+    "own",
+    "tonight"
+   ]
+  },
+  {
+   "text": "Three worries on paper. Notebook shut. One slow breath.",
+   "scene": "balcony",
+   "mood": [
+    "think",
+    "calm"
+   ],
+   "pose": "hold",
+   "props": [
+    {
+     "type": "notebook"
+    }
+   ],
+   "emph": [
+    "three",
+    "breath"
+   ]
+  },
+  {
+   "text": "The coach: phone down, sleep track on.",
+   "scene": "phone",
+   "mood": "calm",
+   "pose": "phone",
+   "props": [
+    {
+     "type": "app",
+     "screen": "coach",
+     "ask": "1:40 AM. Big presentation at 10. My brain won't stop.",
+     "reply": "Your slides are done. Tonight's job is rest, not rehearsal.",
+     "action": "Write 3 worries on paper, then play a sleep track."
+    }
+   ],
+   "emph": [
+    "coach",
+    "sleep"
+   ]
+  },
+  {
+   "text": "10 AM, same slides. But this time, she slept.",
+   "scene": "street",
+   "outfit": "office",
+   "mood": "happy",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "sparkles"
+    }
+   ],
+   "emph": [
+    "slept"
+   ]
+  },
+  {
+   "text": "Tonight, type your worry into ManifestAI. Link in bio.",
+   "scene": "room_night",
+   "mood": "calm",
+   "pose": "down",
+   "props": [
+    {
+     "type": "zzz"
+    }
+   ],
+   "emph": [
+    "tonight",
+    "ManifestAI"
+   ]
+  }
+ ]
+}
