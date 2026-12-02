@@ -1,0 +1,28 @@
+{
+ "name": "reel",
+ "style": "toon",
+ "format": "story",
+ "hook": {
+  "text": "Four problems every Indian kitchen has. First, the dhaniya rots by Thursday."
+ },
+ "beats": [
+  {
+   "text": "Second, Meera buys jeera, then finds two packets already at home."
+  },
+  {
+   "text": "Third, the same dal shows up four times this week."
+  },
+  {
+   "text": "Fourth, everyone asks what's for dinner, and nobody has an answer."
+  },
+  {
+   "text": "So I'm building SpiceBox. It tracks your stock, so nothing gets forgotten."
+  },
+  {
+   "text": "It plans the week without repeats, and writes the shopping list."
+  },
+  {
+   "text": "Join the free early-access list. Link in bio."
+  }
+ ]
+}

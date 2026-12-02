@@ -19,21 +19,27 @@ Indian households, mostly the person who decides meals (25–45, any gender), En
 - Planned price: ₹199/month (a free version will exist). Only mention price if the reel is about pricing; never promise a launch date.
 - The app is NOT launched. CTA is always the free early-access list ("link in bio" on Instagram, the link in the YouTube description).
 - Never promise DMs (nobody answers them). Comment prompts must be answerable in a comment ("comment 1, 2 or 3").
-- No emoji inside reel text (the font can't draw them). Emoji are fine in captions.
+- No emoji inside reel text or props (the fonts can't draw them). Emoji are fine in captions.
 - Post once per platform per day. Never post twice: check spicebox/log.json for today first.
 
 ## Each run
 1. Date = today in Asia/Kolkata. If `spicebox/log.json` has an entry with this date, stop quietly.
-2. **Pick the reel.** If `spicebox/queue/` has a folder, use the lowest-numbered one (it already has reel.json, post.json, reel.mp4).
-   Otherwise write a new one: take the next unused idea from `spicebox/PLAN.md` (check `log.json` hooks so you don't repeat),
-   look at the last reels' numbers if available, and write `spicebox/daily/YYYY-MM-DD/reel.json` + `post.json` in the same shape
-   as the queued ones (copy `queue`-style JSON from git history or `daily/` examples). Reel = 4–6 scenes, 12–17 s total;
-   scene 1 is the hook (≤8 words, `bg: dark`, `brand: false`); last scene `bg: gold`, `brand: false`, logo + "Early access: link in bio".
-   Scene HTML uses classes from `tools/engine.html`: `.h` `.m` `.s` `.muted` `.hl` `.chips/.chip` `.card` + `.tag ok|miss`,
-   `.row` + `.num`, `.logo` (with `{LOGO}`), `.cta`, `.phone/.screen`; animate with `class='el' data-in='<sec>' data-a='rise|pop|left'`.
-   Text must fit: `.h` ≤ ~22 characters per line, keep every scene ≤ ~30 words.
-   Render: `python3 spicebox/tools/render_reel.py spicebox/daily/YYYY-MM-DD/reel.json`, then LOOK at `contact.jpg`
-   (nothing cut off, nothing overlapping, readable). Fix and re-render until clean.
+2. **Pick the reel.** Every reel is a **2D cartoon with Kokoro voice** (our own character Meera, mustard kurta + braid,
+   in drawn Indian scenes; voice `af_heart`; big word-by-word captions). If `spicebox/queue/` has a folder, use the
+   lowest-numbered one (toon.json, post.json and reel.mp4 are ready). Otherwise write a new one: take the next unused idea
+   from `spicebox/PLAN.md` (check `log.json` hooks so you don't repeat), and write `spicebox/daily/YYYY-MM-DD/toon.json`
+   + `post.json` in the same shape as `spicebox/docs/example-toon.json` and the queued/past folders.
+   - toon.json follows the repo's `TOON.md` (read it: scenes, moods, poses, props, story rules), with these SpiceBox changes:
+     `"name": "reel"`; character defaults to Meera (don't set ManifestAI outfits like kurta_teal); app shots use
+     `{"type": "app", "screen": "cook" | "dabba" | "plan" | "shopping" | "cta"}` (see the header of
+     `spicebox/tools/build_spicebox_toon.py`), never ManifestAI's screens or `phone_ui`; the LAST shot is always
+     `scene: phone` + `screen: cta` + a line ending "Link in bio."; best scenes: kitchen, street (kirana/commute),
+     terrace, room_night, cafe, desk, park, phone. 6–7 shots, each ONE sentence ≤ 14 words, 22–32 s total.
+   - Thought bubbles: put them at `"x": 840, "y": 620` so they don't cover the title.
+   - Build: `python3 spicebox/tools/build_spicebox_toon.py spicebox/daily/YYYY-MM-DD/toon.json` (about 1 min; needs
+     `pip install --break-system-packages -q kokoro-onnx soundfile pycairo`; it downloads Kokoro and fonts itself).
+     LOOK at `_build_toon/contact.jpg` (one frame per shot): nothing covering her face or the title, app text readable,
+     scene fits the line. Fix and rebuild until clean. Never commit `_build_toon/`.
 3. If you used a queue folder, `git mv` it to `spicebox/daily/YYYY-MM-DD/`. Commit + push (identity "ManifestAI reels bot" / reels-bot@users.noreply.github.com).
    Video URL = `https://raw.githubusercontent.com/vimanu9vr-create/manifestai-reels/<commit sha>/spicebox/daily/YYYY-MM-DD/reel.mp4`; `curl -sI` it, expect 200.
 4. **Publish with Zapier, always passing the SpiceBox connection_id / account explicitly** (the defaults belong to ManifestAI):

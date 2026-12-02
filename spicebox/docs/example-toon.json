@@ -1,0 +1,125 @@
+{
+ "title": "AAJ KYA\nBANAYE?",
+ "story": {
+  "moment": "7 pm, Meera opens the fridge and has no plan for dinner",
+  "want": "to cook from what's already at home instead of ordering",
+  "payoff_shot": 3,
+  "app_turn": 2
+ },
+ "shots": [
+  {
+   "text": "It's 7 pm, and Meera has no idea what to cook tonight.",
+   "scene": "kitchen",
+   "mood": [
+    "think",
+    "tired"
+   ],
+   "pose": "think",
+   "props": [
+    {
+     "type": "thought",
+     "text": "DINNER?",
+     "x": 840,
+     "y": 620
+    }
+   ],
+   "emph": [
+    "cook"
+   ]
+  },
+  {
+   "text": "The fridge looks empty, so she's about to order food again.",
+   "scene": "street",
+   "mood": "sad",
+   "pose": "phone",
+   "emph": [
+    "order"
+   ]
+  },
+  {
+   "text": "Then she opens SpiceBox to see what's already at home.",
+   "scene": "phone",
+   "mood": "surprised",
+   "pose": "down",
+   "props": [
+    {
+     "type": "app",
+     "screen": "dabba",
+     "low": [
+      "Haldi"
+     ]
+    }
+   ],
+   "emph": [
+    "SpiceBox"
+   ]
+  },
+  {
+   "text": "Dal, rice, tomatoes and an onion. That's three dinners right there.",
+   "scene": "phone",
+   "mood": "happy",
+   "pose": "down",
+   "props": [
+    {
+     "type": "app",
+     "screen": "cook",
+     "dishes": [
+      {
+       "name": "Dal tadka + jeera rice",
+       "have": true
+      },
+      {
+       "name": "Tomato rice + aloo fry",
+       "have": true
+      },
+      {
+       "name": "Palak paneer + roti",
+       "missing": "paneer"
+      }
+     ]
+    }
+   ],
+   "emph": [
+    "three"
+   ]
+  },
+  {
+   "text": "Twenty-five minutes later, hot dal tadka is on the table.",
+   "scene": "kitchen",
+   "mood": "happy",
+   "pose": "down",
+   "props": [
+    {
+     "type": "sparkles"
+    }
+   ],
+   "emph": [
+    "dal"
+   ]
+  },
+  {
+   "text": "No delivery, no wasted tomatoes, and dinner sorted.",
+   "scene": "terrace",
+   "mood": "calm",
+   "pose": "namaste",
+   "emph": [
+    "sorted"
+   ]
+  },
+  {
+   "text": "SpiceBox is coming soon. Join the free early-access list, link in bio.",
+   "scene": "phone",
+   "mood": "happy",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "app",
+     "screen": "cta"
+    }
+   ],
+   "emph": [
+    "free"
+   ]
+  }
+ ]
+}

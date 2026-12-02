@@ -4,3 +4,5 @@ models/
 _build_toon/
 __pycache__/
 _build_session/
+spicebox/**/_build_toon/
+*.resolved.json

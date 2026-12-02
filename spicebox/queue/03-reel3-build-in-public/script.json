@@ -1,0 +1,28 @@
+{
+ "name": "reel",
+ "style": "toon",
+ "format": "story",
+ "hook": {
+  "text": "Day one of building an app that answers: what should we cook today?"
+ },
+ "beats": [
+  {
+   "text": "Every evening, Meera stands in her kitchen with the same question."
+  },
+  {
+   "text": "SpiceBox checks what's already at home and shows what you can cook."
+  },
+  {
+   "text": "Missing one thing? It adds it to the shopping list for you."
+  },
+  {
+   "text": "It even plans the week, so the same dal doesn't repeat every day."
+  },
+  {
+   "text": "Which feature should I build first? Comment one, two or three."
+  },
+  {
+   "text": "Free early access is open now. Link in bio."
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "title": "BUILDING\nIN PUBLIC",
+ "story": {
+  "moment": "Day 1: building an app for the 7 pm question 'what should we cook today?'",
+  "want": "to never be stuck on dinner again",
+  "payoff_shot": 2,
+  "app_turn": 2
+ },
+ "shots": [
+  {
+   "text": "Day one of building an app that answers: what should we cook today?",
+   "scene": "desk",
+   "mood": "determined",
+   "pose": "hold",
+   "props": [
+    {
+     "type": "notebook"
+    }
+   ],
+   "emph": [
+    "one"
+   ]
+  },
+  {
+   "text": "Every evening, Meera stands in her kitchen with the same question.",
+   "scene": "kitchen",
+   "mood": "think",
+   "pose": "think",
+   "props": [
+    {
+     "type": "thought",
+     "text": "AAJ KYA\nBANAYE?",
+     "x": 840,
+     "y": 620
+    }
+   ],
+   "emph": [
+    "same"
+   ]
+  },
+  {
+   "text": "SpiceBox checks what's already at home and shows what you can cook.",
+   "scene": "phone",
+   "mood": "surprised",
+   "pose": "down",
+   "props": [
+    {
+     "type": "app",
+     "screen": "cook",
+     "dishes": [
+      {
+       "name": "Aloo gobi + roti",
+       "have": true
+      },
+      {
+       "name": "Moong dal + rice",
+       "have": true
+      },
+      {
+       "name": "Paneer bhurji",
+       "missing": "paneer"
+      }
+     ]
+    }
+   ],
+   "emph": [
+    "SpiceBox"
+   ]
+  },
+  {
+   "text": "Missing one thing? It adds it to the shopping list for you.",
+   "scene": "phone",
+   "mood": "happy",
+   "pose": "down",
+   "props": [
+    {
+     "type": "app",
+     "screen": "shopping",
+     "items": [
+      "Paneer 200 g",
+      "Dhaniya bunch",
+      "Curd 400 g"
+     ]
+    }
+   ],
+   "emph": [
+    "shopping"
+   ]
+  },
+  {
+   "text": "It even plans the week, so the same dal doesn't repeat every day.",
+   "scene": "phone",
+   "mood": "happy",
+   "pose": "down",
+   "props": [
+    {
+     "type": "app",
+     "screen": "plan",
+     "days": [
+      [
+       "Mon",
+       "Moong dal + rice"
+      ],
+      [
+       "Tue",
+       "Bhindi + roti"
+      ],
+      [
+       "Wed",
+       "Rajma chawal"
+      ],
+      [
+       "Thu",
+       "Idli sambar"
+      ],
+      [
+       "Fri",
+       "Veg biryani"
+      ]
+     ]
+    }
+   ],
+   "emph": [
+    "week"
+   ]
+  },
+  {
+   "text": "Which feature should I build first? Comment one, two or three.",
+   "scene": "cafe",
+   "mood": "happy",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "comment",
+     "text": "1, 2 OR 3?"
+    }
+   ],
+   "emph": [
+    "first"
+   ]
+  },
+  {
+   "text": "Free early access is open now. Link in bio.",
+   "scene": "phone",
+   "mood": "happy",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "app",
+     "screen": "cta"
+    }
+   ],
+   "emph": [
+    "Free"
+   ]
+  }
+ ],
+ "name": "reel"
+}

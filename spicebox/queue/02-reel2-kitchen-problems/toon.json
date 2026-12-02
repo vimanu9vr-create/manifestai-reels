@@ -1,0 +1,161 @@
+{
+ "title": "4 KITCHEN\nPROBLEMS",
+ "story": {
+  "moment": "Thursday, the dhaniya Meera bought on Monday has gone bad",
+  "want": "a kitchen where nothing is wasted or forgotten",
+  "payoff_shot": 4,
+  "app_turn": 4
+ },
+ "shots": [
+  {
+   "text": "Four problems every Indian kitchen has. First, the dhaniya rots by Thursday.",
+   "scene": "kitchen",
+   "mood": [
+    "surprised",
+    "sad"
+   ],
+   "pose": "think",
+   "props": [
+    {
+     "type": "thought",
+     "text": "DHANIYA\nAGAIN?",
+     "x": 840,
+     "y": 620
+    }
+   ],
+   "emph": [
+    "dhaniya"
+   ]
+  },
+  {
+   "text": "Second, Meera buys jeera, then finds two packets already at home.",
+   "scene": "street",
+   "mood": "surprised",
+   "pose": "phone",
+   "props": [
+    {
+     "type": "comment",
+     "text": "2 PACKETS?"
+    }
+   ],
+   "emph": [
+    "jeera"
+   ]
+  },
+  {
+   "text": "Third, the same dal shows up four times this week.",
+   "scene": "terrace",
+   "mood": "tired",
+   "pose": "down",
+   "props": [
+    {
+     "type": "calendar",
+     "text": [
+      "MON: DAL",
+      "THU: DAL"
+     ],
+     "switch": 0.5
+    }
+   ],
+   "emph": [
+    "same"
+   ]
+  },
+  {
+   "text": "Fourth, everyone asks what's for dinner, and nobody has an answer.",
+   "scene": "room_night",
+   "mood": "think",
+   "pose": "think",
+   "props": [
+    {
+     "type": "thought",
+     "text": "WHAT'S\nDINNER?",
+     "x": 840,
+     "y": 620
+    }
+   ],
+   "emph": [
+    "dinner"
+   ]
+  },
+  {
+   "text": "So I'm building SpiceBox. It tracks your stock, so nothing gets forgotten.",
+   "scene": "phone",
+   "mood": "happy",
+   "pose": "down",
+   "props": [
+    {
+     "type": "app",
+     "screen": "dabba",
+     "low": [
+      "Jeera"
+     ]
+    }
+   ],
+   "emph": [
+    "SpiceBox"
+   ]
+  },
+  {
+   "text": "It plans the week without repeats, and writes the shopping list.",
+   "scene": "phone",
+   "mood": "happy",
+   "pose": "down",
+   "props": [
+    {
+     "type": "app",
+     "screen": "plan",
+     "days": [
+      [
+       "Mon",
+       "Rajma chawal"
+      ],
+      [
+       "Tue",
+       "Aloo gobi + roti"
+      ],
+      [
+       "Wed",
+       "Sambar rice"
+      ],
+      [
+       "Thu",
+       "Dal tadka + rice"
+      ],
+      [
+       "Fri",
+       "Chole + puri"
+      ],
+      [
+       "Sat",
+       "Veg pulao"
+      ],
+      [
+       "Sun",
+       "Paneer + roti"
+      ]
+     ]
+    }
+   ],
+   "emph": [
+    "week"
+   ]
+  },
+  {
+   "text": "Join the free early-access list. Link in bio.",
+   "scene": "phone",
+   "mood": "happy",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "app",
+     "screen": "cta"
+    }
+   ],
+   "emph": [
+    "free"
+   ]
+  }
+ ],
+ "name": "reel"
+}
