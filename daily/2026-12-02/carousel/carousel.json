@@ -1,0 +1,13 @@
+{
+ "name": "ManifestAI_2026-12-02_Carousel",
+ "slides": [
+  {"title": "Your confidence affirmations don't know about Monday's meeting", "query": "nervous woman in office meeting room"},
+  {"title": "Why \"I am confident\" goes quiet", "body": "It names no moment. When your hands are cold before the meeting, your brain has nothing to hold on to.", "query": "woman hands clasped anxious at desk"},
+  {"title": "Moment 1: the 10 AM meeting", "body": "Before: \"I am confident.\" After: \"At 10 AM, I say my point first, in one sentence, before anyone else.\"", "query": "woman speaking in business meeting"},
+  {"title": "Moment 2: the family function", "body": "Before: \"I don't care what people think.\" After: \"When they ask about marriage, I smile, say 'not yet', and change the topic.\"", "query": "indian family gathering festive dinner"},
+  {"title": "Moment 3: the appraisal talk", "body": "Before: \"I deserve more.\" After: \"On Friday, I say the number once, then I stop talking and wait.\"", "query": "woman confident handshake office"},
+  {"title": "Not sure what your moment is?", "body": "Type the moment you shrink into ManifestAI in one sentence. It writes a line for that moment, plus a 5-minute daily practice.", "query": "close up hands typing on smartphone"},
+  {"title": "Moment 4: the mirror on a bad day", "body": "Before: \"I love everything about myself.\" After: \"Today I talk to myself the way I'd talk to my best friend.\"", "query": "woman reflection in bathroom mirror"},
+  {"title": "Send this to someone with a big day this week", "body": "The rule: name the moment, one action you control, said the night before.", "query": "two friends laughing with coffee", "cta": true}
+ ]
+}

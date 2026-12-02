@@ -1,0 +1,62 @@
+{
+ "photos": [
+  {
+   "id": 12911174,
+   "url": "https://www.pexels.com/photo/overworked-woman-in-office-12911174/",
+   "by": "Mizuno K",
+   "query": "nervous woman in office meeting room"
+  },
+  {
+   "id": 7876196,
+   "url": "https://www.pexels.com/photo/a-man-and-a-woman-inside-a-law-office-7876196/",
+   "by": "kaboompics",
+   "query": "woman hands clasped anxious at desk"
+  },
+  {
+   "id": 7876497,
+   "url": "https://www.pexels.com/photo/a-woman-talking-while-holding-a-pencil-7876497/",
+   "by": "kaboompics",
+   "query": "woman speaking in business meeting"
+  },
+  {
+   "id": 8818739,
+   "url": "https://www.pexels.com/photo/people-praying-over-dinner-8818739/",
+   "by": "Yan Krukau",
+   "query": "indian family gathering festive dinner"
+  },
+  {
+   "id": 7875948,
+   "url": "https://www.pexels.com/photo/happy-woman-in-white-long-sleeves-sitting-on-the-table-7875948/",
+   "by": "kaboompics",
+   "query": "woman confident handshake office"
+  },
+  {
+   "id": 13660674,
+   "url": "https://www.pexels.com/photo/person-in-black-long-sleeve-shirt-holding-mobile-phone-13660674/",
+   "by": "Wolf  Art",
+   "query": "close up hands typing on smartphone"
+  },
+  {
+   "id": 8946369,
+   "url": "https://www.pexels.com/photo/a-woman-in-bathrobe-standing-by-the-window-8946369/",
+   "by": "KoolShooters",
+   "query": "woman reflection in bathroom mirror"
+  },
+  {
+   "id": 5080832,
+   "url": "https://www.pexels.com/photo/man-and-woman-holding-mugs-while-sitting-on-sand-5080832/",
+   "by": "cottonbro studio",
+   "query": "two friends laughing with coffee"
+  }
+ ],
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg",
+  "slide_07.jpg",
+  "slide_08.jpg"
+ ]
+}
