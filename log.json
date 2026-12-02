@@ -1,588 +1,588 @@
 [
- {
-  "date": "2026-11-24",
-  "posted_at_utc": "2026-11-24T14:49Z",
-  "hook": "\"I am abundant\" for 3 weeks. Your brain said no.",
-  "format": "story-voice (Pexels + Kokoro af_heart)",
-  "duration_s": 39.33,
-  "cta": "comment generic affirmation -> I'll rewrite it",
-  "instagram_media_id": "18134476402706165",
-  "youtube_id": "39nRZlHGojY",
-  "youtube_url": "https://www.youtube.com/shorts/39nRZlHGojY",
-  "clips": [
-   {
-    "id": 5681759,
-    "url": "https://www.pexels.com/video/person-decorating-a-cake-5681759/",
-    "by": "cottonbro studio",
-    "query": "woman sitting alone by window morning light"
-   },
-   {
-    "id": 8802295,
-    "url": "https://www.pexels.com/video/woman-applying-facial-cream-8802295/",
-    "by": "Mike Jones",
-    "query": "woman looking in bathroom mirror"
-   },
-   {
-    "id": 36207178,
-    "url": "https://www.pexels.com/video/rainy-cityscape-view-from-a-high-rise-building-36207178/",
-    "by": "Şeyhmus Kino",
-    "query": "woman looking out rainy window"
-   },
-   {
-    "id": 6381008,
-    "url": "https://www.pexels.com/video/a-person-holding-a-cup-of-coffee-6381008/",
-    "by": "Liza Summer",
-    "query": "hands holding coffee cup on table"
-   },
-   {
-    "id": 7698438,
-    "url": "https://www.pexels.com/video/person-writing-on-a-notebook-7698438/",
-    "by": "MART  PRODUCTION",
-    "query": "hand writing in notebook close up"
-   },
-   {
-    "id": 4872898,
-    "url": "https://www.pexels.com/video/person-typing-on-a-laptop-4872898/",
-    "by": "Tima Miroshnichenko",
-    "query": "typing on laptop at desk"
-   },
-   {
-    "id": 7017762,
-    "url": "https://www.pexels.com/video/grandma-using-her-cellphone-7017762/",
-    "by": "RDNE Stock project",
-    "query": "woman using phone in cafe"
-   },
-   {
-    "id": 39872700,
-    "url": "https://www.pexels.com/video/dramatic-sunrise-over-urban-skyline-39872700/",
-    "by": "Manish Ratna Buddhacharya",
-    "query": "sunrise over city skyline"
-   }
-  ],
-  "slot": "reel-1",
-  "type": "reel",
-  "folder": "daily/2026-11-24"
- },
- {
-  "date": "2026-11-24",
-  "slot": "carousel",
-  "type": "carousel",
-  "folder": "daily/2026-11-24/carousel",
-  "hook": "5 affirmations your brain is quietly rejecting",
-  "slides": 8,
-  "cta": "save + comment your generic affirmation",
-  "instagram_media_id": "18426144739157308",
-  "photos": [
-   {
-    "id": 6382485,
-    "url": "https://www.pexels.com/photo/dreamy-woman-with-crossed-legs-sitting-near-window-6382485/",
-    "by": "Liza Summer",
-    "query": "woman sitting alone thinking by window"
-   },
-   {
-    "id": 6633602,
-    "url": "https://www.pexels.com/photo/credit-cards-lying-on-a-table-and-shopping-bags-on-the-floor-6633602/",
-    "by": "Cup of  Couple",
-    "query": "empty wallet on wooden table"
-   },
-   {
-    "id": 40080977,
-    "url": "https://www.pexels.com/photo/minimalist-bathroom-interior-with-circular-mirror-40080977/",
-    "by": "Kosart Studio",
-    "query": "bathroom mirror soft light"
-   },
-   {
-    "id": 36560575,
-    "url": "https://www.pexels.com/photo/misty-morning-landscape-with-trees-in-fog-36560575/",
-    "by": "Peter Dyllong",
-    "query": "foggy morning field"
-   },
-   {
-    "id": 30667874,
-    "url": "https://www.pexels.com/photo/raindrops-on-window-with-gloomy-background-30667874/",
-    "by": "Bade Saba",
-    "query": "rain on window"
-   },
-   {
-    "id": 9300721,
-    "url": "https://www.pexels.com/photo/laptop-in-an-empty-office-9300721/",
-    "by": "Mikhail Nilov",
-    "query": "laptop on desk in quiet room"
-   },
-   {
-    "id": 5583621,
-    "url": "https://www.pexels.com/photo/a-person-writing-on-white-notebook-5583621/",
-    "by": "Thirdman",
-    "query": "hand writing in notebook"
-   },
-   {
-    "id": 35061559,
-    "url": "https://www.pexels.com/photo/serene-sunrise-over-calm-lake-water-35061559/",
-    "by": "Rino Adamo",
-    "query": "sunrise over calm water"
-   }
-  ]
- },
- {
-  "date": "2026-11-24",
-  "slot": "blog",
-  "type": "blog",
-  "keyword": "affirmations that actually work",
-  "url": "https://vimanu9vr-create.github.io/manifestai-reels/posts/affirmations-that-actually-work.html"
- },
- {
-  "date": "2026-11-29",
-  "slot": "blog",
-  "type": "blog",
-  "keyword": "vision board 2027",
-  "url": "https://vimanu9vr-create.github.io/manifestai-reels/posts/vision-board-2027.html"
- },
- {
-  "date": "2026-11-29",
-  "slot": "carousel",
-  "type": "carousel",
-  "keyword": "vision board 2027",
-  "folder": "daily/2026-11-29/carousel",
-  "hook": "Your vision board 2027 will be behind a pile of clothes by March",
-  "format": "carousel-steps",
-  "cta": "save + send to friend",
-  "instagram_media_id": "18125399495064954"
- },
- {
-  "date": "2026-11-29",
-  "slot": "reel-1",
-  "type": "reel",
-  "keyword": "career affirmations",
-  "folder": "daily/2026-11-29/reel-1",
-  "posted_at_utc": "2026-11-29T02:46Z",
-  "hook": "\"I am successful\" won't get you through Monday's interview.",
-  "format": "story-voice (Pexels + Kokoro af_heart)",
-  "duration_s": 42.8,
-  "cta": "write your line down tonight (day, time, one action, one number)",
-  "instagram_media_id": "18119239124157416",
-  "instagram_url": "https://www.instagram.com/reel/DgTyJFUMtIU/",
-  "youtube_id": "22AUH2sh4wQ",
-  "youtube_url": "https://www.youtube.com/shorts/22AUH2sh4wQ",
-  "clips": [
-   {
-    "id": 7644024,
-    "url": "https://www.pexels.com/video/woman-on-a-job-interview-7644024/",
-    "by": "MART  PRODUCTION",
-    "query": "young woman nervous waiting for job interview"
-   },
-   {
-    "id": 7986737,
-    "url": "https://www.pexels.com/video/woman-using-smartphone-7986737/",
-    "by": "SHVETS production",
-    "query": "woman lying in bed looking at phone at night"
-   },
-   {
-    "id": 5439077,
-    "url": "https://www.pexels.com/video/man-reading-an-applicant-s-resume-5439077/",
-    "by": "Tima Miroshnichenko",
-    "query": "man reading resume papers at desk"
-   },
-   {
-    "id": 6563972,
-    "url": "https://www.pexels.com/video/woman-sitting-by-the-glass-window-holding-a-disposable-coffee-cup-6563972/",
-    "by": "Mikhail Nilov",
-    "query": "woman thinking looking out window"
-   },
-   {
-    "id": 39425781,
-    "url": "https://www.pexels.com/video/cozy-evening-writing-scene-with-laptop-39425781/",
-    "by": "Sergei Starostin",
-    "query": "hand writing in notebook at desk"
-   },
-   {
-    "id": 7326751,
-    "url": "https://www.pexels.com/video/a-man-looking-at-himself-in-the-mirror-7326751/",
-    "by": "PNW Production",
-    "query": "man looking at reflection in bathroom mirror"
-   },
-   {
-    "id": 15689201,
-    "url": "https://www.pexels.com/video/close-up-view-of-a-person-using-a-smartphone-15689201/",
-    "by": "Ali  Alcántara",
-    "query": "person typing on smartphone close up"
-   },
-   {
-    "id": 6533038,
-    "url": "https://www.pexels.com/video/elegant-woman-posing-with-briefcase-6533038/",
-    "by": "cottonbro studio",
-    "query": "confident woman walking into office building"
-   }
-  ]
- },
- {
-  "date": "2026-11-29",
-  "slot": "reel-2",
-  "type": "reel",
-  "keyword": "21 day challenge",
-  "folder": "daily/2026-11-29/reel-2",
-  "posted_at_utc": "2026-11-29T13:46Z",
-  "hook": "You never quit on day 1. You quit on day 4, again.",
-  "format": "story-voice (Pexels + Kokoro af_heart)",
-  "duration_s": 45.77,
-  "cta": "comment the day you usually quit -> I'll say what to change",
-  "instagram_media_id": "18140033047638917",
-  "instagram_url": "https://www.instagram.com/reel/DgU9qb2KZ5N/",
-  "youtube_id": "RWNt72mL6UM",
-  "youtube_url": "https://www.youtube.com/shorts/RWNt72mL6UM",
-  "clips": [
-   {
-    "id": 8086494,
-    "url": "https://www.pexels.com/video/a-woman-throwing-a-crumpled-paper-8086494/",
-    "by": "Ron Lach",
-    "query": "woman tired closing notebook at desk"
-   },
-   {
-    "id": 6940837,
-    "url": "https://www.pexels.com/video/woman-writing-in-her-notebook-at-midnight-6940837/",
-    "by": "cottonbro studio",
-    "query": "woman writing in journal at night"
-   },
-   {
-    "id": 9787494,
-    "url": "https://www.pexels.com/video/a-woman-lying-in-bed-using-her-phone-9787494/",
-    "by": "Marcus Aurelius",
-    "query": "woman lying on bed scrolling phone"
-   },
-   {
-    "id": 7279743,
-    "url": "https://www.pexels.com/video/woman-sitting-by-the-window-7279743/",
-    "by": "MART  PRODUCTION",
-    "query": "woman staring out window thoughtful"
-   },
-   {
-    "id": 7128684,
-    "url": "https://www.pexels.com/video/students-studying-together-7128684/",
-    "by": "cottonbro studio",
-    "query": "student studying with books at desk"
-   },
-   {
-    "id": 7628769,
-    "url": "https://www.pexels.com/video/woman-sitting-on-bed-doing-yoga-7628769/",
-    "by": "ArtHouse Studio",
-    "query": "woman breathing meditating on bed morning"
-   },
-   {
-    "id": 10374888,
-    "url": "https://www.pexels.com/video/close-up-on-man-hand-scrolling-phone-gallery-10374888/",
-    "by": "RDNE Stock project",
-    "query": "person using smartphone app close up"
-   },
-   {
-    "id": 4076743,
-    "url": "https://www.pexels.com/video/close-up-shot-of-a-woman-texting-4076743/",
-    "by": "KATRIN  BOLOVTSOVA",
-    "query": "young woman smiling typing message on smartphone sofa"
-   }
-  ]
- },
- {
-  "date": "2026-11-30",
-  "slot": "blog",
-  "type": "blog",
-  "keyword": "new year affirmations",
-  "url": "https://vimanu9vr-create.github.io/manifestai-reels/posts/new-year-affirmations.html"
- },
- {
-  "date": "2026-11-30",
-  "slot": "reel-1",
-  "type": "reel",
-  "keyword": "mirror affirmations",
-  "folder": "daily/2026-11-30/reel-1",
-  "posted_at_utc": "2026-11-30T02:47Z",
-  "hook": "Your mirror affirmations feel fake. You're not wrong.",
-  "format": "cartoon (build_toon + Kokoro af_heart)",
-  "duration_s": 41.42,
-  "cta": "comment the one mirror line you could actually believe today -> I'll help shrink it",
-  "instagram_media_id": "18120223007021983",
-  "instagram_url": "https://www.instagram.com/reel/DgWXJhTA_7I/",
-  "youtube_id": "_b9buh4vTmE",
-  "youtube_url": "https://www.youtube.com/shorts/_b9buh4vTmE",
-  "scenes": [
-   "mirror",
-   "mirror",
-   "room_night",
-   "room_night",
-   "room_morning",
-   "office",
-   "phone",
-   "terrace"
-  ],
-  "outfits": [
-   "kurta_maroon",
-   "kurta_maroon",
-   "pajamas",
-   "pajamas",
-   "kurta_maroon",
-   "office",
-   "kurta_maroon",
-   "kurta_maroon"
-  ],
-  "clips": [],
-  "metrics_seen": {
-   "ig_likes": {
-    "2026-11-29 reel-2 (pexels)": 2,
-    "2026-11-29 reel-1 (pexels)": 0
-   },
-   "yt_views": {
-    "22AUH2sh4wQ": 14,
-    "RWNt72mL6UM": 12
-   }
+  {
+    "date": "2026-11-24",
+    "posted_at_utc": "2026-11-24T14:49Z",
+    "hook": "\"I am abundant\" for 3 weeks. Your brain said no.",
+    "format": "story-voice (Pexels + Kokoro af_heart)",
+    "duration_s": 39.33,
+    "cta": "comment generic affirmation -> I'll rewrite it",
+    "instagram_media_id": "18134476402706165",
+    "youtube_id": "39nRZlHGojY",
+    "youtube_url": "https://www.youtube.com/shorts/39nRZlHGojY",
+    "clips": [
+      {
+        "id": 5681759,
+        "url": "https://www.pexels.com/video/person-decorating-a-cake-5681759/",
+        "by": "cottonbro studio",
+        "query": "woman sitting alone by window morning light"
+      },
+      {
+        "id": 8802295,
+        "url": "https://www.pexels.com/video/woman-applying-facial-cream-8802295/",
+        "by": "Mike Jones",
+        "query": "woman looking in bathroom mirror"
+      },
+      {
+        "id": 36207178,
+        "url": "https://www.pexels.com/video/rainy-cityscape-view-from-a-high-rise-building-36207178/",
+        "by": "Şeyhmus Kino",
+        "query": "woman looking out rainy window"
+      },
+      {
+        "id": 6381008,
+        "url": "https://www.pexels.com/video/a-person-holding-a-cup-of-coffee-6381008/",
+        "by": "Liza Summer",
+        "query": "hands holding coffee cup on table"
+      },
+      {
+        "id": 7698438,
+        "url": "https://www.pexels.com/video/person-writing-on-a-notebook-7698438/",
+        "by": "MART  PRODUCTION",
+        "query": "hand writing in notebook close up"
+      },
+      {
+        "id": 4872898,
+        "url": "https://www.pexels.com/video/person-typing-on-a-laptop-4872898/",
+        "by": "Tima Miroshnichenko",
+        "query": "typing on laptop at desk"
+      },
+      {
+        "id": 7017762,
+        "url": "https://www.pexels.com/video/grandma-using-her-cellphone-7017762/",
+        "by": "RDNE Stock project",
+        "query": "woman using phone in cafe"
+      },
+      {
+        "id": 39872700,
+        "url": "https://www.pexels.com/video/dramatic-sunrise-over-urban-skyline-39872700/",
+        "by": "Manish Ratna Buddhacharya",
+        "query": "sunrise over city skyline"
+      }
+    ],
+    "slot": "reel-1",
+    "type": "reel",
+    "folder": "daily/2026-11-24"
+  },
+  {
+    "date": "2026-11-24",
+    "slot": "carousel",
+    "type": "carousel",
+    "folder": "daily/2026-11-24/carousel",
+    "hook": "5 affirmations your brain is quietly rejecting",
+    "slides": 8,
+    "cta": "save + comment your generic affirmation",
+    "instagram_media_id": "18426144739157308",
+    "photos": [
+      {
+        "id": 6382485,
+        "url": "https://www.pexels.com/photo/dreamy-woman-with-crossed-legs-sitting-near-window-6382485/",
+        "by": "Liza Summer",
+        "query": "woman sitting alone thinking by window"
+      },
+      {
+        "id": 6633602,
+        "url": "https://www.pexels.com/photo/credit-cards-lying-on-a-table-and-shopping-bags-on-the-floor-6633602/",
+        "by": "Cup of  Couple",
+        "query": "empty wallet on wooden table"
+      },
+      {
+        "id": 40080977,
+        "url": "https://www.pexels.com/photo/minimalist-bathroom-interior-with-circular-mirror-40080977/",
+        "by": "Kosart Studio",
+        "query": "bathroom mirror soft light"
+      },
+      {
+        "id": 36560575,
+        "url": "https://www.pexels.com/photo/misty-morning-landscape-with-trees-in-fog-36560575/",
+        "by": "Peter Dyllong",
+        "query": "foggy morning field"
+      },
+      {
+        "id": 30667874,
+        "url": "https://www.pexels.com/photo/raindrops-on-window-with-gloomy-background-30667874/",
+        "by": "Bade Saba",
+        "query": "rain on window"
+      },
+      {
+        "id": 9300721,
+        "url": "https://www.pexels.com/photo/laptop-in-an-empty-office-9300721/",
+        "by": "Mikhail Nilov",
+        "query": "laptop on desk in quiet room"
+      },
+      {
+        "id": 5583621,
+        "url": "https://www.pexels.com/photo/a-person-writing-on-white-notebook-5583621/",
+        "by": "Thirdman",
+        "query": "hand writing in notebook"
+      },
+      {
+        "id": 35061559,
+        "url": "https://www.pexels.com/photo/serene-sunrise-over-calm-lake-water-35061559/",
+        "by": "Rino Adamo",
+        "query": "sunrise over calm water"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-24",
+    "slot": "blog",
+    "type": "blog",
+    "keyword": "affirmations that actually work",
+    "url": "https://vimanu9vr-create.github.io/manifestai-reels/posts/affirmations-that-actually-work.html"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "blog",
+    "type": "blog",
+    "keyword": "vision board 2027",
+    "url": "https://vimanu9vr-create.github.io/manifestai-reels/posts/vision-board-2027.html"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "carousel",
+    "type": "carousel",
+    "keyword": "vision board 2027",
+    "folder": "daily/2026-11-29/carousel",
+    "hook": "Your vision board 2027 will be behind a pile of clothes by March",
+    "format": "carousel-steps",
+    "cta": "save + send to friend",
+    "instagram_media_id": "18125399495064954"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "reel-1",
+    "type": "reel",
+    "keyword": "career affirmations",
+    "folder": "daily/2026-11-29/reel-1",
+    "posted_at_utc": "2026-11-29T02:46Z",
+    "hook": "\"I am successful\" won't get you through Monday's interview.",
+    "format": "story-voice (Pexels + Kokoro af_heart)",
+    "duration_s": 42.8,
+    "cta": "write your line down tonight (day, time, one action, one number)",
+    "instagram_media_id": "18119239124157416",
+    "instagram_url": "https://www.instagram.com/reel/DgTyJFUMtIU/",
+    "youtube_id": "22AUH2sh4wQ",
+    "youtube_url": "https://www.youtube.com/shorts/22AUH2sh4wQ",
+    "clips": [
+      {
+        "id": 7644024,
+        "url": "https://www.pexels.com/video/woman-on-a-job-interview-7644024/",
+        "by": "MART  PRODUCTION",
+        "query": "young woman nervous waiting for job interview"
+      },
+      {
+        "id": 7986737,
+        "url": "https://www.pexels.com/video/woman-using-smartphone-7986737/",
+        "by": "SHVETS production",
+        "query": "woman lying in bed looking at phone at night"
+      },
+      {
+        "id": 5439077,
+        "url": "https://www.pexels.com/video/man-reading-an-applicant-s-resume-5439077/",
+        "by": "Tima Miroshnichenko",
+        "query": "man reading resume papers at desk"
+      },
+      {
+        "id": 6563972,
+        "url": "https://www.pexels.com/video/woman-sitting-by-the-glass-window-holding-a-disposable-coffee-cup-6563972/",
+        "by": "Mikhail Nilov",
+        "query": "woman thinking looking out window"
+      },
+      {
+        "id": 39425781,
+        "url": "https://www.pexels.com/video/cozy-evening-writing-scene-with-laptop-39425781/",
+        "by": "Sergei Starostin",
+        "query": "hand writing in notebook at desk"
+      },
+      {
+        "id": 7326751,
+        "url": "https://www.pexels.com/video/a-man-looking-at-himself-in-the-mirror-7326751/",
+        "by": "PNW Production",
+        "query": "man looking at reflection in bathroom mirror"
+      },
+      {
+        "id": 15689201,
+        "url": "https://www.pexels.com/video/close-up-view-of-a-person-using-a-smartphone-15689201/",
+        "by": "Ali  Alcántara",
+        "query": "person typing on smartphone close up"
+      },
+      {
+        "id": 6533038,
+        "url": "https://www.pexels.com/video/elegant-woman-posing-with-briefcase-6533038/",
+        "by": "cottonbro studio",
+        "query": "confident woman walking into office building"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "reel-2",
+    "type": "reel",
+    "keyword": "21 day challenge",
+    "folder": "daily/2026-11-29/reel-2",
+    "posted_at_utc": "2026-11-29T13:46Z",
+    "hook": "You never quit on day 1. You quit on day 4, again.",
+    "format": "story-voice (Pexels + Kokoro af_heart)",
+    "duration_s": 45.77,
+    "cta": "comment the day you usually quit -> I'll say what to change",
+    "instagram_media_id": "18140033047638917",
+    "instagram_url": "https://www.instagram.com/reel/DgU9qb2KZ5N/",
+    "youtube_id": "RWNt72mL6UM",
+    "youtube_url": "https://www.youtube.com/shorts/RWNt72mL6UM",
+    "clips": [
+      {
+        "id": 8086494,
+        "url": "https://www.pexels.com/video/a-woman-throwing-a-crumpled-paper-8086494/",
+        "by": "Ron Lach",
+        "query": "woman tired closing notebook at desk"
+      },
+      {
+        "id": 6940837,
+        "url": "https://www.pexels.com/video/woman-writing-in-her-notebook-at-midnight-6940837/",
+        "by": "cottonbro studio",
+        "query": "woman writing in journal at night"
+      },
+      {
+        "id": 9787494,
+        "url": "https://www.pexels.com/video/a-woman-lying-in-bed-using-her-phone-9787494/",
+        "by": "Marcus Aurelius",
+        "query": "woman lying on bed scrolling phone"
+      },
+      {
+        "id": 7279743,
+        "url": "https://www.pexels.com/video/woman-sitting-by-the-window-7279743/",
+        "by": "MART  PRODUCTION",
+        "query": "woman staring out window thoughtful"
+      },
+      {
+        "id": 7128684,
+        "url": "https://www.pexels.com/video/students-studying-together-7128684/",
+        "by": "cottonbro studio",
+        "query": "student studying with books at desk"
+      },
+      {
+        "id": 7628769,
+        "url": "https://www.pexels.com/video/woman-sitting-on-bed-doing-yoga-7628769/",
+        "by": "ArtHouse Studio",
+        "query": "woman breathing meditating on bed morning"
+      },
+      {
+        "id": 10374888,
+        "url": "https://www.pexels.com/video/close-up-on-man-hand-scrolling-phone-gallery-10374888/",
+        "by": "RDNE Stock project",
+        "query": "person using smartphone app close up"
+      },
+      {
+        "id": 4076743,
+        "url": "https://www.pexels.com/video/close-up-shot-of-a-woman-texting-4076743/",
+        "by": "KATRIN  BOLOVTSOVA",
+        "query": "young woman smiling typing message on smartphone sofa"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "slot": "blog",
+    "type": "blog",
+    "keyword": "new year affirmations",
+    "url": "https://vimanu9vr-create.github.io/manifestai-reels/posts/new-year-affirmations.html"
+  },
+  {
+    "date": "2026-11-30",
+    "slot": "reel-1",
+    "type": "reel",
+    "keyword": "mirror affirmations",
+    "folder": "daily/2026-11-30/reel-1",
+    "posted_at_utc": "2026-11-30T02:47Z",
+    "hook": "Your mirror affirmations feel fake. You're not wrong.",
+    "format": "cartoon (build_toon + Kokoro af_heart)",
+    "duration_s": 41.42,
+    "cta": "comment the one mirror line you could actually believe today -> I'll help shrink it",
+    "instagram_media_id": "18120223007021983",
+    "instagram_url": "https://www.instagram.com/reel/DgWXJhTA_7I/",
+    "youtube_id": "_b9buh4vTmE",
+    "youtube_url": "https://www.youtube.com/shorts/_b9buh4vTmE",
+    "scenes": [
+      "mirror",
+      "mirror",
+      "room_night",
+      "room_night",
+      "room_morning",
+      "office",
+      "phone",
+      "terrace"
+    ],
+    "outfits": [
+      "kurta_maroon",
+      "kurta_maroon",
+      "pajamas",
+      "pajamas",
+      "kurta_maroon",
+      "office",
+      "kurta_maroon",
+      "kurta_maroon"
+    ],
+    "clips": [],
+    "metrics_seen": {
+      "ig_likes": {
+        "2026-11-29 reel-2 (pexels)": 2,
+        "2026-11-29 reel-1 (pexels)": 0
+      },
+      "yt_views": {
+        "22AUH2sh4wQ": 14,
+        "RWNt72mL6UM": 12
+      }
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "slot": "carousel",
+    "type": "carousel",
+    "keyword": "manifest 2027",
+    "secondary_keywords": [
+      "2027 goals",
+      "new year affirmations"
+    ],
+    "folder": "daily/2026-11-30/carousel",
+    "posted_at_utc": "2026-11-30T07:15Z",
+    "hook": "\"This is my year\" fails you by 6 January",
+    "format": "carousel-before-after",
+    "slides": 9,
+    "cta": "save + comment 2027 with your goal (one-word CTA test)",
+    "instagram_media_id": "17994276312085406",
+    "instagram_url": "https://www.instagram.com/p/DgW2EDWHExf/",
+    "commit": "5f833e89672766bea5021422fe1c5a70b5b0f36e",
+    "photos": [
+      {
+        "id": 7550892,
+        "url": "https://www.pexels.com/photo/a-woman-thinking-while-looking-at-paper-7550892/",
+        "by": "Hanna Pad",
+        "query": "tired woman looking at wall calendar"
+      },
+      {
+        "id": 7578754,
+        "url": "https://www.pexels.com/photo/focused-asian-employee-writing-in-diary-at-office-desk-7578754/",
+        "by": "John Diez",
+        "query": "woman writing in notebook at desk"
+      },
+      {
+        "id": 8576783,
+        "url": "https://www.pexels.com/photo/close-up-photo-of-coins-and-banknotes-8576783/",
+        "by": "Ravi Roshan",
+        "query": "indian rupee notes and coins on table"
+      },
+      {
+        "id": 6293199,
+        "url": "https://www.pexels.com/photo/woman-in-gray-hoodie-jogging-on-sidewalk-6293199/",
+        "by": "cottonbro studio",
+        "query": "woman jogging in park sunny morning"
+      },
+      {
+        "id": 3987020,
+        "url": "https://www.pexels.com/photo/person-using-macbook-pro-on-table-3987020/",
+        "by": "Anna Shvets",
+        "query": "woman typing on laptop at home desk"
+      },
+      {
+        "id": 7647961,
+        "url": "https://www.pexels.com/photo/female-professional-standing-in-front-of-a-business-meeting-7647961/",
+        "by": "RDNE Stock project",
+        "query": "woman speaking in office meeting"
+      },
+      {
+        "id": 5199744,
+        "url": "https://www.pexels.com/photo/woman-in-white-sweater-sitting-on-bed-5199744/",
+        "by": "Tima Miroshnichenko",
+        "query": "woman reading book in bed with lamp"
+      },
+      {
+        "id": 28353121,
+        "url": "https://www.pexels.com/photo/a-black-and-white-calendar-with-a-pen-on-top-28353121/",
+        "by": "Natalia S",
+        "query": "open planner notebook with pen on desk"
+      },
+      {
+        "id": 2806697,
+        "url": "https://www.pexels.com/photo/high-rise-buildings-during-sunset-2806697/",
+        "by": "Aldiyar Seitkassymov",
+        "query": "sunrise over city skyline"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "slot": "reel-2",
+    "type": "reel",
+    "keyword": "money affirmations",
+    "secondary_keywords": [
+      "manifest money",
+      "abundance affirmations"
+    ],
+    "folder": "daily/2026-11-30/reel-2",
+    "posted_at_utc": "2026-11-30T13:48Z",
+    "hook": "Your money affirmations don't last past the 20th.",
+    "format": "cartoon (build_toon + Kokoro af_heart)",
+    "duration_s": 38.35,
+    "cta": "comment 20TH if that's the day your salary runs out (one-word CTA test)",
+    "instagram_media_id": "18023188661951912",
+    "instagram_url": "https://www.instagram.com/reel/DgXiufnpwBk/",
+    "youtube_id": "DcSKEZE3LCs",
+    "youtube_url": "https://www.youtube.com/shorts/DcSKEZE3LCs",
+    "commit": "7b770f28cc2402700b30d18b4fd0f2627a241c3d",
+    "scenes": [
+      "balcony",
+      "room_night",
+      "desk",
+      "office",
+      "desk",
+      "phone",
+      "kitchen"
+    ],
+    "outfits": [
+      "kurta_mustard",
+      "pajamas",
+      "kurta_mustard",
+      "office",
+      "kurta_mustard",
+      "kurta_mustard",
+      "kurta_mustard"
+    ],
+    "clips": [],
+    "metrics_seen": {
+      "ig_likes": {
+        "2026-11-30 reel-1 (cartoon)": 7,
+        "2026-11-30 carousel": 0,
+        "2026-11-29 reel-2 (pexels)": 2
+      },
+      "yt_views": {
+        "_b9buh4vTmE": 42,
+        "RWNt72mL6UM": 13,
+        "22AUH2sh4wQ": 14
+      }
+    }
+  },
+  {
+    "date": "2026-12-01",
+    "slot": "blog",
+    "type": "blog",
+    "keyword": "manifest 2027",
+    "url": "https://vimanu9vr-create.github.io/manifestai-reels/posts/manifest-2027.html"
+  },
+  {
+    "date": "2026-12-01",
+    "slot": "reel-1",
+    "type": "reel",
+    "keyword": "new year affirmations",
+    "secondary_keywords": [
+      "2027 goals",
+      "morning routine"
+    ],
+    "folder": "daily/2026-12-01/reel-1",
+    "posted_at_utc": "2026-12-01T02:45Z",
+    "hook": "You're not starting on January 1st. You never do.",
+    "format": "cartoon (build_toon + Kokoro af_heart)",
+    "duration_s": 29.65,
+    "cta": "send this to your \"from January\" friend (send CTA)",
+    "instagram_media_id": "17927944392442496",
+    "instagram_url": "https://www.instagram.com/reel/DgY7qzBsvz8/",
+    "youtube_id": "gY8Q820YNy4",
+    "youtube_url": "https://www.youtube.com/shorts/gY8Q820YNy4",
+    "scenes": [
+      "desk",
+      "kitchen",
+      "phone",
+      "phone",
+      "park",
+      "phone",
+      "terrace",
+      "terrace"
+    ],
+    "outfits": [
+      "kurta_teal",
+      "kurta_teal",
+      "kurta_teal",
+      "kurta_teal",
+      "yoga",
+      "kurta_teal",
+      "festive",
+      "festive"
+    ],
+    "clips": [],
+    "notes": "IG first attempt 'still processing'; waited 3 min, not in New Media, retried once -> posted (single copy verified). Numbers before posting: cartoon mirror reel 7 IG likes/41 YT views, cartoon money reel 1 like/196 YT views vs Pexels reels 1-2 likes/13-14 YT views."
+  },
+  {
+    "date": "2026-12-01",
+    "slot": "carousel",
+    "type": "carousel",
+    "keyword": "369 method",
+    "secondary_keywords": [
+      "manifestation techniques",
+      "2027 goals"
+    ],
+    "folder": "daily/2026-12-01/carousel",
+    "hook": "Your 369 notebook is full. Your life isn't.",
+    "format": "carousel (8 slides, 4 mistakes + checklist, app on slide 6)",
+    "cta": "save for tonight's 9 + comment the line you're writing -> I'll make it specific",
+    "instagram_media_id": "17986964318904350",
+    "photos": [
+      {
+        "id": 7429463,
+        "url": "https://www.pexels.com/photo/person-writing-on-a-paper-7429463/",
+        "by": "cottonbro studio",
+        "query": "notebook full of handwriting on desk"
+      },
+      {
+        "id": 7080726,
+        "url": "https://www.pexels.com/photo/anonymous-woman-writing-with-feather-7080726/",
+        "by": "furkanfdemir",
+        "query": "woman writing in journal by window morning"
+      },
+      {
+        "id": 8139402,
+        "url": "https://www.pexels.com/photo/close-up-photo-of-indian-bank-notes-clipped-on-rope-8139402/",
+        "by": "DEV ROY",
+        "query": "indian rupee notes in hand"
+      },
+      {
+        "id": 12899137,
+        "url": "https://www.pexels.com/photo/blonde-businesswoman-in-white-shirt-12899137/",
+        "by": "Mizuno K",
+        "query": "woman eyes closed calm thinking"
+      },
+      {
+        "id": 29509515,
+        "url": "https://www.pexels.com/photo/minimalist-september-calendar-page-29509515/",
+        "by": "Matheus Bertelli",
+        "query": "calendar with days crossed off"
+      },
+      {
+        "id": 12679992,
+        "url": "https://www.pexels.com/photo/a-woman-using-smartphone-12679992/",
+        "by": "Anna Shvets",
+        "query": "woman typing on phone smiling"
+      },
+      {
+        "id": 37972517,
+        "url": "https://www.pexels.com/photo/active-woman-tying-running-shoes-outdoors-37972517/",
+        "by": "CRISTIAN CAMILO  ESTRADA",
+        "query": "woman lacing running shoes morning"
+      },
+      {
+        "id": 25524240,
+        "url": "https://www.pexels.com/photo/open-book-on-nightstand-25524240/",
+        "by": "Book Hut",
+        "query": "candle and notebook on bedside table at night"
+      }
+    ],
+    "commit": "ffa5f934575e1a9be1cf8e65616d94c64b972ad3",
+    "slides": 8,
+    "posted_at_utc": "2026-12-01T07:20Z"
+  },
+  {
+    "date": "2026-12-02",
+    "slot": "blog",
+    "type": "blog",
+    "keyword": "2027 goals",
+    "url": "https://vimanu9vr-create.github.io/manifestai-reels/posts/2027-goals.html"
   }
- },
- {
-  "date": "2026-11-30",
-  "slot": "carousel",
-  "type": "carousel",
-  "keyword": "manifest 2027",
-  "secondary_keywords": [
-   "2027 goals",
-   "new year affirmations"
-  ],
-  "folder": "daily/2026-11-30/carousel",
-  "posted_at_utc": "2026-11-30T07:15Z",
-  "hook": "\"This is my year\" fails you by 6 January",
-  "format": "carousel-before-after",
-  "slides": 9,
-  "cta": "save + comment 2027 with your goal (one-word CTA test)",
-  "instagram_media_id": "17994276312085406",
-  "instagram_url": "https://www.instagram.com/p/DgW2EDWHExf/",
-  "commit": "5f833e89672766bea5021422fe1c5a70b5b0f36e",
-  "photos": [
-   {
-    "id": 7550892,
-    "url": "https://www.pexels.com/photo/a-woman-thinking-while-looking-at-paper-7550892/",
-    "by": "Hanna Pad",
-    "query": "tired woman looking at wall calendar"
-   },
-   {
-    "id": 7578754,
-    "url": "https://www.pexels.com/photo/focused-asian-employee-writing-in-diary-at-office-desk-7578754/",
-    "by": "John Diez",
-    "query": "woman writing in notebook at desk"
-   },
-   {
-    "id": 8576783,
-    "url": "https://www.pexels.com/photo/close-up-photo-of-coins-and-banknotes-8576783/",
-    "by": "Ravi Roshan",
-    "query": "indian rupee notes and coins on table"
-   },
-   {
-    "id": 6293199,
-    "url": "https://www.pexels.com/photo/woman-in-gray-hoodie-jogging-on-sidewalk-6293199/",
-    "by": "cottonbro studio",
-    "query": "woman jogging in park sunny morning"
-   },
-   {
-    "id": 3987020,
-    "url": "https://www.pexels.com/photo/person-using-macbook-pro-on-table-3987020/",
-    "by": "Anna Shvets",
-    "query": "woman typing on laptop at home desk"
-   },
-   {
-    "id": 7647961,
-    "url": "https://www.pexels.com/photo/female-professional-standing-in-front-of-a-business-meeting-7647961/",
-    "by": "RDNE Stock project",
-    "query": "woman speaking in office meeting"
-   },
-   {
-    "id": 5199744,
-    "url": "https://www.pexels.com/photo/woman-in-white-sweater-sitting-on-bed-5199744/",
-    "by": "Tima Miroshnichenko",
-    "query": "woman reading book in bed with lamp"
-   },
-   {
-    "id": 28353121,
-    "url": "https://www.pexels.com/photo/a-black-and-white-calendar-with-a-pen-on-top-28353121/",
-    "by": "Natalia S",
-    "query": "open planner notebook with pen on desk"
-   },
-   {
-    "id": 2806697,
-    "url": "https://www.pexels.com/photo/high-rise-buildings-during-sunset-2806697/",
-    "by": "Aldiyar Seitkassymov",
-    "query": "sunrise over city skyline"
-   }
-  ]
- },
- {
-  "date": "2026-11-30",
-  "slot": "reel-2",
-  "type": "reel",
-  "keyword": "money affirmations",
-  "secondary_keywords": [
-   "manifest money",
-   "abundance affirmations"
-  ],
-  "folder": "daily/2026-11-30/reel-2",
-  "posted_at_utc": "2026-11-30T13:48Z",
-  "hook": "Your money affirmations don't last past the 20th.",
-  "format": "cartoon (build_toon + Kokoro af_heart)",
-  "duration_s": 38.35,
-  "cta": "comment 20TH if that's the day your salary runs out (one-word CTA test)",
-  "instagram_media_id": "18023188661951912",
-  "instagram_url": "https://www.instagram.com/reel/DgXiufnpwBk/",
-  "youtube_id": "DcSKEZE3LCs",
-  "youtube_url": "https://www.youtube.com/shorts/DcSKEZE3LCs",
-  "commit": "7b770f28cc2402700b30d18b4fd0f2627a241c3d",
-  "scenes": [
-   "balcony",
-   "room_night",
-   "desk",
-   "office",
-   "desk",
-   "phone",
-   "kitchen"
-  ],
-  "outfits": [
-   "kurta_mustard",
-   "pajamas",
-   "kurta_mustard",
-   "office",
-   "kurta_mustard",
-   "kurta_mustard",
-   "kurta_mustard"
-  ],
-  "clips": [],
-  "metrics_seen": {
-   "ig_likes": {
-    "2026-11-30 reel-1 (cartoon)": 7,
-    "2026-11-30 carousel": 0,
-    "2026-11-29 reel-2 (pexels)": 2
-   },
-   "yt_views": {
-    "_b9buh4vTmE": 42,
-    "RWNt72mL6UM": 13,
-    "22AUH2sh4wQ": 14
-   }
-  }
- },
- {
-  "date": "2026-12-01",
-  "slot": "blog",
-  "type": "blog",
-  "keyword": "manifest 2027",
-  "url": "https://vimanu9vr-create.github.io/manifestai-reels/posts/manifest-2027.html"
- },
- {
-  "date": "2026-12-01",
-  "slot": "reel-1",
-  "type": "reel",
-  "keyword": "new year affirmations",
-  "secondary_keywords": [
-   "2027 goals",
-   "morning routine"
-  ],
-  "folder": "daily/2026-12-01/reel-1",
-  "posted_at_utc": "2026-12-01T02:45Z",
-  "hook": "You're not starting on January 1st. You never do.",
-  "format": "cartoon (build_toon + Kokoro af_heart)",
-  "duration_s": 29.65,
-  "cta": "send this to your \"from January\" friend (send CTA)",
-  "instagram_media_id": "17927944392442496",
-  "instagram_url": "https://www.instagram.com/reel/DgY7qzBsvz8/",
-  "youtube_id": "gY8Q820YNy4",
-  "youtube_url": "https://www.youtube.com/shorts/gY8Q820YNy4",
-  "scenes": [
-   "desk",
-   "kitchen",
-   "phone",
-   "phone",
-   "park",
-   "phone",
-   "terrace",
-   "terrace"
-  ],
-  "outfits": [
-   "kurta_teal",
-   "kurta_teal",
-   "kurta_teal",
-   "kurta_teal",
-   "yoga",
-   "kurta_teal",
-   "festive",
-   "festive"
-  ],
-  "clips": [],
-  "notes": "IG first attempt 'still processing'; waited 3 min, not in New Media, retried once -> posted (single copy verified). Numbers before posting: cartoon mirror reel 7 IG likes/41 YT views, cartoon money reel 1 like/196 YT views vs Pexels reels 1-2 likes/13-14 YT views."
- },
- {
-  "date": "2026-12-01",
-  "slot": "carousel",
-  "type": "carousel",
-  "keyword": "369 method",
-  "secondary_keywords": [
-   "manifestation techniques",
-   "2027 goals"
-  ],
-  "folder": "daily/2026-12-01/carousel",
-  "hook": "Your 369 notebook is full. Your life isn't.",
-  "format": "carousel (8 slides, 4 mistakes + checklist, app on slide 6)",
-  "cta": "save for tonight's 9 + comment the line you're writing -> I'll make it specific",
-  "instagram_media_id": "17986964318904350",
-  "photos": [
-   {
-    "id": 7429463,
-    "url": "https://www.pexels.com/photo/person-writing-on-a-paper-7429463/",
-    "by": "cottonbro studio",
-    "query": "notebook full of handwriting on desk"
-   },
-   {
-    "id": 7080726,
-    "url": "https://www.pexels.com/photo/anonymous-woman-writing-with-feather-7080726/",
-    "by": "furkanfdemir",
-    "query": "woman writing in journal by window morning"
-   },
-   {
-    "id": 8139402,
-    "url": "https://www.pexels.com/photo/close-up-photo-of-indian-bank-notes-clipped-on-rope-8139402/",
-    "by": "DEV ROY",
-    "query": "indian rupee notes in hand"
-   },
-   {
-    "id": 12899137,
-    "url": "https://www.pexels.com/photo/blonde-businesswoman-in-white-shirt-12899137/",
-    "by": "Mizuno K",
-    "query": "woman eyes closed calm thinking"
-   },
-   {
-    "id": 29509515,
-    "url": "https://www.pexels.com/photo/minimalist-september-calendar-page-29509515/",
-    "by": "Matheus Bertelli",
-    "query": "calendar with days crossed off"
-   },
-   {
-    "id": 12679992,
-    "url": "https://www.pexels.com/photo/a-woman-using-smartphone-12679992/",
-    "by": "Anna Shvets",
-    "query": "woman typing on phone smiling"
-   },
-   {
-    "id": 37972517,
-    "url": "https://www.pexels.com/photo/active-woman-tying-running-shoes-outdoors-37972517/",
-    "by": "CRISTIAN CAMILO  ESTRADA",
-    "query": "woman lacing running shoes morning"
-   },
-   {
-    "id": 25524240,
-    "url": "https://www.pexels.com/photo/open-book-on-nightstand-25524240/",
-    "by": "Book Hut",
-    "query": "candle and notebook on bedside table at night"
-   }
-  ],
-  "commit": "ffa5f934575e1a9be1cf8e65616d94c64b972ad3",
-  "slides": 8,
-  "posted_at_utc": "2026-12-01T07:20Z"
- },
- {
-  "date": "2026-12-02",
-  "slot": "blog",
-  "type": "blog",
-  "keyword": "2027 goals",
-  "url": "https://vimanu9vr-create.github.io/manifestai-reels/posts/2027-goals.html"
- }
 ]
