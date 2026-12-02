@@ -56,8 +56,36 @@ def hooks(path):
     if best < 75: print("FAIL: best hook < 75 — write another round from different formulas"); sys.exit(1)
     print("HOOK OK")
 
+def script_affirmations(path, s):
+    """Affirmation-list reel (owner's format since 2026-12-02): hook -> "repeat these" -> 5 affirmations -> CTA."""
+    errs = []; hook = s["hook"]["text"]; low = hook.lower(); beats = s["beats"]
+    if len(hook.split()) > 12: errs.append(f"hook is {len(hook.split())} words (<=12, readable in ~2s)")
+    if any(g in low for g in GUARANTEE): errs.append("hook promises a guaranteed result (not allowed)")
+    if low.startswith(BANNED_OPENERS): errs.append("hook opens with a banned opener")
+    if len(beats) != 7: errs.append(f"{len(beats)} beats: want 7 (repeat line + 5 affirmations + CTA)")
+    else:
+        if not re.search(r"repeat|say|read|write", beats[0]["text"].lower()): errs.append("beat 1 should tell them to repeat the affirmations")
+        for i, b in enumerate(beats[1:6], 1):
+            t = b["text"]; tl = t.lower()
+            if len(t.split()) > 14: errs.append(f"affirmation {i} is {len(t.split())} words (<=14)")
+            if not re.match(r"^(\d+\.\s*)?(i\b|i'm\b|my\b|every\b|today\b|money\b|millions\b|love\b|wealth\b|abundance\b)", tl): errs.append(f"affirmation {i} should be first person / present tense: {t!r}")
+            if any(g in tl for g in GUARANTEE): errs.append(f"affirmation {i} promises a guaranteed result")
+        last = beats[6]["text"].lower()
+        if "manifestai" not in last.replace(" ", ""): errs.append("CTA must name ManifestAI")
+        if not re.search(r"download|link in bio|try|type|comment|save|send", last): errs.append("CTA has no action")
+    cj = os.path.join(os.path.dirname(path), "clips.json")
+    if os.path.exists(cj):
+        c = json.load(open(cj)); hs = c.get("hook_seconds"); d = c.get("duration", 0)
+        if hs is not None and hs > 4.5: errs.append(f"hook takes {hs:.1f}s to say (<=4.5s)")
+        if d and not 20 <= d <= 40: errs.append(f"duration {d}s (want 20-40s)")
+    if errs: print("SCRIPT FAIL:\n- " + "\n- ".join(errs)); sys.exit(1)
+    print("SCRIPT OK  (affirmations format)")
+
 def script(path):
     s = json.load(open(path)); errs = []
+    tj = os.path.join(os.path.dirname(path), "toon.json")
+    if s.get("format") == "affirmations" or (os.path.exists(tj) and json.load(open(tj)).get("format") == "affirmations"):
+        return script_affirmations(path, s)
     hook = s["hook"]["text"]; sc, notes = score(hook)
     if sc < 75: errs.append(f"hook scores {sc} (<75): {'; '.join(notes)}")
     hw = len(hook.split())

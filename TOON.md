@@ -4,6 +4,12 @@ Both daily reels are cartoon reels built with `tools/build_toon.py`: our own cha
 hair bun) in drawn scenes, Kokoro `af_heart` narration, and big 1–2 word captions that pop in time with the voice
 (key words in yellow). Everything is drawn in code: no stock footage, no AI video, no cost, and never anyone else's characters.
 
+## Affirmation-list reels (the format since 2026-12-02, see DAILY.md top)
+Add `"format": "affirmations"` (no `story` needed). Shots: hook question → "Repeat these 5 affirmations…" → 5 affirmations →
+CTA. Each affirmation shot gets `{"type": "card", "label": "1 / 5", "text": "<the full affirmation>"}`: a plum card with a
+yellow border in the upper third showing the whole line (optional `size`, default 64; `y`, default 190). Don't add a
+second big prop to a card shot. Working example: `docs/example-affirmations-toon.json`.
+
 ## toon.json
 Write `daily/YYYY-MM-DD/<slot>/toon.json`. The builder renders it and also writes `script.json` + `clips.json`,
 so `hook_check.py script` and `seo_check.py` work exactly as before.

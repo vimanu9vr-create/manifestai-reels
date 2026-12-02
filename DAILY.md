@@ -1,5 +1,31 @@
 # Daily ManifestAI content — runbook
 
+## ⚠️ REEL FORMAT (owner, 2026-12-02): affirmation-list reels. This overrides the story rules in §3 and TOON.md "story".
+The owner rejected the Asha story reels ("content is not good"). Every reel is now an **affirmation list**, built with
+`tools/build_toon.py` using `"format": "affirmations"` in toon.json. Template the owner gave (copy its shape exactly;
+full working toon.json in `docs/example-affirmations-toon.json`):
+1. **HOOK (0–3 s)** — a direct question naming the desire: "Do you want to manifest millions and attract financial abundance?"
+2. **REPEAT (3–5 s)** — "Repeat these 5 affirmations for the next 7 days!"
+3. **5 AFFIRMATIONS (5–25 s)** — five first-person, present-tense lines, ≤ 14 words each, e.g. "I am a magnet for money,
+   wealth and abundance." / "Millions are possible for me, and I believe in my potential." / "I attract opportunities that
+   help me grow financially." / "I am worthy of living a life of financial freedom." / "Every day, I am becoming more
+   confident, successful and abundant." Each one is on screen as a `card` prop (label "1 / 5" … "5 / 5") so it can be read
+   and screenshotted, and narrated.
+4. **CTA (last shot)** — "Stop just dreaming about X. Start building your daily Y mindset. Download ManifestAI and make your
+   manifestation journey personal!" (`scene: phone`, `app` type screen with the goal typed in).
+- Topic rotates daily, never the same two days running (check log.json `keyword`): money/abundance, self-love/confidence,
+  love, career/dream job, health/glow-up, sleep/calm, new year 2027, gratitude, exams/students. Keep it India-friendly.
+- One shot per line, a new scene per affirmation (≥ 5 different scenes), one reel-level outfit that fits the topic.
+- Hooks: write ≥ 5 options in hooks.txt in the owner's style (a "Do you want to…?" question, or "Repeat this if…"),
+  pick the clearest. The 75-point hook score is NOT required for this format.
+- Still not allowed (ASCI/CCPA, MARKETING.md §5): the account itself promising results ("this WILL make you rich",
+  "guaranteed", "in 7 days you'll get…"). First-person affirmations ("I am a magnet for money") are fine.
+- QC: `python3 tools/hook_check.py script .../script.json` (auto-detects the format: 7 beats, first-person affirmations,
+  CTA names ManifestAI, hook ≤ 4.5 s, 20–40 s) and `seo_check.py` (primary keyword spoken in the hook or first 2 beats,
+  e.g. "money affirmations", "abundance", "self love affirmations"). Then build → look at contact.jpg → publish as before.
+- Caption: keyword in the first line, the 5 affirmations listed, "Save this and repeat it for 7 days", 3–5 hashtags.
+- The story-reel rules below (§3 story spine, Asha arcs, turn by beat 2, payoff by 60%) no longer apply to reels.
+
 ## What's working (updated 2026-11-30)
 From reports/2026-W48.md — tiny numbers, treat as early signals. Account median = 2 IG likes/post; beat that.
 - **Post every slot.** 25–28 Nov had no posts (12 of 21 slots missed). A short, good post beats a missed one.

@@ -610,6 +610,27 @@ def draw_char(c, x, y, s, t, mood, mouth, blink, pose, held=None, outfit=None):
 def pop(p):  # 0..1 -> overshoot scale
     p = max(0, min(1, p)); return 1 + 0.25 * math.sin(p * math.pi) if p < 1 else 1
 
+def prop_card(c, pr, t, f):
+    """Affirmation card in the upper third: the whole line stays readable (and screenshot-able).
+    {"type": "card", "text": "I am ...", "label": "1 / 5"}"""
+    msg = pr.get("text", ""); label = pr.get("label", ""); y0 = pr.get("y", 190); fsz = pr.get("size", 64)
+    a = min(1, f * 8) if f < 0.125 else 1
+    c.select_font_face(CAP_FONT); c.set_font_size(fsz)
+    lines, cur = [], ""
+    for w in msg.split():
+        tryl = (cur + " " + w).strip()
+        if c.text_extents(tryl).x_advance > 860 and cur: lines.append(cur); cur = w
+        else: cur = tryl
+    if cur: lines.append(cur)
+    lh = fsz * 1.18; top = 70 if label else 40; h = top + len(lines) * lh + 40
+    c.save(); c.translate(0, (1 - a) * -40)
+    rr(c, 70, y0, 940, h, 40); rgb(c, (0.24, 0.10, 0.30), 0.82 * a); c.fill()
+    rr(c, 70, y0, 940, h, 40); rgb(c, (1, 0.86, 0.18), a); c.set_line_width(6); c.stroke()
+    if label: text(c, label, 540, y0 + 48, 40, (1, 0.86, 0.18), a=a)
+    for i, ln in enumerate(lines):
+        text(c, ln, 540, y0 + top + lh * i + lh / 2, fsz, (1, 1, 1), sw=10, a=a)
+    c.restore()
+
 def prop_calendar(c, pr, t, f, cx):
     x, y, s = pr.get("x", 830), pr.get("y", 640), pr.get("s", 1.0)
     labels = pr.get("text", ["DAY 4"]); sw = pr.get("switch", 0.6)
@@ -1031,6 +1052,7 @@ def main():
             elif ty == "phone_ui": prop_phone_ui(c, pr, tt, f)
             elif ty == "comment": prop_comment(c, pr, tt, f)
             elif ty == "app": prop_app(c, pr, tt, f)
+            elif ty == "card": prop_card(c, pr, tt, f)
         if si == 0 and cfg.get("title"):
             lines = cfg["title"].split("\n")
             for li, ln in enumerate(lines):
@@ -1057,7 +1079,7 @@ def main():
     for i, im in enumerate(ims): sheet.paste(im, ((i % 5) * 270, (i // 5) * 480))
     sheet.save(os.path.join(bdir, "contact.jpg"), quality=85)
     # files the existing QC tools read (hook_check.py script / seo_check.py)
-    json.dump({"name": cfg["name"], "style": "toon", "hook": {"text": cfg["shots"][0]["text"]},
+    json.dump({"name": cfg["name"], "style": "toon", "format": cfg.get("format", "story"), "hook": {"text": cfg["shots"][0]["text"]},
                "beats": [{"text": s["text"]} for s in cfg["shots"][1:]]}, open(os.path.join(d, "script.json"), "w"), indent=1, ensure_ascii=False)
     json.dump({"clips": [], "style": "toon", "duration": round(total, 2), "hook_seconds": round(shots[0]["speech_end"], 2)},
               open(os.path.join(d, "clips.json"), "w"), indent=1)
