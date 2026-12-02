@@ -699,5 +699,17 @@
         "query": "two friends laughing with coffee"
       }
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "slot": "longform",
+    "type": "long-form",
+    "keyword": "morning affirmations",
+    "title": "10 Minute Morning Affirmations for 2027 | Confidence, Abundance & Peace",
+    "duration": 615.0,
+    "youtube_id": "5EsJc_CrZ4M",
+    "folder": "longform/2026-12-02",
+    "thumbnail_set": false,
+    "notes": "custom thumbnail refused: channel not phone-verified"
   }
 ]
