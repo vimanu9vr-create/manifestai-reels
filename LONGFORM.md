@@ -1,6 +1,6 @@
 # Daily long-form YouTube session (10–12 min) — runbook
 
-One guided affirmation session EVERY DAY on YouTube (not Instagram), live ~7 PM IST (owner, 2026-12-02).
+One guided affirmation session EVERY DAY on YouTube (not Instagram), live ~6:30 PM IST = 8 AM New York, 1 PM London (owner, 2026-12-02).
 Folder: `longform/YYYY-MM-DD/`. If `log.json` already has an entry with today's date and `"slot": "longform"`, stop.
 Built with `tools/build_session.py` (16:9, Asha's scene on the left, the line in big type on the right, Kokoro `af_heart`
 at 0.88 speed, a soft pad made in code, no third-party music). First one: `longform/2026-12-02/` (morning affirmations 2027).
