@@ -2,7 +2,7 @@
 
 One guided affirmation session EVERY DAY on YouTube (not Instagram), live ~6:30 PM IST = 8 AM New York, 1 PM London (owner, 2026-12-02).
 Folder: `longform/YYYY-MM-DD/`. If `log.json` already has an entry with today's date and `"slot": "longform"`, stop.
-Built with `tools/build_session.py` (16:9, Asha's scene on the left, the line in big type on the right, Kokoro `af_heart`
+Built with `tools/build_session.py` (16:9, fully animated: lip-sync to the voice, blinking, breathing rings, slow camera drift; Asha's scene on the left, the line in big type on the right, Kokoro `af_heart`
 at 0.88 speed, a soft pad made in code, no third-party music). First one: `longform/2026-12-02/` (morning affirmations 2027).
 
 ## 1. Pick the theme
@@ -21,7 +21,7 @@ Title shape: "10 Minute <Theme> Affirmations | <benefit>, <benefit> & <benefit>"
 - Target 10:00–12:00. If short, add affirmations (≈ 15 s each) rather than longer silences.
 
 ## 3. Build + QC
-`python3 tools/build_session.py longform/YYYY-MM-DD/session.json` (~3–4 min). Check: ffprobe 1920x1080 30 fps h264+aac,
+`python3 tools/build_session.py longform/YYYY-MM-DD/session.json` (~15 min: every frame is drawn so her lips follow the voice; run it in the background with nohup and poll, since a single shell call times out at 10 min). Check: ffprobe 1920x1080 30 fps h264+aac,
 600–720 s, file < 95 MB (GitHub raw limit 100 MB); look at `_build_session/contact.jpg` and the `_Thumb.jpg`
 (text readable at phone size, her face friendly, nothing cut off).
 
