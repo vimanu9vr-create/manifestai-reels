@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """ManifestAI long-form YouTube session (16:9, ~10-12 min): a guided affirmation session.
 
-  python3 tools/build_session.py weekly/YYYY-MM-DD/session.json
+  python3 tools/build_session.py longform/YYYY-MM-DD/session.json
 
 session.json:
 {
