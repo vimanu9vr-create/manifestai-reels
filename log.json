@@ -584,5 +584,42 @@
     "type": "blog",
     "keyword": "2027 goals",
     "url": "https://vimanu9vr-create.github.io/manifestai-reels/posts/2027-goals.html"
+  },
+  {
+    "date": "2026-12-02",
+    "slot": "reel-1",
+    "keyword": "sleep affirmations",
+    "type": "reel",
+    "folder": "daily/2026-12-02/reel-1",
+    "hook": "1:40 AM. You never sleep before big days.",
+    "format": "cartoon (build_toon + Kokoro af_heart)",
+    "cta": "type tonight's worry into ManifestAI, link in bio (app CTA)",
+    "duration": 28.54,
+    "instagram_media_id": "18172793851433565",
+    "instagram_url": "https://www.instagram.com/reel/DgbgqMVCHal/",
+    "youtube_id": "8re6FwTQuXU",
+    "commit": "de2126bddb22af5cee4d42984fcccd5144629957",
+    "scenes": [
+      "room_night",
+      "room_night",
+      "phone",
+      "phone",
+      "balcony",
+      "phone",
+      "street",
+      "room_night"
+    ],
+    "outfits": [
+      "pajamas",
+      "pajamas",
+      "pajamas",
+      "pajamas",
+      "pajamas",
+      "pajamas",
+      "office",
+      "pajamas"
+    ],
+    "clips": [],
+    "notes": "IG first publish returned 'still processing'; after 3 min the reel wasn't on the account, retried once -> posted once."
   }
 ]
