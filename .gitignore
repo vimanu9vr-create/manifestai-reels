@@ -3,3 +3,4 @@ _build/
 models/
 _build_toon/
 __pycache__/
+_build_session/
