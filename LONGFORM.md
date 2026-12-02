@@ -15,7 +15,7 @@ Title shape: "10 Minute <Theme> Affirmations | <benefit>, <benefit> & <benefit>"
 ## 2. Write `session.json` (copy `longform/2026-12-02/session.json` and change the words)
 - Welcome (4 lines) → Breathe (3 slow breaths, `hint` "Breathe in"/"Breathe out", 3–4 s pauses) → 3 parts × 12
   affirmations (`repeat_pause` 6) → Visualise (5–6 lines, 3–5 s pauses) → Close (save it, ManifestAI line, goodbye).
-- Affirmations: first person, present tense, ≤ 14 words, believable, India-friendly (₹, exams, family) where it fits.
+- Affirmations: first person, present tense, ≤ 14 words, believable, universal (worldwide audience: no currency symbols or country-specific details).
   No promises of results or cures (MARKETING.md §5); sleep/anxiety sessions say they are not medical advice in the description.
 - Each part its own scene + mood; change outfit only when the scene changes. `thumb` = 2 words, `thumb_badge` "10 MIN".
 - Target 10:00–12:00. If short, add affirmations (≈ 15 s each) rather than longer silences.

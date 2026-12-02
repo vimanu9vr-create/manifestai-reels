@@ -1,6 +1,6 @@
 # Weekly growth report (Mondays)
 
-Goal: tell the owner in 2 minutes what worked last week and change next week's plan accordingly. India-first account.
+Goal: tell the owner in 2 minutes what worked last week and change next week's plan accordingly. Worldwide audience (owner, 2026-12-02); when YouTube reports by country, note the top countries.
 
 ## Data (last 7 days, plus the 7 before for comparison)
 - `log.json`: every post (slot, type, hook, keyword, cta, format, ids), blog posts.

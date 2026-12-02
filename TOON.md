@@ -32,7 +32,7 @@ so `hook_check.py script` and `seo_check.py` work exactly as before.
 - `title`: the hook boiled down to ≤ 6 words (use `\n` for a line break). It stays on screen during the whole hook, so the reel works with the sound off.
 - `story` (required): the spine the hook opens, written BEFORE the hooks. `hook_check.py script` reads it from toon.json.
   ```json
-  "story": {"moment": "20th of the month, 11 PM, Asha checks her account: ₹2400 left",
+  "story": {"moment": "20th of the month, 11 PM, Asha checks her account: almost nothing left",
             "want": "to stop running out before payday",
             "stakes": "same panic every month; borrows from her brother again",
             "loop": "what does she do differently on the 1st?",
@@ -56,7 +56,7 @@ Props (`props` list; x/y are optional pixel positions in the 1080×1920 frame):
 - `calendar` — `text: ["DAY 1", "DAY 4"]`, `switch: 0.5` flips to the 2nd label at that fraction of the line (with a sparkle burst)
 - `notebook` — held at chest with `pose: hold`
 - `thought` — bubble with `text` (`\n` for 2 lines, ≤ 10 chars a line); `faded: true` crosses it out halfway (for "the generic affirmation")
-- `icons` — `items` from `book` (EXAM), `rupee` (₹ jar), `briefcase`; they pop in one by one
+- `icons` — `items` from `book` (EXAM), `rupee` (₹ jar: avoid for the worldwide audience; use `briefcase`/`book` or sparkles), `briefcase`; they pop in one by one
 - `crossdays` — 7-day tracker: days 1–3 ticked, then ✗s appear (skipping / quitting)
 - `rings` — glowing rings + orbiting stars around her (breathing, calm, the 5-minute practice)
 - `sparkles` — twinkles over the scene (excitement, day 1)

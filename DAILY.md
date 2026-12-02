@@ -1,5 +1,7 @@
 # Daily ManifestAI content — runbook
 
+**AUDIENCE: everyone worldwide, not only India (owner, 2026-12-02). See the Audience line below.**
+
 ## ⚠️ REEL FORMATS (owner, 2026-12-02): rotate THREE formats, one per day
 Rotate in this order, continuing from the last reel's `reel_format` in log.json (entries without it were `story`):
 **`story_affirmations` → `affirmations` → `story` → `story_affirmations` → …** Log `"reel_format"` on every reel.
@@ -14,7 +16,7 @@ Narrated in FIRST PERSON as Asha ("I"). Working example: `docs/example-story-aff
 3. "So I typed my real goal into ManifestAI." (`app` type screen)
 4. "It wrote three affirmations about my life. I said them every morning:" (`app` anchor screen)
 5–7. Three affirmations, one per shot, each a `card` prop ("1 / 3"…"3 / 3"), first person, specific to her goal.
-8. The payoff: what SHE did and what changed ("Next 20th? 2000 rupees still in savings. I moved it myself."). Her action,
+8. The payoff: what SHE did and what changed ("Next payday? My savings are still there. I moved them myself."). Her action,
    never "the affirmations made money appear".
 9. CTA naming ManifestAI ("Want affirmations written for your life? Download ManifestAI. Link in bio.").
 QC: `hook_check.py script` detects `"format": "story_affirmations"` (needs `story.moment`, 3 consecutive card shots
@@ -33,7 +35,7 @@ full working toon.json in `docs/example-affirmations-toon.json`):
 4. **CTA (last shot)** — "Stop just dreaming about X. Start building your daily Y mindset. Download ManifestAI and make your
    manifestation journey personal!" (`scene: phone`, `app` type screen with the goal typed in).
 - Topic rotates daily, never the same two days running (check log.json `keyword`): money/abundance, self-love/confidence,
-  love, career/dream job, health/glow-up, sleep/calm, new year 2027, gratitude, exams/students. Keep it India-friendly.
+  love, career/dream job, health/glow-up, sleep/calm, new year 2027, gratitude, exams/students. Keep it universal (worldwide audience).
 - One shot per line, a new scene per affirmation (≥ 5 different scenes), one reel-level outfit that fits the topic.
 - Hooks: write ≥ 5 options in hooks.txt in the owner's style (a "Do you want to…?" question, or "Repeat this if…"),
   pick the clearest. The 75-point hook score is NOT required for this format.
@@ -64,7 +66,7 @@ From reports/2026-W48.md — tiny numbers, treat as early signals. Account media
 - Only one reel a day now, so it always gets the strongest topic and the most care. Never post the carousel within 30 min of a reel; keep it at ~1 PM.
 - YouTube gives 12–42 views per Short; the median for new channels is ~1,350 (vidIQ). The problem is the opening
   seconds and the swipe-away rate, not the topic. Shorts description links are NOT clickable; see SEO.md §3.
-- December: lead with seasonal keywords (new year affirmations, manifest 2027, vision board 2027); untested clusters to try this week: money (₹), sleep, 369 method.
+- December: lead with seasonal keywords (new year affirmations, manifest 2027, vision board 2027); untested clusters to try this week: money, sleep, 369 method.
 - Retention is the weak point: YouTube shows viewers leaving at 5–14 s (right after the hook). Since 30 Nov every reel is
   a 20–30 s story (hook = first line of Asha's story, payoff by ~60%); the checker enforces it. See §3.
 
@@ -78,12 +80,12 @@ Each post is made by its own scheduled run. Every run is told its SLOT:
 | `carousel` | ~1:00 PM | 6–10 slide carousel | Instagram only | `daily/YYYY-MM-DD/carousel/` |
 | ~~`reel-2`~~ | ~~7:30 PM~~ | **PAUSED since 2026-12-01 (owner: one reel + one carousel a day)** | — | — |
 
-**Audience: India first.** Indian English, ₹ amounts, Indian examples (salary in lakh, job offers in Bengaluru/Mumbai, exams, family expectations), while staying understandable worldwide. Captions may mix in light Hinglish when natural.
+**Audience: EVERYONE, worldwide (owner, 2026-12-02), not India-first.** Write in simple, neutral English anyone can follow (US, UK, India, Philippines, Nigeria, Canada, Australia…). Use universal situations (payday, rent, savings, a job interview, exams, a breakup, family, Monday mornings) and no country-specific money, slang or places: no ₹/lakh/crore, no "Mummy", no Bengaluru/Mumbai. If a number helps, use a plain one ("200 in savings", "day 4", "10 AM") without a currency symbol. Asha stays our character.
 
 Instagram account: @try_manifestation, page id 17841438571126703 ("ManifestAI | Manifestation App" — never the personal account).
 If `log.json` already has an entry with today's date AND this slot, stop: it is already posted.
 Variety rule: read today's and yesterday's log entries first. Never reuse a hook family, topic or CTA from the last 3 posts.
-Reel 2 must differ from reel 1 in angle (e.g. reel 1 = generic-affirmation problem, reel 2 = a specific goal like a job, money in ₹, confidence, consistency/day-4 quitting, a 55x5 / scripting / future-self technique done properly).
+Reel 2 must differ from reel 1 in angle (e.g. reel 1 = generic-affirmation problem, reel 2 = a specific goal like a job, money, confidence, consistency/day-4 quitting, a 55x5 / scripting / future-self technique done properly).
 The carousel should be save- and send-worthy: a list, a framework, a before→after rewrite, a "5 X that…". Slide 1 is a
 curiosity hook, every slide moves the story on, and the app appears around slide 4–6 as the tool that makes it easy,
 **never on the first or last slide** (the last slide is the save/send line).
@@ -117,9 +119,10 @@ Honesty: you cannot see other accounts' view counts. Never state a view count, t
   `python3 tools/hook_check.py hooks daily/YYYY-MM-DD/<slot>/hooks.txt`. Use the top hook only if it scores ≥ 75.
   If none does, write a second round from different formulas (don't polish a weak one). Expect two rounds.
 - Strong-hook formulas that work for this niche: name the exact thing they've been doing ("\"I am abundant\" for 3 weeks…");
-  the day/moment they fail ("Day 4 is when you quit."); a cost in rupees/time ("Your dream home costs 40 lakh…");
+  the day/moment they fail ("Day 4 is when you quit."); a cost in money/time ("Three years saving for a home you still can't picture…");
   contradiction of common advice ("Stop writing new affirmations."); the hidden reason ("Your brain is quietly rejecting…");
   best for retention: drop them INTO the moment of the story ("It's the 20th and you're broke again." scored 85).
+  (Older India-specific examples below show the STRUCTURE only; write new ones for a worldwide audience.)
   Worked example that passes every check (31.9 s, 8 shots, app_turn 2, payoff 3; full toon.json in
   docs/example-story-toon.json): "Broke on the 20th, and you told Mummy 'all good'." → "Every night: 'I am a money
   magnet.' Nothing changes." → "But this time, you type what you really want into ManifestAI." [app type] → "And it
@@ -142,7 +145,7 @@ Honesty: you cannot see other accounts' view counts. Never state a view count, t
   into a story they need to see finish. So before writing hooks, write the story spine (toon.json `story`, see TOON.md):
   ONE moment in Asha's life (a day, a place, a number), what she wants, what it costs her if it fails again, and the
   question the hook leaves open. The hook is the FIRST LINE OF THAT STORY, said to the viewer ("It's the 20th. Your
-  account says ₹2400. Again."), never a general claim about affirmations that the rest of the reel then explains.
+  account is almost empty. Again."), never a general claim about affirmations that the rest of the reel then explains.
   Every beat after it continues the SAME story (same person, same day/goal, time moving forward), never switches to advice.
 - **Retention (YouTube data, 2026-11-30): viewers stayed for the first ~5 s, then half were gone by 8 s and 80% by 14 s**,
   during beats 1–2, which re-explained the hook while the fix only came at 20–30 s. So, with timings:
@@ -158,7 +161,7 @@ Honesty: you cannot see other accounts' view counts. Never state a view count, t
 - Each shot's `scene` + `mood` + `props` must SHOW the line (see TOON.md), not just decorate it.
 - Brand facts only: personalised affirmations from one typed goal, 5-minute daily practice in 7 steps (breathe, intention, affirmation, visualise, write, gratitude, today's action),
   21-day journey, vision boards, sleep tracks, meditations, journal, habits & streaks, AI coach.
-  India prices if mentioned: ₹99/week, ₹249/month, ₹999/year. Never claim affirmations cause money/jobs/houses.
+  Don't state app prices (they differ by country). Never claim affirmations cause money/jobs/houses.
   No fake testimonials, user counts, results or guarantees. No URL on screen ("link in bio").
 - Write `daily/YYYY-MM-DD/<slot>/toon.json` (TOON.md; the builder generates `script.json` from it) and `daily/YYYY-MM-DD/<slot>/post.json`
   following **SEO.md** (`keyword`, `secondary_keywords`, `instagram_caption` with 3–5 hashtags, `youtube_title`, `youtube_description`, `youtube_tags`).

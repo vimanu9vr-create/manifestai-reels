@@ -3,7 +3,7 @@
 Site: https://vimanu9vr-create.github.io/manifestai-reels/ (GitHub Pages from `/docs` on main).
 Pinterest: the owner connects `https://vimanu9vr-create.github.io/manifestai-reels/rss.xml` in Pinterest → Settings → Bulk create Pins
 → Auto-publish (RSS). Every new article's 1000×1500 pin image is published automatically. Nothing else to do for Pinterest.
-Audience: India first (Indian English, ₹ amounts, Indian examples — salary in lakh, exams, family, Bengaluru/Mumbai jobs) while staying readable worldwide.
+Audience: everyone, worldwide (owner, 2026-12-02). Simple neutral English, universal examples (payday, rent, exams, job interviews, family), no country-specific money or places; India can appear as one example among many.
 
 ## Each run
 1. Read `SEO.md` (keyword bank) and `blog/posts/` (what's already written). Pick ONE primary keyword not yet covered, seasonal first

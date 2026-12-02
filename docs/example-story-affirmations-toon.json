@@ -3,34 +3,178 @@
  "format": "story_affirmations",
  "title": "BROKE BY\nTHE 20TH.",
  "outfit": "kurta_mustard",
- "story": {"moment": "the 20th of the month, salary gone again", "want": "to stop being broke before payday"},
+ "story": {
+  "moment": "the 20th of the month, salary gone again",
+  "want": "to stop being broke before payday"
+ },
  "shots": [
-  {"text": "Broke by the 20th. Every single month, again.",
-   "scene": "room_night", "outfit": "pajamas", "mood": ["think", "sad"], "pose": "phone",
-   "props": [{"type": "calendar", "text": ["20TH"], "x": 880, "y": 640}], "emph": ["broke", "again"]},
-  {"text": "But I kept saying money affirmations like \"I am a money magnet.\"",
-   "scene": "mirror", "mood": ["happy", "sad"], "pose": "namaste",
-   "props": [{"type": "thought", "text": "MONEY\nMAGNET", "faded": true, "x": 760, "y": 320}], "emph": ["money", "affirmations"]},
-  {"text": "So I typed my real goal into ManifestAI.",
-   "scene": "phone", "mood": "think", "pose": "wave",
-   "props": [{"type": "app", "screen": "type", "typed": "Stop being broke by the 20th and save 2000 rupees every month"}], "emph": ["real", "ManifestAI"]},
-  {"text": "It wrote three affirmations about my life. I said them every morning:",
-   "scene": "phone", "mood": "surprised", "pose": "wave",
-   "props": [{"type": "app", "screen": "anchor", "line": "On salary day, I pay my future self first.", "more": ["I check my balance calmly.", "Every rupee saved is a promise kept."]}], "emph": ["three", "every"]},
-  {"text": "On salary day, I pay my future self first.",
-   "scene": "street", "mood": "determined", "pose": "down",
-   "props": [{"type": "card", "label": "1 / 3", "text": "On salary day, I pay my future self first."}], "emph": ["future", "first"]},
-  {"text": "I am calm and in control when I check my balance.",
-   "scene": "kitchen", "mood": "calm", "pose": "namaste",
-   "props": [{"type": "card", "label": "2 / 3", "text": "I am calm and in control when I check my balance."}], "emph": ["calm", "control"]},
-  {"text": "Every rupee I save is a promise I keep to myself.",
-   "scene": "terrace", "mood": "happy", "pose": "namaste",
-   "props": [{"type": "card", "label": "3 / 3", "text": "Every rupee I save is a promise I keep to myself."}], "emph": ["rupee", "promise"]},
-  {"text": "Next 20th? 2000 rupees still in savings. I moved it myself.",
-   "scene": "balcony", "mood": "happy", "pose": "wave",
-   "props": [{"type": "icons", "items": ["rupee"], "x": 860, "y": 700}], "emph": ["still", "myself"]},
-  {"text": "Want affirmations written for your life? Download ManifestAI. Link in bio.",
-   "scene": "phone", "mood": "happy", "pose": "wave",
-   "props": [{"type": "app", "screen": "done", "days": 21, "action": "Move 2000 rupees to savings today."}], "emph": ["your", "ManifestAI"]}
+  {
+   "text": "Broke by the 20th. Every single month, again.",
+   "scene": "room_night",
+   "outfit": "pajamas",
+   "mood": [
+    "think",
+    "sad"
+   ],
+   "pose": "phone",
+   "props": [
+    {
+     "type": "calendar",
+     "text": [
+      "20TH"
+     ],
+     "x": 880,
+     "y": 640
+    }
+   ],
+   "emph": [
+    "broke",
+    "again"
+   ]
+  },
+  {
+   "text": "But I kept saying money affirmations like \"I am a money magnet.\"",
+   "scene": "mirror",
+   "mood": [
+    "happy",
+    "sad"
+   ],
+   "pose": "namaste",
+   "props": [
+    {
+     "type": "thought",
+     "text": "MONEY\nMAGNET",
+     "faded": true,
+     "x": 760,
+     "y": 320
+    }
+   ],
+   "emph": [
+    "money",
+    "affirmations"
+   ]
+  },
+  {
+   "text": "So I typed my real goal into ManifestAI.",
+   "scene": "phone",
+   "mood": "think",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "app",
+     "screen": "type",
+     "typed": "Stop being broke before payday and save a little every month"
+    }
+   ],
+   "emph": [
+    "real",
+    "ManifestAI"
+   ]
+  },
+  {
+   "text": "It wrote three affirmations about my life. I said them every morning:",
+   "scene": "phone",
+   "mood": "surprised",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "app",
+     "screen": "anchor",
+     "line": "On salary day, I pay my future self first.",
+     "more": [
+      "I check my balance calmly.",
+      "Every bit I save is a promise kept."
+     ]
+    }
+   ],
+   "emph": [
+    "three",
+    "every"
+   ]
+  },
+  {
+   "text": "On salary day, I pay my future self first.",
+   "scene": "street",
+   "mood": "determined",
+   "pose": "down",
+   "props": [
+    {
+     "type": "card",
+     "label": "1 / 3",
+     "text": "On salary day, I pay my future self first."
+    }
+   ],
+   "emph": [
+    "future",
+    "first"
+   ]
+  },
+  {
+   "text": "I am calm and in control when I check my balance.",
+   "scene": "kitchen",
+   "mood": "calm",
+   "pose": "namaste",
+   "props": [
+    {
+     "type": "card",
+     "label": "2 / 3",
+     "text": "I am calm and in control when I check my balance."
+    }
+   ],
+   "emph": [
+    "calm",
+    "control"
+   ]
+  },
+  {
+   "text": "Every bit I save is a promise I keep to myself.",
+   "scene": "terrace",
+   "mood": "happy",
+   "pose": "namaste",
+   "props": [
+    {
+     "type": "card",
+     "label": "3 / 3",
+     "text": "Every bit I save is a promise I keep to myself."
+    }
+   ],
+   "emph": [
+    "save",
+    "promise"
+   ]
+  },
+  {
+   "text": "Next payday? My savings are still there. I moved them myself.",
+   "scene": "balcony",
+   "mood": "happy",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "sparkles"
+    }
+   ],
+   "emph": [
+    "still",
+    "myself"
+   ]
+  },
+  {
+   "text": "Want affirmations written for your life? Download ManifestAI. Link in bio.",
+   "scene": "phone",
+   "mood": "happy",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "app",
+     "screen": "done",
+     "days": 21,
+     "action": "Move a little into savings today."
+    }
+   ],
+   "emph": [
+    "your",
+    "ManifestAI"
+   ]
+  }
  ]
 }

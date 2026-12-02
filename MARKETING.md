@@ -77,7 +77,7 @@ Each item is marked by source quality. "Unverified" means only a secondary sourc
   ([Demand Curve](https://www.demandcurve.com/lessons/copywriting-frameworks))
 - **Specific details signal truth:** "₹38k salary, Andheri PG, 9:47 pm local".
 
-## 4. India
+## 4. India (one market among many: the audience is worldwide since 2026-12-02)
 - Themes with some evidence among young Indian women: guilt about "not meeting expectations", wanting financial and
   emotional independence, saying no, "peace over perfection". ([NEWME survey via Boldsky, 2026](https://www.boldsky.com/insync/newme-survey-finds-young-indian-women-choosing-peace-independence-self-expression-over-perfection-168247.html))
 - Hinglish is growing for connecting with followers (IIT Delhi study of X, 2024). There's no Reels-specific data, so
@@ -86,7 +86,7 @@ Each item is marked by source quality. "Unverified" means only a secondary sourc
 - Calendar: Christmas 25 Dec · New Year 31 Dec / 1 Jan · Lohri 14 Jan 2027 · Makar Sankranti / Pongal / Bihu 15 Jan 2027
   (a "new direction" theme).
 
-## 5. Rules we must never break (India law)
+## 5. Rules we must never break (India law; similar rules apply elsewhere, e.g. FTC in the US, ASA in the UK)
 - **ASCI / Consumer Protection Act:** no guaranteed results, and no promised job, salary, marriage, wealth or cure.
   Performance claims need data. Testimonials must be real and labelled as individual experience. Paid creator posts
   need an upfront #Ad / #Collaboration label. ([ASCI FAQs](https://www.ascionline.in/social/faqs/))
