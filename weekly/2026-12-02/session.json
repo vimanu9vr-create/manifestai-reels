@@ -1,0 +1,231 @@
+{
+ "name": "ManifestAI_Session_2026-12-02_morning-2027",
+ "thumb": [
+  "MORNING",
+  "AFFIRMATIONS"
+ ],
+ "thumb_year": "2027",
+ "thumb_badge": "10 MIN",
+ "outfit": "yoga",
+ "parts": [
+  {
+   "title": "Welcome",
+   "scene": "room_morning",
+   "lines": [
+    {
+     "say": "Good morning. Welcome to your ten minute morning affirmations for 2027.",
+     "mood": "happy",
+     "pose": "wave",
+     "pause": 1.0
+    },
+    {
+     "say": "Find a comfortable place to sit. You can keep your eyes open, or gently close them.",
+     "pause": 1.5
+    },
+    {
+     "say": "I will say each affirmation twice. Then it's your turn. Say it out loud, or quietly in your mind.",
+     "mood": "happy",
+     "pause": 1.0
+    },
+    {
+     "say": "There is nothing to get right here. Just listen, and let the words become yours.",
+     "mood": "calm",
+     "pose": "namaste",
+     "pause": 1.5
+    }
+   ]
+  },
+  {
+   "title": "Breathe",
+   "scene": "room_morning",
+   "lines": [
+    {
+     "say": "Let's begin with three slow breaths.",
+     "mood": "calm",
+     "pose": "namaste",
+     "pause": 1.0
+    },
+    {
+     "say": "Breathe in through your nose. One, two, three, four.",
+     "mood": "calm",
+     "pose": "namaste",
+     "hint": "Breathe in",
+     "pause": 1.5
+    },
+    {
+     "say": "And slowly breathe out.",
+     "mood": "calm",
+     "pose": "namaste",
+     "hint": "Breathe out",
+     "pause": 4.0
+    },
+    {
+     "say": "Again. Breathe in, and feel your shoulders soften.",
+     "mood": "calm",
+     "pose": "namaste",
+     "hint": "Breathe in",
+     "pause": 3.0
+    },
+    {
+     "say": "And breathe out.",
+     "mood": "calm",
+     "pose": "namaste",
+     "hint": "Breathe out",
+     "pause": 4.0
+    },
+    {
+     "say": "One more time. Breathe in a fresh start.",
+     "mood": "calm",
+     "pose": "namaste",
+     "hint": "Breathe in",
+     "pause": 3.0
+    },
+    {
+     "say": "And let it all go.",
+     "mood": "calm",
+     "pose": "namaste",
+     "hint": "Breathe out",
+     "pause": 4.0
+    },
+    {
+     "say": "Good. Now, let's begin.",
+     "mood": "happy",
+     "pause": 1.5
+    }
+   ]
+  },
+  {
+   "title": "Part 1: I believe in myself",
+   "scene": "mirror",
+   "mood": "happy",
+   "affirmations": [
+    "I am ready for a new beginning.",
+    "I believe in myself, even on the slow days.",
+    "I am allowed to take up space.",
+    "My voice matters, and I use it with confidence.",
+    "I keep the promises I make to myself.",
+    "I am proud of how far I have come.",
+    "I am calm, focused and clear.",
+    "I let go of what I cannot control.",
+    "I am becoming the person I want to be.",
+    "I start before I feel ready.",
+    "I trust myself to figure things out.",
+    "I am enough, exactly as I am today."
+   ],
+   "repeat_pause": 6.0
+  },
+  {
+   "title": "Part 2: Abundance and work",
+   "scene": "balcony",
+   "outfit": "kurta_mustard",
+   "mood": "happy",
+   "affirmations": [
+    "I welcome new opportunities in 2027.",
+    "I am worthy of good things, and I am open to receiving them.",
+    "I take one small step towards my goals every day.",
+    "I handle my money with care and confidence.",
+    "Every rupee I save is a promise I keep to myself.",
+    "I am good at what I do, and I keep getting better.",
+    "I ask for what I deserve, calmly and clearly.",
+    "I celebrate other people's success, and I make room for my own.",
+    "My hard work is building something real.",
+    "I am building financial freedom, step by step.",
+    "My skills are valuable, and the right people notice them.",
+    "Abundance grows in my life, one choice at a time."
+   ],
+   "repeat_pause": 6.0
+  },
+  {
+   "title": "Part 3: Health and peace",
+   "scene": "park",
+   "mood": "calm",
+   "affirmations": [
+    "I treat my body with kindness.",
+    "I move my body because I love it.",
+    "I choose foods and habits that make me feel strong.",
+    "I rest without feeling guilty.",
+    "My mind is a peaceful place.",
+    "I breathe in calm, and I breathe out worry.",
+    "I am surrounded by people who love me.",
+    "I am grateful for this morning.",
+    "I meet this day with an open heart.",
+    "I drink water, I stretch, and I thank my body.",
+    "Peace is my priority today.",
+    "2027 is a year I build, one morning at a time."
+   ],
+   "repeat_pause": 6.0
+  },
+  {
+   "title": "Visualise",
+   "scene": "terrace",
+   "outfit": "kurta_teal",
+   "lines": [
+    {
+     "say": "Now, take a slow breath, and picture yourself on the last evening of 2027.",
+     "mood": "calm",
+     "pose": "namaste",
+     "pause": 3.0
+    },
+    {
+     "say": "You are standing somewhere you love, and the year has been good to you.",
+     "mood": "calm",
+     "pose": "namaste",
+     "pause": 3.0
+    },
+    {
+     "say": "Think of one thing you are proud of. Something you did, step by step.",
+     "mood": "calm",
+     "pose": "namaste",
+     "pause": 4.0
+    },
+    {
+     "say": "Notice how it feels. In your chest. In your shoulders. In your smile.",
+     "mood": "happy",
+     "pose": "namaste",
+     "pause": 4.0
+    },
+    {
+     "say": "Now ask yourself: what is one small thing I can do today, to move towards that moment?",
+     "mood": "think",
+     "pose": "think",
+     "pause": 5.0
+    },
+    {
+     "say": "Hold on to that one thing. That's your action for today.",
+     "mood": "determined",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "title": "Close",
+   "scene": "room_morning",
+   "lines": [
+    {
+     "say": "Take one last deep breath, and gently open your eyes.",
+     "mood": "calm",
+     "pose": "namaste",
+     "pause": 2.0
+    },
+    {
+     "say": "Come back to this session any morning you need it. Save it, so it's here tomorrow.",
+     "mood": "happy",
+     "pause": 1.0
+    },
+    {
+     "say": "And if you want affirmations written about your own life, type your goal into ManifestAI. It writes them for you, with a five minute daily practice. The link is in the description.",
+     "mood": "happy",
+     "pose": "wave",
+     "pause": 1.0
+    },
+    {
+     "say": "Have a beautiful day. See you tomorrow morning.",
+     "mood": "happy",
+     "pose": "wave",
+     "pause": 2.5
+    }
+   ]
+  }
+ ],
+ "thumb_part": 0
+}
