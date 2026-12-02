@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpiceBox — know what to cook, from what's already at home</title>
+<meta name="description" content="SpiceBox plans your family's Indian meals around what's already in your kitchen and writes the shopping list for you. Join the early-access list.">
+<meta property="og:title" content="SpiceBox — what should we cook today? Sorted.">
+<meta property="og:description" content="Plans Indian family meals from what's already in your kitchen. Join the early-access list.">
+<meta name="theme-color" content="#1d2a2e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d2a2e'/%3E%3Ccircle cx='32' cy='32' r='22' fill='%23c9d1d4'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%23e3a21a'/%3E%3Cg fill='%23eef1f2'%3E%3Ccircle cx='32' cy='18' r='6'/%3E%3Ccircle cx='44.1' cy='25' r='6'/%3E%3Ccircle cx='44.1' cy='39' r='6'/%3E%3Ccircle cx='32' cy='46' r='6'/%3E%3Ccircle cx='19.9' cy='39' r='6'/%3E%3Ccircle cx='19.9' cy='25' r='6'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --steel-0:#fff;--steel-50:#eef1f2;--steel-100:#e1e6e8;--steel-200:#c9d1d4;--steel-500:#56656b;--ink:#1d2a2e;
+    --turmeric:#e3a21a;--turmeric-soft:#fbefd2;--turmeric-ink:#7a4f00;
+    --leaf:#2f6b3a;--leaf-soft:#e1efe2;--chilli:#b3261e;--chilli-soft:#f8e1df;
+    --r-control:10px;--r-tile:14px;--r-sheet:22px;
+    --lift:0 1px 0 rgb(29 42 46/.06),0 6px 18px -10px rgb(29 42 46/.25);
+  }
+  *{box-sizing:border-box}
+  html{background:var(--steel-50);color:var(--ink);-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:Mukta,system-ui,sans-serif;font-size:1rem;line-height:1.6}
+  a{color:inherit}
+  :where(a,button,input,select,textarea):focus-visible{outline:3px solid var(--turmeric);outline-offset:2px;border-radius:var(--r-control)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.25rem;text-decoration:none}
+  .brand svg{width:34px;height:34px}
+  .pill{font-size:.8rem;font-weight:600;background:var(--turmeric-soft);color:var(--turmeric-ink);padding:4px 10px;border-radius:999px}
+
+  .hero{display:grid;gap:40px;padding:24px 0 56px;align-items:center}
+  @media(min-width:900px){.hero{grid-template-columns:1.1fr .9fr;padding-top:40px}}
+  h1{font-size:clamp(2.1rem,6vw,3.3rem);line-height:1.05;margin:0 0 16px;font-weight:800;letter-spacing:-.01em}
+  h1 mark{background:linear-gradient(transparent 62%,var(--turmeric) 62%);color:inherit;padding:0 2px}
+  .lede{font-size:1.15rem;color:var(--steel-500);margin:0 0 24px;max-width:34ch}
+
+  .card{background:var(--steel-0);border-radius:var(--r-sheet);box-shadow:var(--lift);padding:22px}
+  form{display:grid;gap:16px}
+  label,.q{font-weight:600;font-size:.95rem;display:block;margin-bottom:6px}
+  .hint{font-weight:400;color:var(--steel-500);font-size:.85rem}
+  input[type=email],input[type=tel],input[type=text]{width:100%;font:inherit;padding:12px 14px;min-height:48px;border-radius:var(--r-control);border:1.5px solid var(--steel-200);background:var(--steel-50);color:var(--ink)}
+  input:focus{border-color:var(--ink);background:#fff}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chips input{position:absolute;opacity:0;pointer-events:none}
+  .chips label{margin:0;font-weight:400;font-size:.95rem;padding:8px 14px;min-height:44px;display:flex;align-items:center;border-radius:999px;border:1.5px solid var(--steel-200);background:var(--steel-0);cursor:pointer;user-select:none}
+  .chips input:checked+label{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .chips input:focus-visible+label{outline:3px solid var(--turmeric);outline-offset:2px}
+  fieldset{border:0;padding:0;margin:0}
+  legend{padding:0}
+  .row2{display:grid;gap:16px}
+  @media(min-width:560px){.row2{grid-template-columns:1fr 1fr}}
+  button{font:inherit;font-weight:800;font-size:1.05rem;min-height:52px;border:0;border-radius:var(--r-control);background:var(--ink);color:#fff;cursor:pointer;padding:0 20px}
+  button:hover{background:#0f1a1d}
+  button[disabled]{opacity:.6;cursor:wait}
+  .fine{font-size:.8rem;color:var(--steel-500);margin:0}
+  .err{background:var(--chilli-soft);color:var(--chilli);border-radius:var(--r-control);padding:10px 12px;font-size:.9rem;display:none}
+  .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+
+  .done{display:none;text-align:center;padding:12px 4px}
+  .done .big{font-size:3rem;font-weight:800;line-height:1;color:var(--turmeric-ink)}
+  .share{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+  .share a{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:var(--r-control);font-weight:800;text-decoration:none}
+  .wa{background:var(--leaf);color:#fff}
+  .copy{background:var(--steel-100);color:var(--ink);border:0;font-weight:800;font-size:1rem;min-height:48px}
+
+  /* Phone mock */
+  .phone{width:min(330px,100%);margin:0 auto;background:var(--ink);border-radius:38px;padding:12px;box-shadow:0 30px 60px -30px rgb(29 42 46/.6)}
+  .screen{background:var(--steel-50);border-radius:28px;padding:18px 16px 20px;min-height:520px}
+  .screen .k{font-size:.8rem;color:var(--steel-500);font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+  .screen h3{margin:2px 0 12px;font-size:1.35rem;line-height:1.15}
+  .meal{background:#fff;border-radius:var(--r-tile);padding:12px 14px;box-shadow:var(--lift);margin-bottom:10px}
+  .meal b{display:block;font-size:1rem}
+  .meal small{color:var(--steel-500)}
+  .tag{display:inline-block;font-size:.75rem;font-weight:600;padding:2px 8px;border-radius:999px;margin-top:6px}
+  .ok{background:var(--leaf-soft);color:var(--leaf)}
+  .miss{background:var(--chilli-soft);color:var(--chilli)}
+  .dabba{display:flex;align-items:center;gap:14px;background:#fff;border-radius:var(--r-tile);padding:12px 14px;box-shadow:var(--lift);margin-top:14px}
+  .dabba svg{width:72px;height:72px;flex:none}
+
+  section{padding:56px 0}
+  h2{font-size:clamp(1.6rem,4vw,2.2rem);line-height:1.15;margin:0 0 24px}
+  .grid{display:grid;gap:16px}
+  @media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr)}}
+  .feat{background:#fff;border-radius:var(--r-tile);padding:20px;box-shadow:var(--lift)}
+  .feat .n{width:36px;height:36px;border-radius:50%;background:var(--turmeric-soft);color:var(--turmeric-ink);font-weight:800;display:grid;place-items:center;margin-bottom:10px}
+  .feat h3{margin:0 0 6px;font-size:1.15rem}
+  .feat p{margin:0;color:var(--steel-500)}
+  .band{background:var(--ink);color:#fff;border-radius:var(--r-sheet);padding:32px 24px}
+  .band p{color:var(--steel-200);margin:0}
+  .pain{display:grid;gap:12px;margin-top:18px}
+  @media(min-width:760px){.pain{grid-template-columns:repeat(3,1fr)}}
+  .pain div{background:rgb(255 255 255/.06);border-radius:var(--r-tile);padding:14px 16px}
+  details{background:#fff;border-radius:var(--r-tile);padding:14px 18px;box-shadow:var(--lift);margin-bottom:10px}
+  summary{font-weight:600;cursor:pointer;min-height:28px}
+  details p{color:var(--steel-500);margin:8px 0 0}
+  footer{padding:32px 0 48px;color:var(--steel-500);font-size:.85rem;text-align:center}
+  .cta2{text-align:center}
+  .cta2 a{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;background:var(--turmeric);color:var(--ink);font-weight:800;border-radius:var(--r-control);text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="#top" aria-label="SpiceBox home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1d2a2e"/><circle cx="32" cy="32" r="22" fill="#c9d1d4"/><circle cx="32" cy="32" r="7" fill="#e3a21a"/><g fill="#eef1f2"><circle cx="32" cy="18" r="6"/><circle cx="44.1" cy="25" r="6"/><circle cx="44.1" cy="39" r="6"/><circle cx="32" cy="46" r="6"/><circle cx="19.9" cy="39" r="6"/><circle cx="19.9" cy="25" r="6"/></g></svg>
+      <span class="app-name">SpiceBox</span>
+    </a>
+    <span class="pill">Early access</span>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div>
+        <h1>"What should we cook today?" <mark>Sorted.</mark></h1>
+        <p class="lede"><span class="app-name">SpiceBox</span> knows what's in your kitchen, plans the family's meals around it, and writes the shopping list for you. Made for Indian homes.</p>
+
+        <div class="card" id="join">
+          <form id="wl" novalidate>
+            <div>
+              <label for="email">Your email</label>
+              <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required placeholder="you@example.com">
+            </div>
+
+            <fieldset>
+              <legend class="q">What do you want help with most?</legend>
+              <div class="chips">
+                <input type="radio" name="goal" id="g1" value="Deciding what to cook"><label for="g1">Deciding what to cook</label>
+                <input type="radio" name="goal" id="g2" value="Eating healthier"><label for="g2">Eating healthier</label>
+                <input type="radio" name="goal" id="g3" value="Less food waste"><label for="g3">Less food waste</label>
+                <input type="radio" name="goal" id="g4" value="Grocery shopping"><label for="g4">Grocery shopping</label>
+                <input type="radio" name="goal" id="g5" value="Managing a health condition"><label for="g5">A health condition</label>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend class="q">How many people do you cook for?</legend>
+              <div class="chips">
+                <input type="radio" name="household" id="h1" value="1"><label for="h1">Just me</label>
+                <input type="radio" name="household" id="h2" value="2"><label for="h2">2</label>
+                <input type="radio" name="household" id="h3" value="3-4"><label for="h3">3–4</label>
+                <input type="radio" name="household" id="h4" value="5+"><label for="h4">5+</label>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend class="q">How do you decide meals today?</legend>
+              <div class="chips">
+                <input type="radio" name="today_method" id="t1" value="Decide on the spot"><label for="t1">On the spot</label>
+                <input type="radio" name="today_method" id="t2" value="Weekly plan"><label for="t2">A weekly plan</label>
+                <input type="radio" name="today_method" id="t3" value="Cook decides"><label for="t3">Our cook decides</label>
+                <input type="radio" name="today_method" id="t4" value="Another app"><label for="t4">Another app</label>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend class="q">Would you pay ₹99/month if it saved you this daily headache?</legend>
+              <div class="chips">
+                <input type="radio" name="would_pay" id="p1" value="yes"><label for="p1">Yes</label>
+                <input type="radio" name="would_pay" id="p2" value="maybe"><label for="p2">Maybe</label>
+                <input type="radio" name="would_pay" id="p3" value="no"><label for="p3">Only if free</label>
+              </div>
+            </fieldset>
+
+            <div class="row2">
+              <div>
+                <label for="whatsapp">WhatsApp <span class="hint">(optional)</span></label>
+                <input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" placeholder="+91 98xxx xxxxx">
+              </div>
+              <div>
+                <label for="city">City <span class="hint">(optional)</span></label>
+                <input id="city" name="city" type="text" autocomplete="address-level2" placeholder="Pune">
+              </div>
+            </div>
+
+            <div class="hp" aria-hidden="true"><label for="website">Website</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+
+            <div class="err" id="err" role="alert"></div>
+            <button type="submit" id="btn">Get early access</button>
+            <p class="fine">Free to join. We'll only message you about the launch. No spam, unsubscribe any time.</p>
+          </form>
+
+          <div class="done" id="done" aria-live="polite">
+            <div class="big" id="count">🎉</div>
+            <p id="doneText"><strong>You're on the list.</strong> We'll tell you the moment <span class="app-name">SpiceBox</span> opens.</p>
+            <p class="fine">Know someone who asks "what's for dinner?" every day? Send them this.</p>
+            <div class="share">
+              <a class="wa" id="waShare" target="_blank" rel="noopener">Share on WhatsApp</a>
+              <button class="copy" id="copyLink" type="button">Copy link</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="phone" aria-label="Preview of the app">
+        <div class="screen">
+          <div class="k">Tonight</div>
+          <h3>You can cook all of these</h3>
+          <div class="meal"><b>Dal tadka + steamed rice</b><small>25 min · serves 4</small><br><span class="tag ok">Everything at home</span></div>
+          <div class="meal"><b>Aloo gobi + chapati</b><small>30 min · serves 4</small><br><span class="tag ok">Everything at home</span></div>
+          <div class="meal"><b>Palak paneer + jeera rice</b><small>35 min · serves 4</small><br><span class="tag miss">Missing: paneer</span></div>
+          <div class="dabba">
+            <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#c9d1d4"/><circle cx="32" cy="32" r="7" fill="#e3a21a"/>
+              <g stroke-width="5" fill="none"><circle cx="32" cy="16" r="7" stroke="#2f6b3a"/><circle cx="45.9" cy="24" r="7" stroke="#2f6b3a"/><circle cx="45.9" cy="40" r="7" stroke="#e3a21a"/><circle cx="32" cy="48" r="7" stroke="#2f6b3a"/><circle cx="18.1" cy="40" r="7" stroke="#b3261e"/><circle cx="18.1" cy="24" r="7" stroke="#2f6b3a"/></g></svg>
+            <div><b>Your masala dabba</b><br><small style="color:var(--steel-500)">Haldi running low · jeera finished</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="band">
+      <h2 style="margin-bottom:8px">Sound familiar?</h2>
+      <p>The same three problems in almost every Indian kitchen.</p>
+      <div class="pain">
+        <div>Standing at the fridge at 7 pm with no idea what to make.</div>
+        <div>Vegetables going bad because nobody remembered they were there.</div>
+        <div>Three trips to the kirana in one week for things you forgot.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>What <span class="app-name">SpiceBox</span> does</h2>
+    <div class="grid">
+      <div class="feat"><div class="n">1</div><h3>Cook from what you have</h3><p>It checks your ration and suggests dishes you can make right now, and tells you what's missing for the rest.</p></div>
+      <div class="feat"><div class="n">2</div><h3>Plan the week in one tap</h3><p>Real Indian meals that pair sensibly, dal with rice, sabzi with roti, with no repeats every other day.</p></div>
+      <div class="feat"><div class="n">3</div><h3>Shopping list writes itself</h3><p>Only what the plan needs and you don't already have. No more forgotten jeera.</p></div>
+      <div class="feat"><div class="n">4</div><h3>For the whole family</h3><p>Veg, egg, vegan or non-veg, allergies and dislikes for each person, with child-size portions.</p></div>
+      <div class="feat"><div class="n">5</div><h3>Share with your cook</h3><p>Your cook sees the plan and marks meals cooked. Stock updates only when you confirm.</p></div>
+      <div class="feat"><div class="n">6</div><h3>Regional, not generic</h3><p>North Indian, South Indian, Gujarati, Maharashtrian and more, with ingredient names in English and Hindi.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <details><summary>When does it launch?</summary><p>We're building it now. Early-access members get in first and help decide which features come next.</p></details>
+    <details><summary>Will it be free?</summary><p>There will be a free version. We're asking about price so we build something worth paying for.</p></details>
+    <details><summary>What do you do with my details?</summary><p>We use your email (and WhatsApp, if you add it) only to tell you about the launch. We never sell your data.</p></details>
+    <div class="cta2" style="margin-top:28px"><a href="#join">Join the early-access list</a></div>
+  </div>
+</section>
+
+<footer><span class="app-name">SpiceBox</span> · Made in India</footer>
+
+<script>
+(function(){
+  // Change the app name here and it updates everywhere on the page.
+  var APP_NAME = "SpiceBox";
+  var SUPABASE_URL = "https://nbxfpfdijiiajdrfggon.supabase.co";
+  var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im5ieGZwZmRpamlpYWpkcmZnZ29uIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTc1MTYyMzIsImV4cCI6MjA3MzA5MjIzMn0.nUdKyYPis7_HAEgEqGeNBkvf_Y3CXed1hGoutsWqM4M";
+
+  document.querySelectorAll(".app-name").forEach(function(el){ el.textContent = APP_NAME; });
+
+  var params = new URLSearchParams(location.search);
+  var source = (params.get("ref") || params.get("utm_source") || (document.referrer ? new URL(document.referrer).hostname : "direct")).slice(0,80);
+
+  var form = document.getElementById("wl"), btn = document.getElementById("btn"), err = document.getElementById("err");
+  function val(name){ var el = form.querySelector('[name="'+name+'"]:checked') || form.querySelector('[name="'+name+'"]:not([type=radio])'); return el ? el.value.trim() : ""; }
+  function showErr(msg){ err.textContent = msg; err.style.display = "block"; }
+
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    err.style.display = "none";
+    if (val("website")) return; // bot trap
+    var email = val("email");
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { showErr("Please enter a valid email, like name@gmail.com."); document.getElementById("email").focus(); return; }
+    btn.disabled = true; btn.textContent = "Joining…";
+    fetch(SUPABASE_URL + "/rest/v1/rpc/join_kitchen_waitlist", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "apikey": SUPABASE_ANON_KEY, "Authorization": "Bearer " + SUPABASE_ANON_KEY },
+      body: JSON.stringify({ p_email: email, p_whatsapp: val("whatsapp").slice(0,20), p_goal: val("goal"), p_household: val("household"),
+        p_today_method: val("today_method"), p_would_pay: val("would_pay"), p_city: val("city").slice(0,60), p_source: source })
+    }).then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function(res){
+      form.style.display = "none";
+      document.getElementById("done").style.display = "block";
+      if (res && res.count) {
+        document.getElementById("count").textContent = "#" + res.count;
+        document.getElementById("doneText").innerHTML = res.already
+          ? "<strong>You're already on the list.</strong> We'll tell you the moment " + APP_NAME + " opens."
+          : "<strong>You're number " + res.count + " on the list.</strong> We'll tell you the moment " + APP_NAME + " opens.";
+      }
+    }).catch(function(){
+      showErr("Something went wrong. Please check your connection and try again.");
+      btn.disabled = false; btn.textContent = "Get early access";
+    });
+  });
+
+  var shareUrl = location.origin + location.pathname + "?ref=friend";
+  document.getElementById("waShare").href = "https://wa.me/?text=" + encodeURIComponent("Found an app that plans Indian meals from what's already in your kitchen. Joining the early list: " + shareUrl);
+  document.getElementById("copyLink").addEventListener("click", function(){
+    var b = this;
+    (navigator.clipboard ? navigator.clipboard.writeText(shareUrl) : Promise.reject()).then(function(){ b.textContent = "Copied!"; }, function(){ b.textContent = shareUrl; });
+  });
+})();
+</script>
+</body>
+</html>

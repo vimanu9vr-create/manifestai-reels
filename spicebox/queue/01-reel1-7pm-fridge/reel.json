@@ -1,0 +1,27 @@
+{
+ "name": "SpiceBox",
+ "scenes": [
+  {
+   "bg": "dark",
+   "dur": 2.6,
+   "brand": false,
+   "html": "<div class='h el' data-in='0.1'>It's 7 pm.</div><div class='h el' data-in='0.9'>“Aaj kya <span class='hl'>banaye?</span>”</div>"
+  },
+  {
+   "bg": "light",
+   "dur": 3.8,
+   "html": "<div class='m el' data-in='0'>What's actually in your kitchen:</div><div class='chips'><span class='chip el' data-a='pop' data-in='0.5'>Toor dal</span><span class='chip el' data-a='pop' data-in='0.75'>2 tomatoes</span><span class='chip el' data-a='pop' data-in='1.0'>1 onion</span><span class='chip el' data-a='pop' data-in='1.25'>3 potatoes</span><span class='chip el' data-a='pop' data-in='1.5'>Rice</span><span class='chip el' data-a='pop' data-in='1.75'>Jeera</span><span class='chip el' data-a='pop' data-in='2.0'>Haldi</span></div>"
+  },
+  {
+   "bg": "light",
+   "dur": 5.2,
+   "html": "<div class='m el' data-in='0'>That's <span class='hl'>3 dinners</span> right now:</div><div class='card el' data-a='left' data-in='0.6'><b>Dal tadka + jeera rice</b><span class='tag ok'>Everything at home</span></div><div class='card el' data-a='left' data-in='1.4'><b>Aloo jeera + dal</b><span class='tag ok'>Everything at home</span></div><div class='card el' data-a='left' data-in='2.2'><b>Tomato rice + aloo fry</b><span class='tag ok'>Everything at home</span></div>"
+  },
+  {
+   "bg": "gold",
+   "dur": 3.6,
+   "brand": false,
+   "html": "<div class='m el' data-in='0'>I'm building an app that tells you this every day.</div><div class='logo el' data-a='pop' data-in='0.8'>{LOGO}<span>SpiceBox</span></div><div class='el' data-in='1.5'><span class='cta'>Early access: link in bio</span></div>"
+  }
+ ]
+}

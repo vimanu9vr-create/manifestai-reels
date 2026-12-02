@@ -1,0 +1,27 @@
+{
+ "name": "SpiceBox",
+ "scenes": [
+  {
+   "bg": "dark",
+   "dur": 3.0,
+   "brand": false,
+   "html": "<div class='s muted el' data-in='0'>Building in public · Day 1</div><div class='h el' data-in='0.4'>An app that answers <span class='hl'>“aaj kya banaye?”</span></div>"
+  },
+  {
+   "bg": "light",
+   "dur": 5.0,
+   "html": "<div class='phone el' data-a='pop' data-in='0'><div class='screen'><div class='s' style='font-size:30px;color:#56656b;font-weight:600'>TONIGHT</div><div style='font-weight:800;font-size:46px;line-height:1.1'>You can cook all of these</div><div class='card el' data-a='left' data-in='0.6'><b>Dal tadka + rice</b><small>25 min · serves 4</small><br><span class='tag ok'>Everything at home</span></div><div class='card el' data-a='left' data-in='1.1'><b>Aloo gobi + chapati</b><small>30 min · serves 4</small><br><span class='tag ok'>Everything at home</span></div><div class='card el' data-a='left' data-in='1.6'><b>Palak paneer + rice</b><small>35 min · serves 4</small><br><span class='tag miss'>Missing: paneer</span></div></div></div>"
+  },
+  {
+   "bg": "light",
+   "dur": 4.2,
+   "html": "<div class='m el' data-in='0'>It also:</div><div class='s el' data-a='left' data-in='0.5'>✓ plans the whole week</div><div class='s el' data-a='left' data-in='1.0'>✓ writes the shopping list</div><div class='s el' data-a='left' data-in='1.5'>✓ knows who's veg, who's allergic</div><div class='s el' data-a='left' data-in='2.0'>✓ works with your cook</div>"
+  },
+  {
+   "bg": "gold",
+   "dur": 3.6,
+   "brand": false,
+   "html": "<div class='m el' data-in='0'>Want to try it first?</div><div class='el' data-in='0.6'><span class='cta'>Early access: link in bio</span></div><div class='s el' data-in='1.2'>Free. Made for Indian homes.</div>"
+  }
+ ]
+}
