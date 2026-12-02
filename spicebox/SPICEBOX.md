@@ -16,6 +16,7 @@ Indian households, mostly the person who decides meals (25–45, any gender), En
 ## Hard rules
 - No health, weight-loss or medical claims. No calorie numbers. No "doctor says". No fake stats, surveys or testimonials.
 - Do not claim features the app doesn't have. Allowed: cook-from-what-you-have, weekly plan, shopping list, family diets/allergies, cook role, regional cuisines.
+- Planned price: ₹199/month (a free version will exist). Only mention price if the reel is about pricing; never promise a launch date.
 - The app is NOT launched. CTA is always the free early-access list ("link in bio" on Instagram, the link in the YouTube description).
 - Never promise DMs (nobody answers them). Comment prompts must be answerable in a comment ("comment 1, 2 or 3").
 - No emoji inside reel text (the font can't draw them). Emoji are fine in captions.
