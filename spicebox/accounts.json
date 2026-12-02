@@ -1,12 +1,13 @@
 {
-    "instagram": {
-        "connection_id": "",
-        "page_id": "",
-        "username": "spicebox.app"
-    },
-    "youtube": {
-        "connection_id": "",
-        "channel_id": "",
-        "title": "SpiceBox"
-    }
+  "instagram": {
+    "connection_id": "",
+    "page_id": "",
+    "username": "spicebox.app",
+    "note": "Not yet available in Zapier: @spicebox.app must be a Business account linked to a Facebook Page, then reconnect Instagram for Business in Zapier with that Page ticked. Connection 025490c9-f85a-8add-9296-43b16590ee7c (aifinovaedge #2) was added for it but only lists ManifestAI + Viggnesh Anandan so far. NEVER use page 17841438571126703 (ManifestAI)."
+  },
+  "youtube": {
+    "connection_id": "026533de-a63b-8276-81e1-c20a087ef02f",
+    "channel_id": "UCVNmPl5yYRDhjcRFmb1HeDg",
+    "title": "spicebox"
+  }
 }
