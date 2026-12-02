@@ -620,7 +620,8 @@
       "pajamas"
     ],
     "clips": [],
-    "notes": "IG first publish returned 'still processing'; after 3 min the reel wasn't on the account, retried once -> posted once."
+    "notes": "IG first publish returned 'still processing'; after 3 min the reel wasn't on the account, retried once -> posted once.",
+    "reel_format": "story"
   },
   {
     "date": "2026-12-02",

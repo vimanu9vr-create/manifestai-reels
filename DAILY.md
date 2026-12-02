@@ -1,8 +1,27 @@
 # Daily ManifestAI content — runbook
 
-## ⚠️ REEL FORMAT (owner, 2026-12-02): affirmation-list reels. This overrides the story rules in §3 and TOON.md "story".
-The owner rejected the Asha story reels ("content is not good"). Every reel is now an **affirmation list**, built with
-`tools/build_toon.py` using `"format": "affirmations"` in toon.json. Template the owner gave (copy its shape exactly;
+## ⚠️ REEL FORMATS (owner, 2026-12-02): rotate THREE formats, one per day
+Rotate in this order, continuing from the last reel's `reel_format` in log.json (entries without it were `story`):
+**`story_affirmations` → `affirmations` → `story` → `story_affirmations` → …** Log `"reel_format"` on every reel.
+Never the same topic two days running, whatever the format.
+
+### A. `story_affirmations` (the owner's idea: hook → story → "so I said these affirmations" → affirmations → CTA)
+Narrated in FIRST PERSON as Asha ("I"). Working example: `docs/example-story-affirmations-toon.json`. 9 shots, 30–40 s:
+1. Hook = the first line of her story, with a specific detail (day, number, time): "Broke by the 20th. Every single month, again."
+   Must score ≥ 75 on `hook_check.py hooks` (same as story reels).
+2. One story beat that makes it worse, with the turn: "But I kept saying money affirmations like 'I am a money magnet.'"
+   (primary keyword spoken here).
+3. "So I typed my real goal into ManifestAI." (`app` type screen)
+4. "It wrote three affirmations about my life. I said them every morning:" (`app` anchor screen)
+5–7. Three affirmations, one per shot, each a `card` prop ("1 / 3"…"3 / 3"), first person, specific to her goal.
+8. The payoff: what SHE did and what changed ("Next 20th? 2000 rupees still in savings. I moved it myself."). Her action,
+   never "the affirmations made money appear".
+9. CTA naming ManifestAI ("Want affirmations written for your life? Download ManifestAI. Link in bio.").
+QC: `hook_check.py script` detects `"format": "story_affirmations"` (needs `story.moment`, 3 consecutive card shots
+starting at shot 3–5, ManifestAI before the cards, hook ≤ 3.5 s, 25–45 s).
+
+### B. `affirmations` (pure list)
+Built with `tools/build_toon.py` using `"format": "affirmations"` in toon.json. Template the owner gave (copy its shape exactly;
 full working toon.json in `docs/example-affirmations-toon.json`):
 1. **HOOK (0–3 s)** — a direct question naming the desire: "Do you want to manifest millions and attract financial abundance?"
 2. **REPEAT (3–5 s)** — "Repeat these 5 affirmations for the next 7 days!"
@@ -24,7 +43,10 @@ full working toon.json in `docs/example-affirmations-toon.json`):
   CTA names ManifestAI, hook ≤ 4.5 s, 20–40 s) and `seo_check.py` (primary keyword spoken in the hook or first 2 beats,
   e.g. "money affirmations", "abundance", "self love affirmations"). Then build → look at contact.jpg → publish as before.
 - Caption: keyword in the first line, the 5 affirmations listed, "Save this and repeat it for 7 days", 3–5 hashtags.
-- The story-reel rules below (§3 story spine, Asha arcs, turn by beat 2, payoff by 60%) no longer apply to reels.
+- The story-reel rules below (§3 story spine, turn by beat 2, payoff by 60%) don't apply to format B.
+
+### C. `story` (Asha story reel, as before)
+Follow §3 below and TOON.md exactly (story spine, app as the turning point, 20–30 s). Example: `docs/example-story-toon.json`.
 
 ## What's working (updated 2026-11-30)
 From reports/2026-W48.md — tiny numbers, treat as early signals. Account median = 2 IG likes/post; beat that.

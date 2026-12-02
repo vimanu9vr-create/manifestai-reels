@@ -81,11 +81,43 @@ def script_affirmations(path, s):
     if errs: print("SCRIPT FAIL:\n- " + "\n- ".join(errs)); sys.exit(1)
     print("SCRIPT OK  (affirmations format)")
 
+def script_story_affirmations(path, s, toon):
+    """Hybrid reel (owner, 2026-12-02): hook -> short story -> "so I said these affirmations" -> 3 cards -> payoff -> CTA."""
+    errs = []; hook = s["hook"]["text"]; beats = s["beats"]; shots = toon["shots"]
+    sc, notes = score(hook)
+    if sc < 75: errs.append(f"hook scores {sc} (<75): {'; '.join(notes)}")
+    if len(hook.split()) > 12: errs.append(f"hook is {len(hook.split())} words (<=12)")
+    if not 7 <= len(beats) <= 9: errs.append(f"{len(beats)} beats: want 7-9 (2-3 story, 3 affirmations, payoff, CTA)")
+    for i, b in enumerate(beats, 1):
+        if len(b["text"].split()) > 14: errs.append(f"beat {i} is {len(b['text'].split())} words (<=14)")
+    cards = [i for i, sh in enumerate(shots) if any(p.get("type") == "card" for p in sh.get("props", []))]
+    if len(cards) < 3: errs.append(f"only {len(cards)} affirmation card shots (want 3)")
+    elif cards != list(range(cards[0], cards[0] + len(cards))): errs.append("affirmation cards must be consecutive shots")
+    else:
+        before = " ".join(sh["text"].lower() for sh in shots[1:cards[0]])
+        if "manifestai" not in before: errs.append("ManifestAI must enter the story before the affirmations (she types her goal)")
+        if not 3 <= cards[0] <= 5: errs.append(f"affirmations start at shot {cards[0]}: want shot 3-5 (story first, but short)")
+        for i in cards:
+            t = shots[i]["text"].lower()
+            if any(g in t for g in GUARANTEE): errs.append(f"affirmation at shot {i} promises a guaranteed result")
+    if "manifestai" not in beats[-1]["text"].lower(): errs.append("CTA must name ManifestAI")
+    if not re.search(r"download|link in bio|try|type|comment|save|send", beats[-1]["text"].lower()): errs.append("CTA has no action")
+    if not (toon.get("story") or {}).get("moment"): errs.append("story.moment missing (the one moment the hook drops us into)")
+    cj = os.path.join(os.path.dirname(path), "clips.json")
+    if os.path.exists(cj):
+        c = json.load(open(cj)); hs = c.get("hook_seconds"); d = c.get("duration", 0)
+        if hs is not None and hs > 3.5: errs.append(f"hook takes {hs:.1f}s to say (<=3.5s)")
+        if d and not 25 <= d <= 45: errs.append(f"duration {d}s (want 25-45s)")
+    if errs: print("SCRIPT FAIL:\n- " + "\n- ".join(errs)); sys.exit(1)
+    print(f"SCRIPT OK  hook={sc} (story_affirmations format)")
+
 def script(path):
     s = json.load(open(path)); errs = []
     tj = os.path.join(os.path.dirname(path), "toon.json")
-    if s.get("format") == "affirmations" or (os.path.exists(tj) and json.load(open(tj)).get("format") == "affirmations"):
-        return script_affirmations(path, s)
+    toon = json.load(open(tj)) if os.path.exists(tj) else {}
+    fmt = s.get("format") or toon.get("format")
+    if fmt == "affirmations": return script_affirmations(path, s)
+    if fmt == "story_affirmations": return script_story_affirmations(path, s, toon)
     hook = s["hook"]["text"]; sc, notes = score(hook)
     if sc < 75: errs.append(f"hook scores {sc} (<75): {'; '.join(notes)}")
     hw = len(hook.split())
