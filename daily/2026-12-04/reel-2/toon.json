@@ -1,0 +1,136 @@
+{
+ "name": "ManifestAI_2026-12-04_369_mistake",
+ "format": "tips",
+ "goal": "saves",
+ "title": "369 METHOD?\nDOING IT WRONG",
+ "outfit": "kurta_teal",
+ "speed": 1.08,
+ "shots": [
+  {
+   "text": "You're doing the 369 method wrong.",
+   "scene": "desk",
+   "mood": [
+    "think",
+    "surprised"
+   ],
+   "pose": "think",
+   "props": [
+    {
+     "type": "card",
+     "text": "3 · 6 · 9",
+     "size": 96,
+     "y": 520
+    }
+   ],
+   "emph": [
+    "369",
+    "wrong"
+   ]
+  },
+  {
+   "text": "You write \"I am rich\" eighteen times a day.",
+   "scene": "room_night",
+   "mood": "tired",
+   "pose": "hold",
+   "props": [
+    {
+     "type": "card",
+     "text": "I am rich. I am rich. I am rich. I am rich. I am rich…",
+     "size": 56
+    }
+   ],
+   "emph": [
+    "rich",
+    "eighteen"
+   ]
+  },
+  {
+   "text": "But your brain has nothing to do. So by day 4, you quit.",
+   "scene": "room_morning",
+   "mood": "sad",
+   "pose": "down",
+   "props": [
+    {
+     "type": "crossdays"
+    }
+   ],
+   "emph": [
+    "nothing",
+    "quit"
+   ]
+  },
+  {
+   "text": "The fix: one goal, one action, one day.",
+   "scene": "desk",
+   "mood": "determined",
+   "pose": "namaste",
+   "props": [
+    {
+     "type": "card",
+     "label": "THE FIX",
+     "text": "1 goal · 1 action · 1 day",
+     "size": 84
+    }
+   ],
+   "emph": [
+    "fix",
+    "action"
+   ]
+  },
+  {
+   "text": "Not \"I am rich.\" Write: \"On payday, I save before I spend.\"",
+   "scene": "terrace",
+   "mood": "happy",
+   "pose": "hold",
+   "props": [
+    {
+     "type": "card",
+     "label": "WRITE THIS INSTEAD",
+     "text": "On payday, I save before I spend."
+    }
+   ],
+   "emph": [
+    "payday",
+    "save"
+   ]
+  },
+  {
+   "text": "Three times at breakfast. Six at lunch. Nine before bed.",
+   "scene": "kitchen",
+   "mood": "calm",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "card",
+     "label": "THE 369 SCHEDULE",
+     "text": "3 morning · 6 afternoon · 9 night"
+    }
+   ],
+   "emph": [
+    "three",
+    "six",
+    "nine"
+   ]
+  },
+  {
+   "text": "Save this for tonight's nine.",
+   "scene": "room_night",
+   "mood": "happy",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "card",
+     "text": "SAVE FOR TONIGHT'S 9",
+     "size": 76
+    },
+    {
+     "type": "sparkles"
+    }
+   ],
+   "emph": [
+    "save",
+    "nine"
+   ]
+  }
+ ]
+}

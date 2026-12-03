@@ -84,6 +84,14 @@ Each post is made by its own scheduled run. Every run is told its SLOT:
 
 Instagram account: @try_manifestation, page id 17841438571126703 ("ManifestAI | Manifestation App" — never the personal account).
 If `log.json` already has an entry with today's date AND this slot, stop: it is already posted.
+**Pre-built reel (owner, 2026-12-03):** if `daily/YYYY-MM-DD/<slot>/` already holds a built `.mp4` + `toon.json` + `post.json`
+(made in a live session with the owner), do NOT write a new reel. Re-run `hook_check.py script` and `seo_check.py` on it; if both
+pass, publish it as-is (§5) with the captions/titles/tags from its `post.json`, and log `reel_format` and `goal` from its `toon.json`.
+Only if QC fails, write a new one as usual.
+**Format D `tips` (owner's framework, 2026-12-03):** HOOK → VALUE (the mistake, make them feel understood) → SOLUTION (steps or a
+before→after example on labelled `card`s, on screen by ~60%) → ONE CTA matching `"goal"` in toon.json (saves | shares | comments |
+leads; app named in the spoken CTA only when goal = leads). 15–32 s. Checker: `hook_check.py script` (detects `"format": "tips"`).
+Example: `daily/2026-12-04/reel-2/` (369 method mistake, goal saves).
 Variety rule: read today's and yesterday's log entries first. Never reuse a hook family, topic or CTA from the last 3 posts.
 Reel 2 must differ from reel 1 in angle (e.g. reel 1 = generic-affirmation problem, reel 2 = a specific goal like a job, money, confidence, consistency/day-4 quitting, a 55x5 / scripting / future-self technique done properly).
 The carousel should be save- and send-worthy: a list, a framework, a before→after rewrite, a "5 X that…". Slide 1 is a

@@ -111,6 +111,37 @@ def script_story_affirmations(path, s, toon):
     if errs: print("SCRIPT FAIL:\n- " + "\n- ".join(errs)); sys.exit(1)
     print(f"SCRIPT OK  hook={sc} (story_affirmations format)")
 
+GOAL_CTA = {"saves": r"\bsave\b", "shares": r"\b(send|share|tag)\b", "comments": r"\b(comment|tell me|which|what's your|what is your)\b",
+            "leads": r"manifestai|link in bio"}
+
+def script_tips(path, s, toon):
+    """Tips reel (owner's framework, 2026-12-03): HOOK -> VALUE (problem/mistake) -> SOLUTION (steps/example on cards) -> ONE CTA matching the reel's goal."""
+    errs = []; hook = s["hook"]["text"]; low = hook.lower(); beats = s["beats"]
+    sc, notes = score(hook)
+    if sc < 75: errs.append(f"hook scores {sc} (<75): {'; '.join(notes)}")
+    if len(hook.split()) > 12: errs.append(f"hook is {len(hook.split())} words (<=12)")
+    if any(g in low for g in GUARANTEE): errs.append("hook promises a guaranteed result")
+    if not 4 <= len(beats) <= 7: errs.append(f"{len(beats)} beats (want 4-7: value 1-2, solution 2-3, CTA 1)")
+    for i, b in enumerate(beats, 1):
+        if len(b["text"].split()) > 16: errs.append(f"beat {i} is {len(b['text'].split())} words (<=16)")
+        if any(g in b["text"].lower() for g in GUARANTEE): errs.append(f"beat {i} promises a guaranteed result")
+    goal = toon.get("goal")
+    if goal not in GOAL_CTA: errs.append('toon.json needs "goal": saves | shares | comments | leads')
+    else:
+        last = beats[-1]["text"].lower()
+        if not re.search(GOAL_CTA[goal], last): errs.append(f"last beat must be ONE CTA matching goal '{goal}'")
+        if goal != "leads" and "manifestai" in last.replace(" ", ""): errs.append("goal isn't leads: keep the app out of the spoken CTA (caption only)")
+    shots = toon.get("shots", [])
+    first_card = next((i for i, sh in enumerate(shots) if any(p.get("type") == "card" and p.get("label") for p in sh.get("props", []))), None)
+    if first_card is None or first_card > round(0.6 * len(shots)): errs.append("the solution must be on screen (a labelled card) by ~60% of the shots")
+    cj = os.path.join(os.path.dirname(path), "clips.json")
+    if os.path.exists(cj):
+        c = json.load(open(cj)); hs = c.get("hook_seconds"); d = c.get("duration", 0)
+        if hs is not None and hs > 3.2: errs.append(f"hook takes {hs:.1f}s to say (<=3s)")
+        if d and not 15 <= d <= 32: errs.append(f"duration {d}s (want 15-32s)")
+    if errs: print("SCRIPT FAIL:\n- " + "\n- ".join(errs)); sys.exit(1)
+    print(f"SCRIPT OK  hook={sc} (tips format, goal={goal})")
+
 def script(path):
     s = json.load(open(path)); errs = []
     tj = os.path.join(os.path.dirname(path), "toon.json")
@@ -118,6 +149,7 @@ def script(path):
     fmt = s.get("format") or toon.get("format")
     if fmt == "affirmations": return script_affirmations(path, s)
     if fmt == "story_affirmations": return script_story_affirmations(path, s, toon)
+    if fmt == "tips": return script_tips(path, s, toon)
     hook = s["hook"]["text"]; sc, notes = score(hook)
     if sc < 75: errs.append(f"hook scores {sc} (<75): {'; '.join(notes)}")
     hw = len(hook.split())
