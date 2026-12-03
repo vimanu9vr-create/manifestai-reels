@@ -1,0 +1,32 @@
+{
+ "name": "ManifestAI_2026-12-03_reel-1",
+ "format": "story_affirmations",
+ "title": "REJECTION\nNUMBER 14",
+ "outfit": "casual",
+ "story": {
+  "moment": "Monday morning: Asha opens rejection email number 14 at her desk",
+  "want": "a job she is proud of, without giving up after every no",
+  "stakes": "three months of applying; she is close to giving up on applying at all",
+  "loop": "what does she do differently after rejection 14?"
+ },
+ "shots": [
+  {"text": "Monday. Rejected again. Number 14.", "scene": "desk", "mood": ["surprised", "sad"], "pose": "phone",
+   "props": [{"type": "calendar", "text": ["NO. 13", "NO. 14"], "switch": 0.5, "x": 880, "y": 640}], "emph": ["rejected", "again"]},
+  {"text": "But I kept saying career affirmations like \"I am successful.\"", "scene": "mirror", "mood": ["happy", "sad"], "pose": "namaste",
+   "props": [{"type": "thought", "text": "I AM\nSUCCESS", "faded": true, "x": 760, "y": 320}], "emph": ["career", "affirmations"]},
+  {"text": "So I typed my real goal into ManifestAI.", "scene": "phone", "mood": "think", "pose": "wave",
+   "props": [{"type": "app", "screen": "type", "typed": "Find a job I'm proud of and stop giving up after every rejection"}], "emph": ["real", "ManifestAI"]},
+  {"text": "It wrote three affirmations about my job hunt. I said them every morning:", "scene": "phone", "mood": "surprised", "pose": "wave",
+   "props": [{"type": "app", "screen": "anchor", "line": "A rejection is a reply, not a verdict on me.", "more": ["I send one application I mean.", "I talk about my work with pride."]}], "emph": ["three", "every"]},
+  {"text": "A rejection is a reply, not a verdict on me.", "scene": "park", "mood": "calm", "pose": "namaste",
+   "props": [{"type": "card", "label": "1 / 3", "text": "A rejection is a reply, not a verdict on me."}], "emph": ["reply", "verdict"]},
+  {"text": "Each morning, I send one application I truly believe in.", "scene": "cafe", "mood": "determined", "pose": "phone",
+   "props": [{"type": "card", "label": "2 / 3", "text": "Each morning, I send one application I truly believe in."}], "emph": ["one", "believe"]},
+  {"text": "I talk about my work clearly, calmly and with pride.", "scene": "office", "outfit": "office", "mood": "determined", "pose": "down",
+   "props": [{"type": "card", "label": "3 / 3", "text": "I talk about my work clearly, calmly and with pride."}], "emph": ["calmly", "pride"]},
+  {"text": "Fewer applications, better ones. Friday, one company called me back.", "scene": "room_morning", "mood": "happy", "pose": "phone",
+   "props": [{"type": "sparkles"}], "emph": ["better", "Friday"]},
+  {"text": "Send this to your job-hunting friend. ManifestAI, link in bio.", "scene": "phone", "mood": "happy", "pose": "wave",
+   "props": [{"type": "app", "screen": "done", "days": 14, "action": "Send one application you mean."}], "emph": ["send", "ManifestAI"]}
+ ]
+}
