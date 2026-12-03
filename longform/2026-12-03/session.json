@@ -1,0 +1,81 @@
+{
+ "name": "ManifestAI_Session_2026-12-03_self-love",
+ "thumb": ["SELF LOVE", "AFFIRMATIONS"],
+ "thumb_badge": "10 MIN",
+ "outfit": "casual",
+ "parts": [
+  {"title": "Welcome", "scene": "room_morning", "lines": [
+   {"say": "Hello, and welcome. This is your ten minute self love session.", "mood": "happy", "pose": "wave", "pause": 1.0},
+   {"say": "Get comfortable wherever you are. Let your hands rest, and soften your face.", "mood": "calm", "pause": 1.5},
+   {"say": "I will say each affirmation twice. Then it's your turn. Say it out loud, or softly in your mind.", "mood": "happy", "pause": 1.0},
+   {"say": "If a line feels hard to believe, that's okay. Just try it on, like a new coat.", "mood": "calm", "pose": "namaste", "pause": 1.5}
+  ]},
+  {"title": "Breathe", "scene": "room_morning", "lines": [
+   {"say": "First, let's take three slow breaths together.", "mood": "calm", "pose": "namaste", "pause": 1.0},
+   {"say": "Breathe in through your nose. One, two, three, four.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 1.5},
+   {"say": "And breathe out, slowly.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+   {"say": "Again. Breathe in, and place a little kindness in your chest.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 3.0},
+   {"say": "And breathe out.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+   {"say": "One last time. Breathe in, all the way.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 3.0},
+   {"say": "And let the day fall away.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+   {"say": "Beautiful. Let's begin.", "mood": "happy", "pause": 1.5}
+  ]},
+  {"title": "Part 1: I accept myself", "scene": "mirror", "mood": "happy", "affirmations": [
+   "I am worthy of love, just as I am.",
+   "I accept every part of me, even the parts still growing.",
+   "I speak to myself the way I speak to a friend.",
+   "My mistakes do not decide my worth.",
+   "I forgive myself, and I keep going.",
+   "I like the person I am becoming.",
+   "I do not need to be perfect to be loved.",
+   "My body is my home, and I treat it with care.",
+   "I am allowed to be proud of myself.",
+   "I let go of comparing my life to anyone else's.",
+   "My feelings are valid, and I give them space.",
+   "I choose to be gentle with myself today."
+  ], "repeat_pause": 6.0},
+  {"title": "Part 2: I trust myself", "scene": "park", "mood": "happy", "affirmations": [
+   "I trust my own voice.",
+   "I am confident in who I am.",
+   "I say no without guilt, and yes without fear.",
+   "I set kind and clear boundaries.",
+   "I deserve relationships that feel safe and warm.",
+   "I walk into every room as my true self.",
+   "My opinions matter, and I share them calmly.",
+   "I believe I can learn anything I set my mind to.",
+   "I keep my promises to myself.",
+   "I do not shrink to make others comfortable.",
+   "I am brave enough to try, and kind enough to rest.",
+   "I bring something special to this world."
+  ], "repeat_pause": 6.0},
+  {"title": "Part 3: I am at peace", "scene": "terrace", "outfit": "kurta_teal", "mood": "calm", "affirmations": [
+   "I am at peace with who I am.",
+   "I give myself the time I need.",
+   "I release old words that were never true about me.",
+   "I fill my days with things that bring me joy.",
+   "I am grateful for my heart, my mind and my body.",
+   "I am enough, today and every day.",
+   "I celebrate small wins, because they add up.",
+   "Love flows to me, and love flows from me.",
+   "I am patient with my own growth.",
+   "I make space for rest, play and laughter.",
+   "I am thankful to be me.",
+   "I love myself, and I am learning to love myself more."
+  ], "repeat_pause": 6.0},
+  {"title": "Visualise", "scene": "balcony", "outfit": "kurta_teal", "lines": [
+   {"say": "Now, take a slow breath, and picture a younger version of you.", "mood": "calm", "pose": "namaste", "pause": 3.0},
+   {"say": "See their face. See how hard they were trying.", "mood": "calm", "pose": "namaste", "pause": 3.0},
+   {"say": "If you could tell them one kind thing, what would you say?", "mood": "calm", "pose": "namaste", "pause": 4.0},
+   {"say": "Say it now, softly. And notice that it is true for you today, too.", "mood": "happy", "pose": "namaste", "pause": 4.0},
+   {"say": "Now ask yourself: what is one small, kind thing I can do for myself today?", "mood": "think", "pose": "think", "pause": 5.0},
+   {"say": "Hold on to that one thing. That's your gift to yourself today.", "mood": "happy", "pause": 2.0}
+  ]},
+  {"title": "Close", "scene": "room_morning", "outfit": "casual", "lines": [
+   {"say": "Take one more deep breath, and gently come back.", "mood": "calm", "pose": "namaste", "pause": 2.0},
+   {"say": "Come back to this session whenever you need a reminder of your worth. Save it, so it's here when you need it.", "mood": "happy", "pause": 1.0},
+   {"say": "And if you want affirmations written about your own life, type your goal into ManifestAI. It writes them for you, with a five minute daily practice. The link is in the description.", "mood": "happy", "pose": "wave", "pause": 1.0},
+   {"say": "Be kind to yourself today. See you next time.", "mood": "happy", "pose": "wave", "pause": 2.5}
+  ]}
+ ],
+ "thumb_part": 2
+}
