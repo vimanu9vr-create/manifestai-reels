@@ -1,0 +1,69 @@
+{
+ "photos": [
+  {
+   "id": 6940371,
+   "url": "https://www.pexels.com/photo/woman-wearing-white-sleepwear-sitting-on-bed-6940371/",
+   "by": "cottonbro studio",
+   "query": "woman writing in journal by window at night"
+  },
+  {
+   "id": 29154434,
+   "url": "https://www.pexels.com/photo/cozy-autumn-setup-with-vintage-books-and-candles-29154434/",
+   "by": "Paul Seling",
+   "query": "open notebook and pen on table with candle"
+  },
+  {
+   "id": 7445232,
+   "url": "https://www.pexels.com/photo/a-woman-waking-up-from-sleep-7445232/",
+   "by": "KATRIN  BOLOVTSOVA",
+   "query": "woman waking up in sunny bedroom"
+  },
+  {
+   "id": 17577863,
+   "url": "https://www.pexels.com/photo/silver-smartphone-on-wooden-table-17577863/",
+   "by": "Dayne F",
+   "query": "smartphone face down on wooden table"
+  },
+  {
+   "id": 7879994,
+   "url": "https://www.pexels.com/photo/woman-in-brown-tank-top-and-black-leggings-sitting-on-the-road-7879994/",
+   "by": "MART  PRODUCTION",
+   "query": "woman tying running shoes"
+  },
+  {
+   "id": 5424707,
+   "url": "https://www.pexels.com/photo/pregnant-lady-using-phone-while-standing-at-home-5424707/",
+   "by": "Amina Filkins",
+   "query": "woman smiling typing on smartphone"
+  },
+  {
+   "id": 7983358,
+   "url": "https://www.pexels.com/photo/a-woman-lying-her-head-n-the-table-while-holding-a-laptop-7983358/",
+   "by": "Ron Lach",
+   "query": "tired woman with laptop at night"
+  },
+  {
+   "id": 5386751,
+   "url": "https://www.pexels.com/photo/cup-of-black-coffee-beside-a-calendar-5386751/",
+   "by": "Leeloo The First",
+   "query": "coffee cup next to calendar on desk"
+  },
+  {
+   "id": 8640081,
+   "url": "https://www.pexels.com/photo/two-women-talking-in-a-cafe-8640081/",
+   "by": "Pavel Danilyuk",
+   "query": "two friends with notebooks at cafe"
+  }
+ ],
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg",
+  "slide_07.jpg",
+  "slide_08.jpg",
+  "slide_09.jpg"
+ ]
+}
