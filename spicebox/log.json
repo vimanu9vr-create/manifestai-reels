@@ -1,15 +1,28 @@
 [
-  {
-    "date": "2026-12-02",
-    "hook": "It's 7 pm. Aaj kya banaye? (3 dinners in your kitchen)",
-    "folder": "spicebox/daily/2026-12-02",
-    "youtube_id": "aic5tI04Uyo",
-    "instagram_media_id": "18123197752999330",
-    "published": [
-      "youtube",
-      "instagram"
-    ],
-    "notes": "Instagram posted at 20:01 IST after linking the account.",
-    "instagram_url": "https://www.instagram.com/reel/DgcxOesgmIT/"
-  }
+ {
+  "date": "2026-12-02",
+  "hook": "It's 7 pm. Aaj kya banaye? (3 dinners in your kitchen)",
+  "folder": "spicebox/daily/2026-12-02",
+  "youtube_id": "aic5tI04Uyo",
+  "instagram_media_id": "18123197752999330",
+  "published": [
+   "youtube",
+   "instagram"
+  ],
+  "notes": "Instagram posted at 20:01 IST after linking the account.",
+  "instagram_url": "https://www.instagram.com/reel/DgcxOesgmIT/"
+ },
+ {
+  "date": "2026-12-03",
+  "hook": "Four problems every Indian kitchen has. First, the dhaniya rots by Thursday.",
+  "folder": "spicebox/daily/2026-12-03",
+  "youtube_id": "glDdzprefx4",
+  "instagram_media_id": "18131452039927204",
+  "published": [
+   "youtube",
+   "instagram"
+  ],
+  "notes": "From queue 02-reel2-kitchen-problems. Instagram first attempt returned 'still processing'; not live after 3 min, retried once OK. Waitlist 0 total / 0 last 24h.",
+  "instagram_url": "https://www.instagram.com/reel/DgfNGn5PVSO/"
+ }
 ]
