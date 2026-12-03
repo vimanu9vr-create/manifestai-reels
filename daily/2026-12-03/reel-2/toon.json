@@ -1,0 +1,146 @@
+{
+ "name": "ManifestAI_2026-12-03_manifest_millions",
+ "format": "affirmations",
+ "title": "MANIFEST\nMILLIONS?",
+ "outfit": "kurta_mustard",
+ "shots": [
+  {
+   "text": "Do you want to manifest millions and attract financial abundance?",
+   "scene": "balcony",
+   "mood": [
+    "think",
+    "surprised"
+   ],
+   "pose": "think",
+   "props": [
+    {
+     "type": "sparkles"
+    }
+   ],
+   "emph": [
+    "millions",
+    "abundance"
+   ]
+  },
+  {
+   "text": "Repeat these 5 affirmations for the next 7 days!",
+   "scene": "room_morning",
+   "mood": "determined",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "card",
+     "text": "REPEAT FOR 7 DAYS",
+     "size": 72
+    }
+   ],
+   "emph": [
+    "repeat",
+    "7"
+   ]
+  },
+  {
+   "text": "I am a magnet for money, wealth and abundance.",
+   "scene": "mirror",
+   "mood": "happy",
+   "pose": "namaste",
+   "props": [
+    {
+     "type": "card",
+     "label": "1 / 5",
+     "text": "I am a magnet for money, wealth and abundance."
+    }
+   ],
+   "emph": [
+    "magnet",
+    "money"
+   ]
+  },
+  {
+   "text": "Millions are possible for me, and I believe in my potential.",
+   "scene": "terrace",
+   "mood": "determined",
+   "pose": "down",
+   "props": [
+    {
+     "type": "card",
+     "label": "2 / 5",
+     "text": "Millions are possible for me, and I believe in my potential."
+    }
+   ],
+   "emph": [
+    "millions",
+    "believe"
+   ]
+  },
+  {
+   "text": "I attract opportunities that help me grow financially.",
+   "scene": "street",
+   "mood": "happy",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "card",
+     "label": "3 / 5",
+     "text": "I attract opportunities that help me grow financially."
+    }
+   ],
+   "emph": [
+    "opportunities",
+    "grow"
+   ]
+  },
+  {
+   "text": "I am worthy of living a life of financial freedom.",
+   "scene": "park",
+   "mood": "calm",
+   "pose": "namaste",
+   "props": [
+    {
+     "type": "card",
+     "label": "4 / 5",
+     "text": "I am worthy of living a life of financial freedom."
+    }
+   ],
+   "emph": [
+    "worthy",
+    "freedom"
+   ]
+  },
+  {
+   "text": "Every day, I am becoming more confident, successful and abundant.",
+   "scene": "room_morning",
+   "mood": "calm",
+   "pose": "namaste",
+   "props": [
+    {
+     "type": "card",
+     "label": "5 / 5",
+     "text": "Every day, I am becoming more confident, successful and abundant."
+    }
+   ],
+   "emph": [
+    "confident",
+    "abundant"
+   ]
+  },
+  {
+   "text": "Stop just dreaming about millions. Start building your daily abundance mindset. Download ManifestAI and make your manifestation journey personal!",
+   "scene": "phone",
+   "mood": "happy",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "app",
+     "screen": "type",
+     "typed": "Build my daily abundance mindset"
+    }
+   ],
+   "emph": [
+    "ManifestAI",
+    "personal"
+   ]
+  }
+ ],
+ "speed": 1.15
+}

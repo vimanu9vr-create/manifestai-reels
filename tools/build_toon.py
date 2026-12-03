@@ -982,7 +982,7 @@ def main():
     k = ensure_kokoro()
     audio, shots, t = [], [], 0.0
     for i, sh in enumerate(cfg["shots"]):
-        a, sr = k.create(tts_text(sh["text"]), voice="af_heart", speed=1.0, lang="en-us"); assert sr == SR
+        a, sr = k.create(tts_text(sh["text"]), voice="af_heart", speed=float(cfg.get("speed", 1.0)), lang="en-us"); assert sr == SR
         a = np.concatenate([np.zeros(int(LEAD * SR)), a, np.zeros(int(PAD * SR))]).astype(np.float32)
         ws, tm = word_times(a, sh["text"])
         ch = chunks(ws, tm, sh.get("emph", []))
