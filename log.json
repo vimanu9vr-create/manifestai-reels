@@ -810,5 +810,71 @@
   "thumbnail_set": false,
   "commit": "ef4c5f6312b78d262444eb1ff2752df013b6bf17",
   "notes": "Custom thumbnail refused again: channel not phone-verified."
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "carousel",
+  "type": "carousel",
+  "keyword": "2027 goals",
+  "secondary_keywords": [
+   "future self journaling",
+   "vision board 2027"
+  ],
+  "folder": "daily/2026-12-03/carousel",
+  "posted_at_utc": "2026-12-03T17:14Z",
+  "hook": "Don't set 2027 goals before meeting future you",
+  "format": "carousel-framework (9 slides, 6 future-self questions, app on slide 6)",
+  "slides": 9,
+  "cta": "save for your planning night + open question: which question was hardest",
+  "instagram_media_id": "18136833445706995",
+  "instagram_url": "https://www.instagram.com/p/DgfpDbLDUft/",
+  "commit": "a23935c7d3606c90990515aac0fa6627a20b1ecb",
+  "photos": [
+   {
+    "id": 6940371,
+    "url": "https://www.pexels.com/photo/woman-wearing-white-sleepwear-sitting-on-bed-6940371/",
+    "by": "cottonbro studio"
+   },
+   {
+    "id": 29154434,
+    "url": "https://www.pexels.com/photo/cozy-autumn-setup-with-vintage-books-and-candles-29154434/",
+    "by": "Paul Seling"
+   },
+   {
+    "id": 7445232,
+    "url": "https://www.pexels.com/photo/a-woman-waking-up-from-sleep-7445232/",
+    "by": "KATRIN  BOLOVTSOVA"
+   },
+   {
+    "id": 17577863,
+    "url": "https://www.pexels.com/photo/silver-smartphone-on-wooden-table-17577863/",
+    "by": "Dayne F"
+   },
+   {
+    "id": 7879994,
+    "url": "https://www.pexels.com/photo/woman-in-brown-tank-top-and-black-leggings-sitting-on-the-road-7879994/",
+    "by": "MART  PRODUCTION"
+   },
+   {
+    "id": 5424707,
+    "url": "https://www.pexels.com/photo/pregnant-lady-using-phone-while-standing-at-home-5424707/",
+    "by": "Amina Filkins"
+   },
+   {
+    "id": 7983358,
+    "url": "https://www.pexels.com/photo/a-woman-lying-her-head-n-the-table-while-holding-a-laptop-7983358/",
+    "by": "Ron Lach"
+   },
+   {
+    "id": 5386751,
+    "url": "https://www.pexels.com/photo/cup-of-black-coffee-beside-a-calendar-5386751/",
+    "by": "Leeloo The First"
+   },
+   {
+    "id": 8640081,
+    "url": "https://www.pexels.com/photo/two-women-talking-in-a-cafe-8640081/",
+    "by": "Pavel Danilyuk"
+   }
+  ]
  }
 ]
