@@ -2,7 +2,7 @@
 
 **AUDIENCE: everyone worldwide, not only India (owner, 2026-12-02). See the Audience line below.**
 
-## ⭐ FORMAT E `asha_bedtime` — THE DEFAULT FOR EVERY REEL FROM 2026-12-05 TO 2026-12-18 (owner, 2026-12-04)
+## ⏸ FORMAT E `asha_bedtime` — ON HOLD (owner did not like the sample on 2026-12-04; do NOT use it until a new direction is agreed)
 Why: four months, no viral reel. Our reels hold people ~5 s (IG avg watch 5 s of 30). The owner's reference reel
 (@hothighpriestess × the app "Stella", ~9.9M views, 129K likes, 118K sends, 197K saves) is a plain affirmation list said
 slowly to camera, with the app shown only at the end. Our 2026-12-03 reel had nearly the same words; what was wrong was
