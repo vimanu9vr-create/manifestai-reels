@@ -876,5 +876,43 @@
     "by": "Pavel Danilyuk"
    }
   ]
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "reel-1",
+  "reel_format": "story",
+  "keyword": "love affirmations",
+  "type": "reel",
+  "folder": "daily/2026-12-04/reel-1/",
+  "hook": "Single never hurts until 11 PM Saturday.",
+  "format": "cartoon (build_toon + Kokoro af_heart)",
+  "cta": "Before next Saturday, type your one sentence into ManifestAI. Link in bio. (app CTA)",
+  "duration": 30.73,
+  "posted_at_utc": "2026-12-04T00:46Z",
+  "instagram_media_id": "17959449699294533",
+  "instagram_url": "https://www.instagram.com/reel/Dggcbi4hKXa/",
+  "youtube_id": "FAfXO1bKwMw",
+  "youtube_url": "https://www.youtube.com/shorts/FAfXO1bKwMw",
+  "commit": "fbad0b0eeb4c999e904d1ae19cd76ac38554cf18",
+  "scenes": [
+   "room_night",
+   "mirror",
+   "phone",
+   "phone",
+   "phone",
+   "cafe",
+   "terrace"
+  ],
+  "outfits": [
+   "pajamas",
+   "pajamas",
+   "pajamas",
+   "pajamas",
+   "pajamas",
+   "casual (pink, hair open)",
+   "casual (pink, hair open)"
+  ],
+  "clips": [],
+  "notes": "IG first publish returned 'still processing'; after 3 min the reel wasn't on the account, retried once -> posted once. Numbers at run time (YT views): story reels new-year 1363 & sleep 938; story_affirmations career 365 (1 day); affirmations money list 210 (1 day). IG: all Dec posts 0-3 likes; mirror reel still best (7)."
  }
 ]
