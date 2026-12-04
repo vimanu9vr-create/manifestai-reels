@@ -921,5 +921,18 @@
   "type": "blog",
   "keyword": "word of the year 2027",
   "url": "https://vimanu9vr-create.github.io/manifestai-reels/posts/word-of-the-year-2027.html"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "longform",
+  "type": "long-form",
+  "keyword": "money affirmations",
+  "title": "10 Minute Money Affirmations | Abundance, Wealth Mindset & Calm",
+  "duration": 665.7,
+  "youtube_id": "_Y1rO6nR9QI",
+  "folder": "longform/2026-12-04",
+  "thumbnail_set": false,
+  "commit": "d8721579ff6434107b0d25245e455fd2d041843e",
+  "notes": "Custom thumbnail refused again: channel not phone-verified."
  }
 ]
