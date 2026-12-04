@@ -982,7 +982,7 @@ def main():
     k = ensure_kokoro()
     audio, shots, t = [], [], 0.0
     for i, sh in enumerate(cfg["shots"]):
-        a, sr = k.create(tts_text(sh["text"]), voice="af_heart", speed=float(cfg.get("speed", 1.0)), lang="en-us"); assert sr == SR
+        a, sr = k.create(tts_text(sh["text"]), voice=cfg.get("voice", "af_heart"), speed=float(cfg.get("speed", 1.0)), lang="en-us"); assert sr == SR
         a = np.concatenate([np.zeros(int(LEAD * SR)), a, np.zeros(int(PAD * SR))]).astype(np.float32)
         ws, tm = word_times(a, sh["text"])
         ch = chunks(ws, tm, sh.get("emph", []))
@@ -992,7 +992,7 @@ def main():
     voice = np.concatenate(audio)
     # whoosh at each cut + light pop under the voice
     rng = np.random.default_rng(1); fx = np.zeros_like(voice)
-    for s in shots[1:]:
+    for s in (shots[1:] if cfg.get("whoosh", True) else []):
         n = int(0.28 * SR); i0 = int(s["t0"] * SR) - n // 2
         nz = rng.standard_normal(n) * np.hanning(n) * 0.05
         nz = np.convolve(nz, np.ones(8) / 8, "same"); fx[max(0, i0):i0 + n] += nz[:len(fx[max(0, i0):i0 + n])]
@@ -1010,6 +1010,41 @@ def main():
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                            "-i", os.path.join(bdir, "voice.wav"), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
                            "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", out_mp4], stdin=subprocess.PIPE)
+    calm = cfg.get("motion") == "calm"
+    readers = {}
+    def vid_frame(si, sh):
+        if si not in readers:
+            src = sh["video"] if os.path.isabs(sh["video"]) else os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", sh["video"])
+            readers[si] = subprocess.Popen(["ffmpeg", "-v", "error", "-stream_loop", "-1", "-i", src, "-vf", f"scale={W}:{H},fps={FPS}",
+                                            "-f", "rawvideo", "-pix_fmt", "bgra", "-"], stdout=subprocess.PIPE)
+        return bytearray(readers[si].stdout.read(W * H * 4))
+    def draw_props_caps(c, sh, si, tt, f, cap_y, cx=W / 2):
+        for pr in sh.get("props", []):
+            ty = pr["type"]
+            if ty == "calendar": prop_calendar(c, pr, tt, f, cx)
+            elif ty == "thought": prop_thought(c, pr, tt, f)
+            elif ty == "icons": prop_icons(c, pr, tt, f)
+            elif ty == "sparkles": prop_sparkles(c, tt)
+            elif ty == "zzz": prop_zzz(c, pr.get("x", 800), pr.get("y", 700), tt)
+            elif ty == "crossdays": prop_crossdays(c, pr, tt, f)
+            elif ty == "phone_ui": prop_phone_ui(c, pr, tt, f)
+            elif ty == "comment": prop_comment(c, pr, tt, f)
+            elif ty == "app": prop_app(c, pr, tt, f)
+            elif ty == "card": prop_card(c, pr, tt, f)
+        if si == 0 and cfg.get("title"):
+            lines = cfg["title"].split("\n")
+            for li, ln in enumerate(lines):
+                text(c, ln, W / 2, 250 + li * 105, 96, (1, 1, 1), sw=18)
+        cur = [cc for cc in sh["caps"] if cc["t0"] <= tt]
+        if cur:
+            cc = cur[-1]; p = (tt - cc["t0"]) * 7; k2 = 0.55 + 0.55 * min(1, p) if p < 1 else 1 + 0.1 * math.sin(min(1, p - 1) * math.pi) if p < 2 else 1
+            c.save(); c.translate(W / 2, cap_y); c.scale(k2, k2)
+            c.select_font_face(CAP_FONT); c.set_font_size(118)
+            widths = [c.text_extents(w + " ").x_advance for w, _ in cc["words"]]; x = -sum(widths) / 2 + c.text_extents(" ").x_advance / 2
+            for (w, em), wd in zip(cc["words"], widths):
+                e = c.text_extents(w); text(c, w, x + e.x_advance / 2, 0, 118, (1, 0.86, 0.18) if em else (1, 1, 1), sw=20)
+                x += wd
+            c.restore()
     thumbs = {}
     blinks = sorted(rnd.uniform(0, total) for _ in range(int(total / 2.8)))
     frame = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
@@ -1022,6 +1057,17 @@ def main():
         intro = max(0, 1 - (tt - sh["t0"]) * 6)
         z = 1.0 + 0.05 * f + 0.07 * intro ** 2
         pan = (f - 0.5) * (1 if si % 2 else -1)
+        if calm:  # one slow continuous push-in, no punch or pan at the cuts (creator-style bedtime reels)
+            z = 1.0 + 0.06 * tt / max(total, 1); pan = 0.0
+        if sh.get("video"):  # real footage (e.g. a ManifestAI screen recording) instead of the drawn scene
+            buf = vid_frame(si, sh)
+            vs = cairo.ImageSurface.create_for_data(buf, cairo.FORMAT_ARGB32, W, H, W * 4)
+            c.set_source_surface(vs, 0, 0); c.paint()
+            draw_props_caps(c, sh, si, tt, f, sh.get("cap_y", 1480))
+            frame.flush(); ff.stdin.write(bytes(frame.get_data()))
+            if si not in thumbs and f >= 0.62:
+                frame.write_to_png(os.path.join(bdir, f"shot{si:02d}.png")); thumbs[si] = True
+            continue
         c.save(); c.translate(W / 2, H * 0.55); c.scale(z, z); c.translate(-W / 2, -H * 0.55)
         for layer, par in sc["back"]:
             c.set_source_surface(layer, -160 + pan * 110 * par, 0); c.paint()
@@ -1041,37 +1087,13 @@ def main():
         for layer, par in sc["front"]:
             c.set_source_surface(layer, -160 + pan * 110 * par, 0); c.paint()
         c.restore()
-        for pr in props:
-            ty = pr["type"]
-            if ty == "calendar": prop_calendar(c, pr, tt, f, cx)
-            elif ty == "thought": prop_thought(c, pr, tt, f)
-            elif ty == "icons": prop_icons(c, pr, tt, f)
-            elif ty == "sparkles": prop_sparkles(c, tt)
-            elif ty == "zzz": prop_zzz(c, pr.get("x", 800), pr.get("y", 700), tt)
-            elif ty == "crossdays": prop_crossdays(c, pr, tt, f)
-            elif ty == "phone_ui": prop_phone_ui(c, pr, tt, f)
-            elif ty == "comment": prop_comment(c, pr, tt, f)
-            elif ty == "app": prop_app(c, pr, tt, f)
-            elif ty == "card": prop_card(c, pr, tt, f)
-        if si == 0 and cfg.get("title"):
-            lines = cfg["title"].split("\n")
-            for li, ln in enumerate(lines):
-                text(c, ln, W / 2, 250 + li * 105, 96, (1, 1, 1), sw=18)
-        cur = [cc for cc in sh["caps"] if cc["t0"] <= tt]
-        if cur:
-            cc = cur[-1]; p = (tt - cc["t0"]) * 7; k2 = 0.55 + 0.55 * min(1, p) if p < 1 else 1 + 0.1 * math.sin(min(1, p - 1) * math.pi) if p < 2 else 1
-            c.save(); c.translate(W / 2, sc["cap_y"]); c.scale(k2, k2)
-            c.select_font_face(CAP_FONT); c.set_font_size(118)
-            widths = [c.text_extents(w + " ").x_advance for w, _ in cc["words"]]; x = -sum(widths) / 2 + c.text_extents(" ").x_advance / 2
-            for (w, em), wd in zip(cc["words"], widths):
-                e = c.text_extents(w); text(c, w, x + e.x_advance / 2, 0, 118, (1, 0.86, 0.18) if em else (1, 1, 1), sw=20)
-                x += wd
-            c.restore()
+        draw_props_caps(c, sh, si, tt, f, sc["cap_y"], cx)
         frame.flush(); ff.stdin.write(bytes(frame.get_data()))
         if fi == int(0.9 * FPS): frame.write_to_png(os.path.join(bdir, "cover.png"))
         if si not in thumbs and f >= 0.62:
             frame.write_to_png(os.path.join(bdir, f"shot{si:02d}.png")); thumbs[si] = True
     ff.stdin.close(); ff.wait()
+    for r in readers.values(): r.kill()
     from PIL import Image
     Image.open(os.path.join(bdir, "cover.png")).convert("RGB").save(os.path.join(d, cfg["name"] + "_Cover.jpg"), quality=90)
     ims = [Image.open(os.path.join(bdir, f"shot{i:02d}.png")).convert("RGB").resize((270, 480)) for i in sorted(thumbs)]

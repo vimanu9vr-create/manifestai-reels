@@ -2,6 +2,31 @@
 
 **AUDIENCE: everyone worldwide, not only India (owner, 2026-12-02). See the Audience line below.**
 
+## ⭐ FORMAT E `asha_bedtime` — THE DEFAULT FOR EVERY REEL FROM 2026-12-05 TO 2026-12-18 (owner, 2026-12-04)
+Why: four months, no viral reel. Our reels hold people ~5 s (IG avg watch 5 s of 30). The owner's reference reel
+(@hothighpriestess × the app "Stella", ~9.9M views, 129K likes, 118K sends, 197K saves) is a plain affirmation list said
+slowly to camera, with the app shown only at the end. Our 2026-12-03 reel had nearly the same words; what was wrong was
+the delivery (scene cuts every 3 s, fast voice, whooshes, app pitched in line 3, lecturing "you're doing it wrong").
+Owner's decision: keep **Asha only** (no real person, no AI avatar), but copy that reel's structure:
+1. **Hook (0–3 s):** a question naming the desire, said like a friend: "What's the fastest way to become the luckiest girl you know?"
+2. **"Say these … every night, and notice what changes."** (primary keyword spoken here; never "watch what happens to your bank account")
+3–7. **Five affirmations**, one per shot, each a `card` ("1 / 5"…), first person, warm, ≤ 12 words, things a person would
+   love to believe about herself. Identity and feeling, not budgeting tips.
+8. **App shot = REAL footage:** `"video": "docs/app-footage/affirmation_cards_money_1080.mp4"` (or a newer recording there),
+   `"cap_y": 1730`, line: "Want to fall asleep listening to these? They're on ManifestAI. Save this for tonight."
+toon.json: `"format": "affirmations"`, `"motion": "calm"`, `"whoosh": false`, `"speed": 0.95`, ONE scene for shots 1–7
+(`room_night` + `pajamas` for bedtime; `room_morning` for morning sets), moods `calm`/`happy`, poses `namaste`/`down`.
+Worked example (passes QC): `daily/2026-12-05/reel-1/`. QC as format B (`hook_check.py script`, `seo_check.py`), 20–40 s.
+Rotate the desire daily, never the same two days running: lucky girl / good news, money & millionaire mindset, love
+("someone obsessed with you" → self-worth), confidence / becoming her, sleep & calm, self-love, 2027 / new year.
+**Comment CTA:** once the owner confirms a ManyChat (or Instagram auto-reply) flow is live for a keyword, end the line with
+"Comment <WORD> and I'll send it to you" (this real keyword→DM is allowed; bare "comment YES" bait still isn't). Until then: "link in bio".
+**How to write (the owner said the scripts weren't nice):** sound like a confident, warm friend talking to "you", never a
+teacher correcting "you". No stuffed numbers/"day 4" details, no fake-specific stories, no app before the last shot,
+no promises of money/results. Read it aloud: if it wouldn't feel good to hear at 11 PM in bed, rewrite it.
+Judge each reel on IG average watch time (target > 50% of length), saves and sends, not likes. After 2026-12-18, compare
+with the older formats in reports/ and ask the owner which to keep.
+
 ## ⚠️ REEL FORMATS (owner, 2026-12-02): rotate THREE formats, one per day
 Rotate in this order, continuing from the last reel's `reel_format` in log.json (entries without it were `story`):
 **`story_affirmations` → `affirmations` → `story` → `story_affirmations` → …** Log `"reel_format"` on every reel.

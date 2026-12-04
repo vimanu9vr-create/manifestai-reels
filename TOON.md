@@ -14,6 +14,13 @@ CTA. Each affirmation shot gets `{"type": "card", "label": "1 / 5", "text": "<th
 yellow border in the upper third showing the whole line (optional `size`, default 64; `y`, default 190). Don't add a
 second big prop to a card shot. Working example: `docs/example-affirmations-toon.json`.
 
+## Creator-style bedtime reels (format E in DAILY.md, owner 2026-12-04)
+Reel-level options: `"motion": "calm"` (one slow push-in over the whole reel, no zoom punch or pan at cuts), `"whoosh": false`
+(no whoosh at cuts), `"speed"` (0.95 for calm), `"voice"` (Kokoro voice id, default `af_heart`).
+Shot option `"video": "<repo-relative path to a 1080x1920 clip>"` shows real footage (looped) instead of the drawn scene;
+props and captions still draw on top; `"cap_y"` sets the caption height (1730 for the app recording, so the caption sits
+below the card text). Here the "≥ 4 scenes / something changes every 2–3 s" rules below do NOT apply: one calm scene is the point.
+
 ## toon.json
 Write `daily/YYYY-MM-DD/<slot>/toon.json`. The builder renders it and also writes `script.json` + `clips.json`,
 so `hook_check.py script` and `seo_check.py` work exactly as before.
