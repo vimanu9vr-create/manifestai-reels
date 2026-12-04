@@ -1,0 +1,27 @@
+{
+ "name": "ManifestAI_2026-12-05_strong_friend",
+ "format": "playbook",
+ "type": "sign",
+ "goal": "shares",
+ "title": "IF YOU'RE ALWAYS\nTHE STRONG FRIEND",
+ "outfit": "casual",
+ "speed": 0.95,
+ "motion": "calm",
+ "whoosh": false,
+ "shots": [
+  {"text": "If you're always the strong friend, this is for you.",
+   "scene": "terrace", "mood": ["think", "calm"], "pose": "down", "props": [{"type": "sparkles"}], "emph": ["strong", "you"]},
+  {"text": "Everyone leans on you, and nobody asks how you are.",
+   "scene": "terrace", "mood": "tired", "pose": "down", "emph": ["nobody", "asks"]},
+  {"text": "So I'm asking. How are you, really?",
+   "scene": "terrace", "mood": "happy", "pose": "namaste", "emph": ["really"]},
+  {"text": "You don't have to earn rest.",
+   "scene": "terrace", "mood": "calm", "pose": "namaste",
+   "props": [{"type": "card", "text": "You don't have to earn rest.", "size": 72}], "emph": ["rest"]},
+  {"text": "You don't have to earn love.",
+   "scene": "terrace", "mood": "calm", "pose": "namaste",
+   "props": [{"type": "card", "text": "You don't have to earn love.", "size": 72}], "emph": ["love"]},
+  {"text": "Send this to the strong friend who never says she's tired.",
+   "scene": "terrace", "mood": "happy", "pose": "wave", "props": [{"type": "sparkles"}], "emph": ["send", "strong"]}
+ ]
+}

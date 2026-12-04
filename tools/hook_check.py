@@ -142,6 +142,32 @@ def script_tips(path, s, toon):
     if errs: print("SCRIPT FAIL:\n- " + "\n- ".join(errs)); sys.exit(1)
     print(f"SCRIPT OK  hook={sc} (tips format, goal={goal})")
 
+PLAYBOOK_CTA = {"sign": r"\b(send|share|tag)\b", "say_these": r"\bsave\b", "comedy": r"\b(send|share|tag)\b", "series": r"\bfollow\b"}
+
+def script_playbook(path, s, toon):
+    """Playbook reels (docs/PLAYBOOK.md, owner OK 2026-12-04): sign | say_these | comedy | series. Feeling first, one send/save/follow line, app only at the end."""
+    errs = []; hook = s["hook"]["text"]; low = hook.lower(); beats = s["beats"]; kind = toon.get("type")
+    if kind not in PLAYBOOK_CTA: errs.append('toon.json needs "type": sign | say_these | comedy | series')
+    if len(hook.split()) > 12: errs.append(f"hook is {len(hook.split())} words (<=12)")
+    if low.startswith(BANNED_OPENERS): errs.append("hook opens with a banned opener")
+    if re.search(r"\b(wrong|mistake|stop doing)\b", low): errs.append("hook corrects the viewer; open on a feeling or a desire instead (PLAYBOOK.md)")
+    if not 3 <= len(beats) <= 8: errs.append(f"{len(beats)} beats (want 3-8)")
+    for i, b in enumerate(beats, 1):
+        t = b["text"]
+        if len(t.split()) > 16: errs.append(f"beat {i} is {len(t.split())} words (<=16)")
+        if any(g in t.lower() for g in GUARANTEE): errs.append(f"beat {i} promises a guaranteed result")
+    early = " ".join([hook] + [b["text"] for b in beats[:-2]]).lower().replace(" ", "")
+    if "manifestai" in early: errs.append("app named before the last two beats (it's the encore, not the story)")
+    if kind in PLAYBOOK_CTA and not re.search(PLAYBOOK_CTA[kind], beats[-1]["text"].lower()):
+        errs.append(f"last beat must carry the {kind} CTA ({PLAYBOOK_CTA[kind]})")
+    cj = os.path.join(os.path.dirname(path), "clips.json")
+    if os.path.exists(cj):
+        c = json.load(open(cj)); hs = c.get("hook_seconds"); d = c.get("duration", 0)
+        if hs is not None and hs > 4.0: errs.append(f"hook takes {hs:.1f}s to say (<=4s)")
+        if d and not 12 <= d <= 30: errs.append(f"duration {d}s (want 12-30s)")
+    if errs: print("SCRIPT FAIL:\n- " + "\n- ".join(errs)); sys.exit(1)
+    print(f"SCRIPT OK  (playbook format, type={kind})")
+
 def script(path):
     s = json.load(open(path)); errs = []
     tj = os.path.join(os.path.dirname(path), "toon.json")
@@ -150,6 +176,7 @@ def script(path):
     if fmt == "affirmations": return script_affirmations(path, s)
     if fmt == "story_affirmations": return script_story_affirmations(path, s, toon)
     if fmt == "tips": return script_tips(path, s, toon)
+    if fmt == "playbook": return script_playbook(path, s, toon)
     hook = s["hook"]["text"]; sc, notes = score(hook)
     if sc < 75: errs.append(f"hook scores {sc} (<75): {'; '.join(notes)}")
     hw = len(hook.split())

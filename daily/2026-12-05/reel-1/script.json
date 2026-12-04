@@ -1,0 +1,25 @@
+{
+ "name": "ManifestAI_2026-12-05_strong_friend",
+ "style": "toon",
+ "format": "playbook",
+ "hook": {
+  "text": "If you're always the strong friend, this is for you."
+ },
+ "beats": [
+  {
+   "text": "Everyone leans on you, and nobody asks how you are."
+  },
+  {
+   "text": "So I'm asking. How are you, really?"
+  },
+  {
+   "text": "You don't have to earn rest."
+  },
+  {
+   "text": "You don't have to earn love."
+  },
+  {
+   "text": "Send this to the strong friend who never says she's tired."
+  }
+ ]
+}
