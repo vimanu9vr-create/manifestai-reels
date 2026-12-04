@@ -1,0 +1,174 @@
+{
+ "name": "ManifestAI_2026-12-04_reel-1",
+ "title": "SINGLE AT\n11 PM SATURDAY",
+ "outfit": "pajamas",
+ "story": {
+  "moment": "Saturday, 11 PM, in pajamas, scrolling past the fourth engagement post this week",
+  "want": "to stop comparing her love life to her feed and actually meet people again",
+  "stakes": "another Saturday alone with the phone; love affirmations that feel like a joke",
+  "loop": "what is she doing next Saturday at 11 PM?",
+  "payoff_shot": 3,
+  "app_turn": 2
+ },
+ "shots": [
+  {
+   "text": "Single never hurts until 11 PM Saturday.",
+   "scene": "room_night",
+   "mood": [
+    "think",
+    "sad"
+   ],
+   "pose": "phone",
+   "props": [
+    {
+     "type": "calendar",
+     "text": [
+      "SAT 9",
+      "PM 11"
+     ],
+     "switch": 0.5,
+     "x": 880,
+     "y": 700
+    }
+   ],
+   "emph": [
+    "single",
+    "Saturday"
+   ]
+  },
+  {
+   "text": "Engagement post number four. Your love affirmations feel like a joke.",
+   "scene": "mirror",
+   "mood": [
+    "happy",
+    "sad"
+   ],
+   "pose": "namaste",
+   "props": [
+    {
+     "type": "thought",
+     "text": "MY\nSOULMATE",
+     "faded": true,
+     "x": 760,
+     "y": 320
+    }
+   ],
+   "emph": [
+    "four",
+    "love affirmations"
+   ]
+  },
+  {
+   "text": "But this time, you type what you really want into ManifestAI.",
+   "scene": "phone",
+   "mood": "think",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "app",
+     "screen": "type",
+     "typed": "Stop comparing my life to engagement posts and start meeting new people again"
+    }
+   ],
+   "emph": [
+    "really",
+    "ManifestAI"
+   ]
+  },
+  {
+   "text": "It writes a line about your Saturday, not a stranger's wedding.",
+   "scene": "phone",
+   "mood": "surprised",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "app",
+     "screen": "anchor",
+     "line": "My life isn't late. This Saturday, I say yes to one plan.",
+     "more": [
+      "I am good company, even alone.",
+      "Phone down by 11.",
+      "Love grows where I show up."
+     ]
+    }
+   ],
+   "emph": [
+    "your",
+    "Saturday"
+   ]
+  },
+  {
+   "text": "Day 4, you almost cancel dinner. The coach says: just one hour.",
+   "scene": "phone",
+   "mood": [
+    "tired",
+    "determined"
+   ],
+   "pose": "phone",
+   "props": [
+    {
+     "type": "app",
+     "screen": "coach",
+     "ask": "Friends invited me to dinner. I want to cancel and stay in.",
+     "reply": "That's the old Saturday. Go for one hour, then decide.",
+     "action": "Reply yes before 6 PM."
+    }
+   ],
+   "emph": [
+    "cancel",
+    "one hour"
+   ]
+  },
+  {
+   "text": "Saturday, 11 PM. You're laughing at the cafe, phone in your bag.",
+   "scene": "cafe",
+   "outfit": {
+    "preset": "casual",
+    "c1": [
+     0.85,
+     0.35,
+     0.45
+    ],
+    "hair": "open"
+   },
+   "mood": "happy",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "sparkles"
+    }
+   ],
+   "emph": [
+    "laughing",
+    "11"
+   ]
+  },
+  {
+   "text": "Before next Saturday, type your one sentence into ManifestAI. Link in bio.",
+   "scene": "terrace",
+   "outfit": {
+    "preset": "casual",
+    "c1": [
+     0.85,
+     0.35,
+     0.45
+    ],
+    "hair": "open"
+   },
+   "mood": "happy",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "comment",
+     "text": "YOUR LINE?",
+     "x": 760,
+     "y": 470
+    }
+   ],
+   "emph": [
+    "your",
+    "ManifestAI"
+   ]
+  }
+ ]
+}
