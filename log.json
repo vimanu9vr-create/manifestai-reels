@@ -934,5 +934,43 @@
   "thumbnail_set": false,
   "commit": "d8721579ff6434107b0d25245e455fd2d041843e",
   "notes": "Custom thumbnail refused again: channel not phone-verified."
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "reel-2",
+  "type": "reel",
+  "reel_format": "tips",
+  "goal": "saves",
+  "keyword": "369 method",
+  "folder": "daily/2026-12-04/reel-2",
+  "hook": "You're doing the 369 method wrong.",
+  "format": "cartoon (build_toon + Kokoro af_heart)",
+  "cta": "Save this for tonight's nine.",
+  "duration": 22.53,
+  "posted_at_utc": "2026-12-04T13:44Z",
+  "instagram_media_id": "17932370286183486",
+  "instagram_url": "https://www.instagram.com/reel/Dgh1dNXwREH/",
+  "youtube_id": "kUkaEGeEvqw",
+  "youtube_url": "https://www.youtube.com/shorts/kUkaEGeEvqw",
+  "scenes": [
+   "desk",
+   "room_night",
+   "room_morning",
+   "desk",
+   "terrace",
+   "kitchen",
+   "room_night"
+  ],
+  "outfits": [
+   "kurta_teal",
+   "kurta_teal",
+   "kurta_teal",
+   "kurta_teal",
+   "kurta_teal",
+   "kurta_teal",
+   "kurta_teal"
+  ],
+  "clips": [],
+  "note": "owner's pre-built reel (commit 11e7064), published as-is after QC: SCRIPT OK hook=93, SEO OK"
  }
 ]
