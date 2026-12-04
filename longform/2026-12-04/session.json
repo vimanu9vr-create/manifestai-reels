@@ -1,0 +1,233 @@
+{
+ "name": "ManifestAI_Session_2026-12-04_money-abundance",
+ "thumb": [
+  "MONEY",
+  "AFFIRMATIONS"
+ ],
+ "thumb_badge": "10 MIN",
+ "outfit": "casual",
+ "parts": [
+  {
+   "title": "Welcome",
+   "scene": "room_morning",
+   "lines": [
+    {
+     "say": "Hello, and welcome. This is your ten minute money and abundance affirmation session.",
+     "mood": "happy",
+     "pose": "wave",
+     "pause": 1.0
+    },
+    {
+     "say": "Sit somewhere comfortable. Let your hands rest, and let your breathing slow down.",
+     "pause": 1.5
+    },
+    {
+     "say": "I will say each affirmation twice. Then repeat it after me, out loud or quietly in your mind.",
+     "mood": "happy",
+     "pause": 1.0
+    },
+    {
+     "say": "You don't have to believe every word yet. Just let each one feel a little more true.",
+     "mood": "calm",
+     "pose": "namaste",
+     "pause": 1.5
+    }
+   ]
+  },
+  {
+   "title": "Breathe",
+   "scene": "room_morning",
+   "lines": [
+    {
+     "say": "First, three slow breaths to settle in.",
+     "mood": "calm",
+     "pose": "namaste",
+     "pause": 1.0
+    },
+    {
+     "say": "Breathe in through your nose. One, two, three, four.",
+     "mood": "calm",
+     "pose": "namaste",
+     "hint": "Breathe in",
+     "pause": 1.5
+    },
+    {
+     "say": "And slowly breathe out.",
+     "mood": "calm",
+     "pose": "namaste",
+     "hint": "Breathe out",
+     "pause": 4.0
+    },
+    {
+     "say": "Breathe in again, and let your jaw relax.",
+     "mood": "calm",
+     "pose": "namaste",
+     "hint": "Breathe in",
+     "pause": 3.0
+    },
+    {
+     "say": "And breathe out any worry about money.",
+     "mood": "calm",
+     "pose": "namaste",
+     "hint": "Breathe out",
+     "pause": 4.0
+    },
+    {
+     "say": "One last time. Breathe in a feeling of enough.",
+     "mood": "calm",
+     "pose": "namaste",
+     "hint": "Breathe in",
+     "pause": 3.0
+    },
+    {
+     "say": "And let it go.",
+     "mood": "calm",
+     "pose": "namaste",
+     "hint": "Breathe out",
+     "pause": 4.0
+    },
+    {
+     "say": "Good. Let's begin.",
+     "mood": "happy",
+     "pause": 1.5
+    }
+   ]
+  },
+  {
+   "title": "Part 1: My money mindset",
+   "scene": "desk",
+   "mood": "happy",
+   "repeat_pause": 6.0,
+   "affirmations": [
+    "I am open to money flowing into my life.",
+    "I am allowed to want more, and to have more.",
+    "Money is a tool, and I use it wisely.",
+    "I release old fears about money, gently and for good.",
+    "I look at my finances with calm and curious eyes.",
+    "I deserve to feel safe and secure.",
+    "I make clear, confident decisions with my money.",
+    "My worth is not my bank balance, and I still welcome wealth.",
+    "I learn something new about money every week.",
+    "I spend on what truly matters to me.",
+    "Saving feels good, because I am caring for my future self.",
+    "I trust myself with larger amounts of money.",
+    "My relationship with money is getting healthier every day."
+   ]
+  },
+  {
+   "title": "Part 2: Work and income",
+   "scene": "office",
+   "outfit": "office",
+   "mood": "determined",
+   "repeat_pause": 6.0,
+   "affirmations": [
+    "My work creates real value for other people.",
+    "I am paid fairly for the value I bring.",
+    "I ask for what my work is worth, calmly and clearly.",
+    "New ways to earn are finding their way to me.",
+    "I notice opportunities, and I act on them.",
+    "My skills grow stronger every single day.",
+    "I am a magnet for good clients and good people.",
+    "I finish what I start, and it pays off.",
+    "I am building income that supports the life I want.",
+    "I am not afraid to try, and I am not afraid to learn.",
+    "Doors open for me when I keep showing up.",
+    "My ideas have value, and I share them with confidence.",
+    "I am proud of the work I do."
+   ]
+  },
+  {
+   "title": "Part 3: Gratitude and receiving",
+   "scene": "balcony",
+   "mood": "calm",
+   "repeat_pause": 6.0,
+   "affirmations": [
+    "I am grateful for everything I already have.",
+    "Every bill I pay is a thank you for what I received.",
+    "I receive good things with an open heart.",
+    "I say thank you, and I mean it.",
+    "There is enough for me, and enough for everyone.",
+    "I celebrate when other people do well.",
+    "I give generously, and I receive generously.",
+    "Abundance shows up in my life in many forms.",
+    "I notice small wins, and I let them count.",
+    "I feel calm and safe when I think about money.",
+    "My future is bright, and I am building it today.",
+    "I am rich in love, in time and in ideas.",
+    "Abundance is my natural state, and I welcome it."
+   ]
+  },
+  {
+   "title": "Visualise",
+   "scene": "terrace",
+   "outfit": "kurta_teal",
+   "lines": [
+    {
+     "say": "Now, take a slow breath, and picture yourself one year from today.",
+     "mood": "calm",
+     "pose": "namaste",
+     "pause": 3.0
+    },
+    {
+     "say": "Your money feels calm and organised. You know where it goes, and you feel at ease.",
+     "mood": "calm",
+     "pose": "namaste",
+     "pause": 3.0
+    },
+    {
+     "say": "Picture one thing you were able to do, because you planned and saved for it.",
+     "mood": "calm",
+     "pose": "namaste",
+     "pause": 4.0
+    },
+    {
+     "say": "Notice how it feels in your body. Lighter. Steadier. Proud.",
+     "mood": "happy",
+     "pose": "namaste",
+     "pause": 4.0
+    },
+    {
+     "say": "Now ask yourself: what is one small money step I can take this week?",
+     "mood": "think",
+     "pose": "think",
+     "pause": 5.0
+    },
+    {
+     "say": "Hold on to that one step. That's your action for this week.",
+     "mood": "determined",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "title": "Close",
+   "scene": "room_morning",
+   "lines": [
+    {
+     "say": "Take one more deep breath, and gently come back to the room.",
+     "mood": "calm",
+     "pose": "namaste",
+     "pause": 2.0
+    },
+    {
+     "say": "Save this session, and come back to it whenever money feels heavy.",
+     "mood": "happy",
+     "pause": 1.0
+    },
+    {
+     "say": "And if you want affirmations written about your own goals, type your goal into ManifestAI. It writes them for you, with a five minute daily practice. The link is in the description.",
+     "mood": "happy",
+     "pose": "wave",
+     "pause": 1.0
+    },
+    {
+     "say": "Thank you for practising with me. See you tomorrow.",
+     "mood": "happy",
+     "pose": "wave",
+     "pause": 2.5
+    }
+   ]
+  }
+ ],
+ "thumb_part": 0
+}
