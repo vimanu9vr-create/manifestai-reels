@@ -1,0 +1,76 @@
+{
+ "photos": [
+  {
+   "id": 8085947,
+   "url": "https://www.pexels.com/photo/woman-in-long-sleeve-shirt-wearing-black-framed-eyeglasses-8085947/",
+   "by": "Ron Lach",
+   "query": "woman looking doubtful at notebook at night"
+  },
+  {
+   "id": 6763911,
+   "url": "https://www.pexels.com/photo/woman-sitting-at-a-desk-and-making-notes-6763911/",
+   "by": "Pavel Danilyuk",
+   "query": "woman thinking with pen and notebook at desk"
+  },
+  {
+   "id": 8369778,
+   "url": "https://www.pexels.com/photo/person-holding-clear-glass-fish-bowl-8369778/",
+   "by": "RDNE Stock project",
+   "query": "coins in glass jar on table"
+  },
+  {
+   "id": 34328481,
+   "url": "https://www.pexels.com/photo/woman-leads-discussion-in-casual-indoor-setting-34328481/",
+   "by": "Caleb Oquendo",
+   "query": "woman speaking in a meeting"
+  },
+  {
+   "id": 16987323,
+   "url": "https://www.pexels.com/photo/blonde-at-cafe-16987323/",
+   "by": "Luiz Woellner Fotografia",
+   "query": "woman smiling with coffee at cafe window"
+  },
+  {
+   "id": 6415369,
+   "url": "https://www.pexels.com/photo/woman-in-yellow-blazer-standing-on-the-street-using-cellphone-6415369/",
+   "by": "RDNE Stock project",
+   "query": "woman smiling typing on smartphone"
+  },
+  {
+   "id": 12912013,
+   "url": "https://www.pexels.com/photo/woman-standing-by-the-counter-and-working-on-a-laptop-12912013/",
+   "by": "Mizuno K",
+   "query": "woman working on laptop at desk"
+  },
+  {
+   "id": 6697122,
+   "url": "https://www.pexels.com/photo/woman-doing-yoga-6697122/",
+   "by": "Tim  Samuel",
+   "query": "woman stretching on yoga mat at home"
+  },
+  {
+   "id": 15385907,
+   "url": "https://www.pexels.com/photo/blonde-woman-face-reflection-in-window-15385907/",
+   "by": "Anastasiia Chaikovska",
+   "query": "woman looking in mirror in soft light"
+  },
+  {
+   "id": 20424752,
+   "url": "https://www.pexels.com/photo/smiling-women-sitting-and-lying-down-on-picnic-20424752/",
+   "by": "Nur Demirba\u015f",
+   "query": "two friends laughing with notebooks"
+  }
+ ],
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg",
+  "slide_07.jpg",
+  "slide_08.jpg",
+  "slide_09.jpg",
+  "slide_10.jpg"
+ ]
+}
