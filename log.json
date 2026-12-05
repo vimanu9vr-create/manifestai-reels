@@ -1052,5 +1052,50 @@
     "query": "two friends laughing with notebooks"
    }
   ]
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "reel-1",
+  "reel_format": "story_affirmations",
+  "keyword": "self love affirmations",
+  "secondary_keywords": [
+   "people pleasing",
+   "saying no"
+  ],
+  "type": "reel",
+  "folder": "daily/2026-12-05/reel-1/",
+  "hook": "Six plans this week, and I still never said no.",
+  "format": "cartoon (build_toon + Kokoro af_heart)",
+  "cta": "Send this to the friend who never says no + ManifestAI link in bio (send CTA)",
+  "duration": 34.24,
+  "instagram_media_id": "18132767266871279",
+  "instagram_url": "https://www.instagram.com/reel/DgjBEN3Jaxh/",
+  "youtube_id": "gWrLV-LieAY",
+  "youtube_url": "https://www.youtube.com/shorts/gWrLV-LieAY",
+  "scenes": [
+   "room_night",
+   "mirror",
+   "phone",
+   "phone",
+   "room_morning",
+   "kitchen",
+   "park",
+   "terrace",
+   "phone"
+  ],
+  "outfits": [
+   "pajamas",
+   "kurta_maroon",
+   "kurta_maroon",
+   "kurta_maroon",
+   "kurta_maroon",
+   "kurta_maroon",
+   "kurta_maroon",
+   "kurta_maroon",
+   "kurta_maroon"
+  ],
+  "clips": [],
+  "commit": "c442137991dc916bee8ef01717055941fa0de2f0",
+  "notes": "IG first call returned 'still processing'; checked after 3 min, not there, retried once -> posted once."
  }
 ]
