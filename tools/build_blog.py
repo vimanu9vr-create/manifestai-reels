@@ -77,7 +77,7 @@ def md(body):
     def inline(s):
         s = html.escape(s, quote=False)
         s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
-        s = re.sub(r"\[(.+?)\]\((https?://[^)]+)\)", r'<a href="\2">\1</a>', s)
+        s = re.sub(r"\[(.+?)\]\((https?://[^)\s]+|[a-z0-9][a-z0-9-]*\.html(?:#[a-z0-9-]+)?)\)", r'<a href="\2">\1</a>', s)
         return s
     for line in body.strip().split("\n"):
         l = line.rstrip()
