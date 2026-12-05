@@ -1104,5 +1104,18 @@
   "type": "blog",
   "keyword": "end of year reflection questions",
   "url": "https://vimanu9vr-create.github.io/manifestai-reels/posts/end-of-year-reflection-questions.html"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "longform",
+  "type": "long-form",
+  "keyword": "sleep affirmations",
+  "title": "10 Minute Sleep Affirmations | Let Go, Feel Safe & Rest Deeply",
+  "duration": 626.7,
+  "youtube_id": "EQ_lO4eX8OM",
+  "folder": "longform/2026-12-05",
+  "thumbnail_set": false,
+  "commit": "f37a27d50927e16d0f72803ab96c5e5fe5874aff",
+  "notes": "Custom thumbnail refused again: channel not phone-verified."
  }
 ]
