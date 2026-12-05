@@ -1,0 +1,28 @@
+{
+ "name": "reel",
+ "style": "toon",
+ "format": "story",
+ "hook": {
+  "text": "It's Sunday morning, you want rajma chawal, but the rajma isn't soaked."
+ },
+ "beats": [
+  {
+   "text": "The fix is simple: soak tonight what you'll cook tomorrow."
+  },
+  {
+   "text": "Rajma and kabuli chana sit in a big bowl of water overnight."
+  },
+  {
+   "text": "Whole moong is quicker, so soak it after lunch for dinner."
+  },
+  {
+   "text": "SpiceBox plans your week, so you know tonight what to soak."
+  },
+  {
+   "text": "Next Sunday, rajma chawal is on the table by lunch."
+  },
+  {
+   "text": "Soak tonight, relax tomorrow. Join the free SpiceBox list. Link in bio."
+  }
+ ]
+}
