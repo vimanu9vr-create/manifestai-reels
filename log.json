@@ -1097,5 +1097,12 @@
   "clips": [],
   "commit": "c442137991dc916bee8ef01717055941fa0de2f0",
   "notes": "IG first call returned 'still processing'; checked after 3 min, not there, retried once -> posted once."
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "blog",
+  "type": "blog",
+  "keyword": "end of year reflection questions",
+  "url": "https://vimanu9vr-create.github.io/manifestai-reels/posts/end-of-year-reflection-questions.html"
  }
 ]
