@@ -9,5 +9,17 @@
     "skipped": "spam/other promoter",
     "replied_at": "2026-12-05T12:44:53Z",
     "lead": false
+  },
+  {
+    "platform": "youtube",
+    "comment_id": "UgziNeUXcXpxwnFCqAh4AaABAg",
+    "media_id": "TVHs99OqrGs",
+    "username": "(channel UCHFbuaKtmcr9YiT-ypHtO0Q)",
+    "their_text": "ai garbage.",
+    "our_reply": "Fair point, the animation is AI-made and it won't be for everyone. The idea under it is simple though: when Sunday worry starts, write down tomorrow's first task and close the laptop.",
+    "reply_id": "UgziNeUXcXpxwnFCqAh4AaABAg.Ae4kQdXVsdJAe4ou5i6U4Y",
+    "classification": "skeptic",
+    "replied_at": "2026-12-06T16:44:45Z",
+    "lead": false
   }
 ]
