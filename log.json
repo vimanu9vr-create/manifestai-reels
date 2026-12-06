@@ -1173,5 +1173,39 @@
   "thumbnail_set": false,
   "commit": "2bf0f808f1b8f92ce0613d8fdd5c2bb7a52ce98c",
   "notes": "Custom thumbnail refused again: channel not phone-verified."
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "reel-2",
+  "reel_format": "story",
+  "keyword": "affirmations for anxiety",
+  "type": "reel",
+  "folder": "daily/2026-12-06/reel-2",
+  "hook": "You lose Sunday night to a meeting that hasn't happened.",
+  "format": "cartoon (build_toon + Kokoro af_heart)",
+  "cta": "Send this to your Sunday-night overthinker. ManifestAI, link in bio. (send CTA)",
+  "duration": 28.86,
+  "instagram_media_id": "18116520608595632",
+  "youtube_id": "TVHs99OqrGs",
+  "scenes": [
+   "room_night",
+   "mirror",
+   "phone",
+   "phone",
+   "phone",
+   "office",
+   "terrace"
+  ],
+  "outfits": [
+   "pajamas",
+   "pajamas",
+   "pajamas",
+   "pajamas",
+   "pajamas",
+   "office",
+   "casual"
+  ],
+  "clips": [],
+  "notes": "Owner un-paused reel-2 for tonight in a live reply. IG published on the single retry after 'still processing'."
  }
 ]
