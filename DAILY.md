@@ -75,6 +75,23 @@ full working toon.json in `docs/example-affirmations-toon.json`):
 ### C. `story` (Asha story reel, as before)
 Follow §3 below and TOON.md exactly (story spine, app as the turning point, 20–30 s). Example: `docs/example-story-toon.json`.
 
+## What's working (owner approved, 2026-12-06) — READ FIRST, overrides older notes below where they differ
+Data: reports/competitors-2026-12-06.md (our YouTube Shorts + @hothighpriestess, the Stella app's creator, via Instaloader).
+- **Specific story beats generic list.** Our YouTube Shorts: "6 plans, zero nos" story 1,249 views, love story 1,016,
+  369 tips 1,035, but the generic "manifest millions" money list only 220. Instagram is stuck at ~20–30 views, 0–3 likes.
+- **Strongest niche topic = money / becoming a millionaire as an IDENTITY.** Her 199K-like reel: "What affirmations did you
+  use to manifest millions?". Do money as who she is becoming (how a millionaire thinks, talks, spends a Tuesday), never
+  "this will make you rich". Use it at least twice a week.
+- **New angle to rotate in: "act as if" / LARP your future self** (her 123K-like reel, caption "LARP LARP LARP"). Asha story:
+  she spends one day living like the woman she wants to be (how she walks in, what she orders, what she says no to) → the
+  line ManifestAI wrote her → her own small action. Hook drops into that day ("Today I'm acting like I already have it.").
+- **Hits are rare even at 1.5M followers (3 in 80 posts).** When one of ours beats the others by 2x+, remake it within 3 days
+  with a new moment (same structure, new story). Check log.json + YouTube views for our best before choosing the topic.
+- **Captions short.** Her biggest reels have one-word captions; the video does the work. Instagram caption = keyword sentence
+  (SEO.md first line) + at most 2 short lines + the send/save line + 3–5 hashtags. No long explanations, no listing the script.
+- **Comment keyword = her biggest comment driver** ("Comment LUCKY" → 914 comments on 11K likes, ~8x her normal rate).
+  Still ONLY once the owner confirms a ManyChat / auto-DM flow is live (rule in format E above). Until then: send/save CTAs.
+
 ## What's working (updated 2026-11-30)
 From reports/2026-W48.md — tiny numbers, treat as early signals. Account median = 2 IG likes/post; beat that.
 - **Post every slot.** 25–28 Nov had no posts (12 of 21 slots missed). A short, good post beats a missed one.
