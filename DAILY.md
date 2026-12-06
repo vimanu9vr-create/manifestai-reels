@@ -105,22 +105,21 @@ From reports/2026-W48.md — tiny numbers, treat as early signals. Account media
   - Asha is a recurring character with a life people follow (like Finch or Duolingo's Duo), not a new stick figure per lecture.
     Prefer story arcs that can continue ("Asha's 21 days", "Day 4 again").
   - Never promise money, a job, marriage or a cure, and never use fake urgency (ASCI / CCPA, see MARKETING.md §5).
-- Only one reel a day now, so it always gets the strongest topic and the most care. Never post the carousel within 30 min of a reel; keep it at ~11 PM IST.
+- Two reels a day again since 2026-12-06 (owner): reel-1 morning, reel-2 evening, each with a different topic, hook family and CTA. Never post the carousel within 30 min of a reel; keep it at ~11 PM IST.
 - YouTube gives 12–42 views per Short; the median for new channels is ~1,350 (vidIQ). The problem is the opening
   seconds and the swipe-away rate, not the topic. Shorts description links are NOT clickable; see SEO.md §3.
 - December: lead with seasonal keywords (new year affirmations, manifest 2027, vision board 2027); untested clusters to try this week: money, sleep, 369 method.
 - Retention is the weak point: YouTube shows viewers leaving at 5–14 s (right after the hook). Since 30 Nov every reel is
   a 20–30 s story (hook = first line of Asha's story, payoff by ~60%); the checker enforces it. See §3.
 
-**Posting times since 2026-12-03 (worldwide audience): reel-1 ~6:30 AM IST, long-form YouTube session ~6:30 PM IST (LONGFORM.md), carousel ~11 PM IST.**
-**If you are the `reel-2` run: do NOT build or post anything. Stop immediately and send no notification.**
+**Posting times since 2026-12-03 (worldwide audience): reel-1 ~6:30 AM IST, long-form YouTube session ~6:30 PM IST (LONGFORM.md), reel-2 ~7:30 PM IST, carousel ~11 PM IST.**
 Each post is made by its own scheduled run. Every run is told its SLOT:
 
 | slot | goes live (IST) | what | where | folder |
 |---|---|---|---|---|
 | `reel-1` | ~6:30 AM IST (= 8 PM New York, 5 PM LA, prev. day) | cartoon reel (see TOON.md) | Instagram Reels + YouTube Shorts | `daily/YYYY-MM-DD/reel-1/` |
 | `carousel` | ~11:00 PM IST (= 12:30 PM New York, 5:30 PM London) | 6–10 slide carousel | Instagram only | `daily/YYYY-MM-DD/carousel/` |
-| ~~`reel-2`~~ | ~~7:30 PM~~ | **PAUSED since 2026-12-01 (owner: one reel + one carousel a day)** | — | — |
+| `reel-2` | ~7:30 PM IST | cartoon reel, different angle from reel-1 (resumed 2026-12-06, owner) | Instagram Reels + YouTube Shorts | `daily/YYYY-MM-DD/reel-2/` |
 
 **Audience: EVERYONE, worldwide (owner, 2026-12-02), not India-first.** Write in simple, neutral English anyone can follow (US, UK, India, Philippines, Nigeria, Canada, Australia…). Use universal situations (payday, rent, savings, a job interview, exams, a breakup, family, Monday mornings) and no country-specific money, slang or places: no ₹/lakh/crore, no "Mummy", no Bengaluru/Mumbai. If a number helps, use a plain one ("200 in savings", "day 4", "10 AM") without a currency symbol. Asha stays our character.
 
