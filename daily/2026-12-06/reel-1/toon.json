@@ -1,0 +1,32 @@
+{
+ "name": "ManifestAI_2026-12-06_reel-1",
+ "format": "affirmations",
+ "title": "YOUR 2027\nAFFIRMATIONS",
+ "outfit": "kurta_teal",
+ "shots": [
+  {"text": "Want 2027 to be the year you finally become her?",
+   "scene": "balcony", "mood": ["think", "surprised"], "pose": "think", "props": [{"type": "sparkles"}],
+   "emph": ["2027", "become", "her"]},
+  {"text": "Say these five new year affirmations every morning until January.",
+   "scene": "room_morning", "mood": "determined", "pose": "wave",
+   "props": [{"type": "card", "text": "SAY THESE EVERY MORNING", "size": 68}], "emph": ["new", "year", "affirmations"]},
+  {"text": "I don't need a new me. I'm becoming more of who I am.",
+   "scene": "mirror", "mood": "happy", "pose": "namaste",
+   "props": [{"type": "card", "label": "1 / 5", "text": "I don't need a new me. I'm becoming more of who I am."}], "emph": ["becoming"]},
+  {"text": "I carry this year's lessons into 2027 and leave the weight behind.",
+   "scene": "terrace", "mood": "calm", "pose": "down",
+   "props": [{"type": "card", "label": "2 / 5", "text": "I carry this year's lessons into 2027 and leave the weight behind."}], "emph": ["lessons", "weight"]},
+  {"text": "My small steps every day add up to a life I love.",
+   "scene": "park", "mood": "determined", "pose": "down",
+   "props": [{"type": "card", "label": "3 / 5", "text": "My small steps every day add up to a life I love."}], "emph": ["small", "steps"]},
+  {"text": "I keep the promises I make to myself, even the tiny ones.",
+   "scene": "desk", "mood": "happy", "pose": "down",
+   "props": [{"type": "card", "label": "4 / 5", "text": "I keep the promises I make to myself, even the tiny ones."}], "emph": ["promises", "myself"]},
+  {"text": "I am allowed to grow slowly and still be proud of myself.",
+   "scene": "cafe", "mood": "calm", "pose": "namaste",
+   "props": [{"type": "card", "label": "5 / 5", "text": "I am allowed to grow slowly and still be proud of myself."}], "emph": ["slowly", "proud"]},
+  {"text": "Save this for New Year's Eve. Want affirmations written for your own 2027? Download ManifestAI.",
+   "scene": "phone", "mood": "happy", "pose": "wave",
+   "props": [{"type": "app", "screen": "type", "typed": "Feel proud of who I'm becoming in 2027"}], "emph": ["save", "ManifestAI"]}
+ ]
+}
