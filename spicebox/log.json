@@ -37,5 +37,31 @@
   ],
   "notes": "From queue 03-reel3-build-in-public. Instagram first attempt returned 'still processing'; not live after 3 min, retried once OK. Waitlist 0 total / 0 last 24h. Queue is now empty.",
   "instagram_url": "https://www.instagram.com/reel/Dghx1WMh940/"
+ },
+ {
+  "date": "2026-12-05",
+  "hook": "It's Sunday morning, you want rajma chawal, but the rajma isn't soaked.",
+  "folder": "spicebox/daily/2026-12-05",
+  "youtube_id": "H3kJF1iGoUk",
+  "instagram_media_id": "18212180818370171",
+  "published": [
+   "youtube",
+   "instagram"
+  ],
+  "notes": "Backfilled on 2026-12-06: posted on both platforms on 12-05 but the log entry was never written.",
+  "instagram_url": "https://www.instagram.com/reel/DgkW6KXS_b3/"
+ },
+ {
+  "date": "2026-12-06",
+  "hook": "It's 7 pm and all you have is dal, rice and two tomatoes.",
+  "folder": "spicebox/daily/2026-12-06",
+  "youtube_id": "h6ejo_yHf2Y",
+  "instagram_media_id": "18131214500312968",
+  "published": [
+   "youtube",
+   "instagram"
+  ],
+  "notes": "New from PLAN.md #1. Instagram first attempt returned 'still processing'; not live after 3 min, retried once OK. Waitlist 0 total / 0 last 24h.",
+  "instagram_url": "https://www.instagram.com/reel/Dgm73CxuQB3/"
  }
 ]
