@@ -1117,5 +1117,41 @@
   "thumbnail_set": false,
   "commit": "f37a27d50927e16d0f72803ab96c5e5fe5874aff",
   "notes": "Custom thumbnail refused again: channel not phone-verified."
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "reel-1",
+  "reel_format": "affirmations",
+  "keyword": "new year affirmations",
+  "type": "reel",
+  "folder": "daily/2026-12-06/reel-1/",
+  "hook": "Want 2027 to be the year you finally become her?",
+  "format": "cartoon (build_toon + Kokoro af_heart)",
+  "cta": "Save this for New Year's Eve. Want affirmations written for your own 2027? Download ManifestAI. (save CTA + send line in caption)",
+  "duration": 36.13,
+  "instagram_media_id": "18017286230978773",
+  "instagram_url": "https://www.instagram.com/reel/Dgllv-IhGny/",
+  "youtube_id": "4fvhVyBaUK8",
+  "scenes": [
+   "balcony",
+   "room_morning",
+   "mirror",
+   "terrace",
+   "park",
+   "desk",
+   "cafe",
+   "phone"
+  ],
+  "outfits": [
+   "kurta_teal",
+   "kurta_teal",
+   "kurta_teal",
+   "kurta_teal",
+   "kurta_teal",
+   "kurta_teal",
+   "kurta_teal",
+   "kurta_teal"
+  ],
+  "clips": []
  }
 ]
