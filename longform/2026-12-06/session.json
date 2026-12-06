@@ -1,0 +1,94 @@
+{
+ "name": "ManifestAI_Session_2026-12-06_gratitude",
+ "thumb": ["GRATITUDE", "AFFIRMATIONS"],
+ "thumb_badge": "10 MIN",
+ "outfit": "casual",
+ "parts": [
+  {"title": "Welcome", "scene": "room_morning",
+   "lines": [
+    {"say": "Hello, and welcome to your ten minute gratitude affirmations.", "mood": "happy", "pose": "wave", "pause": 1.0},
+    {"say": "Find a comfortable spot, and give yourself these few minutes to notice what is already good.", "mood": "calm", "pause": 1.5},
+    {"say": "I will say each affirmation twice. In the pause, repeat it out loud, or quietly in your mind.", "mood": "happy", "pause": 1.0},
+    {"say": "You don't have to feel grateful for everything. Just let yourself see a little more of the good.", "mood": "calm", "pose": "namaste", "pause": 1.5}
+   ]},
+  {"title": "Breathe", "scene": "room_morning",
+   "lines": [
+    {"say": "First, let's take three easy breaths together.", "mood": "calm", "pose": "namaste", "pause": 1.0},
+    {"say": "Breathe in through your nose. One, two, three, four.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 1.5},
+    {"say": "And breathe out slowly through your mouth.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+    {"say": "Again. Breathe in, and feel your chest open.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 3.0},
+    {"say": "And breathe out.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+    {"say": "One last time. Breathe in something good.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 3.0},
+    {"say": "And let a small smile come with the breath out.", "mood": "happy", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+    {"say": "Lovely. Let's begin.", "mood": "happy", "pause": 1.5}
+   ]},
+  {"title": "Part 1: Thank you for today", "scene": "kitchen", "mood": "happy",
+   "affirmations": [
+    "I am thankful for this new day and all its chances.",
+    "I notice the small good things around me.",
+    "I am grateful for the air in my lungs and the beat of my heart.",
+    "A warm drink, a kind word, a bit of sunlight: I see them all.",
+    "I am grateful for the roof over my head.",
+    "I appreciate the food that nourishes my body.",
+    "Every ordinary moment holds something to be thankful for.",
+    "I am grateful for the lessons that made me stronger.",
+    "I give thanks for what I have, while I grow towards what I want.",
+    "My eyes are open to beauty, even on busy days.",
+    "I am thankful for the hands that helped me get here.",
+    "Gratitude makes my day feel lighter.",
+    "Right now, I have more than enough to be thankful for."
+   ],
+   "repeat_pause": 6.0},
+  {"title": "Part 2: The people in my life", "scene": "park", "mood": "happy",
+   "affirmations": [
+    "I am grateful for the people who love and support me.",
+    "I am thankful for friends who make me laugh.",
+    "I appreciate my family, just as they are.",
+    "I am grateful for the kindness of strangers.",
+    "I notice the good in the people around me.",
+    "I am thankful for every person who believed in me.",
+    "I say thank you often, and I mean it.",
+    "I am grateful for the teachers who shaped my life.",
+    "My heart is full when I think of the people I love.",
+    "I bring warmth and kindness into every room.",
+    "I am thankful for the love I give and the love I receive.",
+    "I am grateful to be part of something bigger than me.",
+    "I let the people I love know how much they matter."
+   ],
+   "repeat_pause": 6.0},
+  {"title": "Part 3: Grateful for who I am", "scene": "balcony", "mood": "calm",
+   "affirmations": [
+    "I am grateful for my body and everything it does for me.",
+    "I am thankful for my mind, my ideas and my dreams.",
+    "I appreciate how far I have come.",
+    "I am grateful for my courage, even when I feel afraid.",
+    "I thank myself for not giving up.",
+    "I am grateful for the person I am becoming.",
+    "I welcome more good things into my life with an open heart.",
+    "I trust that more blessings are on their way to me.",
+    "Gratitude is my natural state.",
+    "I find peace in being thankful.",
+    "I choose to see what is going right.",
+    "My life is full of quiet gifts.",
+    "Thank you, thank you, thank you."
+   ],
+   "repeat_pause": 6.0},
+  {"title": "Visualise", "scene": "terrace",
+   "lines": [
+    {"say": "Now close your eyes if you like, and think of one moment from this week that made you smile.", "mood": "calm", "pose": "namaste", "pause": 4.0},
+    {"say": "Where were you? Who was with you? What did you hear, or see, or taste?", "mood": "calm", "pose": "namaste", "pause": 4.0},
+    {"say": "Let that warm feeling grow in your chest, a little bigger with each breath.", "mood": "happy", "pose": "namaste", "pause": 4.0},
+    {"say": "Now think of one person you are thankful for, and silently say: thank you.", "mood": "happy", "pose": "namaste", "pause": 5.0},
+    {"say": "Imagine carrying this feeling with you through the rest of your day.", "mood": "happy", "pose": "namaste", "pause": 4.0},
+    {"say": "Take one more deep breath, and gently open your eyes.", "mood": "calm", "pose": "namaste", "pause": 3.0}
+   ]},
+  {"title": "Close", "scene": "room_morning",
+   "lines": [
+    {"say": "Before you go, try writing down three things you are grateful for today. Small ones count.", "mood": "happy", "pause": 1.5},
+    {"say": "Save this session, so you can come back to it any day you need a reset.", "mood": "happy", "pause": 1.0},
+    {"say": "And if you want affirmations written about your own life, type your goal into ManifestAI. It writes them for you, with a five minute daily practice. The link is in the description.", "mood": "happy", "pause": 1.0},
+    {"say": "Thank you for spending this time with me. Have a beautiful day.", "mood": "happy", "pose": "wave", "pause": 3.0}
+   ]}
+ ],
+ "thumb_part": 0
+}
