@@ -1,0 +1,28 @@
+{
+ "name": "reel",
+ "style": "toon",
+ "format": "story",
+ "hook": {
+  "text": "It's 7 pm and all you have is dal, rice and two tomatoes."
+ },
+ "beats": [
+  {
+   "text": "Don't run to the kirana yet. That's three dinners already."
+  },
+  {
+   "text": "One: tomato dal tadka with jeera and haldi, plus hot rice."
+  },
+  {
+   "text": "Two: masala khichdi, dal and rice in one cooker with tomato."
+  },
+  {
+   "text": "Three: tangy tomato rice, with plain dal on the side."
+  },
+  {
+   "text": "Dinner sorted, no shopping trip, and the family eats happy."
+  },
+  {
+   "text": "SpiceBox shows what you can cook from what's at home. Link in bio."
+  }
+ ]
+}

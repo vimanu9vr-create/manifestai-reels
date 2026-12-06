@@ -1,0 +1,34 @@
+{
+ "name": "reel",
+ "title": "DAL, RICE,\n2 TOMATOES",
+ "story": {
+  "moment": "7 pm, Meera opens the kitchen: only dal, rice and 2 tomatoes left",
+  "want": "a proper dinner tonight without a trip to the kirana",
+  "payoff_shot": 4,
+  "app_turn": 4
+ },
+ "shots": [
+  {"text": "It's 7 pm and all you have is dal, rice and two tomatoes.",
+   "scene": "kitchen", "mood": ["surprised", "think"], "pose": "think",
+   "props": [{"type": "thought", "text": "DAL, RICE\n2 TAMATAR", "x": 840, "y": 690}], "emph": ["two", "tomatoes"]},
+  {"text": "Don't run to the kirana yet. That's three dinners already.",
+   "scene": "street", "mood": "determined", "pose": "wave",
+   "props": [{"type": "sparkles"}], "emph": ["three", "dinners"]},
+  {"text": "One: tomato dal tadka with jeera and haldi, plus hot rice.",
+   "scene": "kitchen", "mood": "happy", "pose": "hold",
+   "props": [{"type": "notebook"}], "emph": ["tadka"]},
+  {"text": "Two: masala khichdi, dal and rice in one cooker with tomato.",
+   "scene": "terrace", "mood": "calm", "pose": "namaste",
+   "props": [{"type": "calendar", "text": ["DINNER 1", "DINNER 2"], "switch": 0.5, "x": 900, "y": 560}], "emph": ["khichdi"]},
+  {"text": "Three: tangy tomato rice, with plain dal on the side.",
+   "scene": "phone", "mood": "surprised", "pose": "down",
+   "props": [{"type": "app", "screen": "cook", "dishes": [{"name": "Tomato dal tadka + rice", "have": true}, {"name": "Masala khichdi", "have": true}, {"name": "Tomato rice + dal", "have": true}]}],
+   "emph": ["tomato", "rice"]},
+  {"text": "Dinner sorted, no shopping trip, and the family eats happy.",
+   "scene": "room_night", "mood": "happy", "pose": "namaste",
+   "props": [{"type": "sparkles"}], "emph": ["sorted"]},
+  {"text": "SpiceBox shows what you can cook from what's at home. Link in bio.",
+   "scene": "phone", "mood": "happy", "pose": "wave",
+   "props": [{"type": "app", "screen": "cta"}], "emph": ["home"]}
+ ]
+}
