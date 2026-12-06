@@ -1,0 +1,160 @@
+{
+ "name": "ManifestAI_2026-12-06_reel-2",
+ "format": "story",
+ "title": "SUNDAY NIGHT,\nGONE AGAIN",
+ "outfit": "pajamas",
+ "story": {
+  "moment": "Sunday, 9 PM, in bed, Asha replays Monday's 10 AM meeting for the third hour",
+  "want": "to rest on Sunday night and walk into Monday calm enough to start",
+  "stakes": "every Sunday night lost to dread; she sleeps at 2 AM and starts Monday exhausted",
+  "loop": "what does she do differently at 9 PM?",
+  "payoff_shot": 4,
+  "app_turn": 2
+ },
+ "shots": [
+  {
+   "text": "You lose Sunday night to a meeting that hasn't happened.",
+   "scene": "room_night",
+   "mood": [
+    "think",
+    "tired"
+   ],
+   "pose": "phone",
+   "props": [
+    {
+     "type": "calendar",
+     "text": [
+      "SUNDAY",
+      "MONDAY"
+     ],
+     "switch": 0.55,
+     "x": 880,
+     "y": 600
+    }
+   ],
+   "emph": [
+    "Sunday",
+    "night"
+   ]
+  },
+  {
+   "text": "You try affirmations for anxiety, but \"I am calm\" feels like a lie.",
+   "scene": "mirror",
+   "mood": [
+    "calm",
+    "sad"
+   ],
+   "pose": "namaste",
+   "props": [
+    {
+     "type": "thought",
+     "text": "I AM\nCALM",
+     "faded": true,
+     "x": 760,
+     "y": 320
+    }
+   ],
+   "emph": [
+    "anxiety",
+    "lie"
+   ]
+  },
+  {
+   "text": "So you type the real fear into ManifestAI.",
+   "scene": "phone",
+   "mood": "think",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "app",
+     "screen": "type",
+     "typed": "Stop losing my Sunday nights to Monday's 10 AM meeting"
+    }
+   ],
+   "emph": [
+    "real",
+    "ManifestAI"
+   ]
+  },
+  {
+   "text": "It writes a line you can actually believe tonight.",
+   "scene": "phone",
+   "mood": "surprised",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "app",
+     "screen": "anchor",
+     "line": "Monday is one meeting, not my whole life. I've prepared enough to begin.",
+     "more": [
+      "I'm allowed to rest before I feel ready.",
+      "Tomorrow, one task at a time."
+     ]
+    }
+   ],
+   "emph": [
+    "believe",
+    "tonight"
+   ]
+  },
+  {
+   "text": "The coach gives one tiny step: write Monday's first task, then phone down.",
+   "scene": "phone",
+   "mood": [
+    "tired",
+    "calm"
+   ],
+   "pose": "phone",
+   "props": [
+    {
+     "type": "app",
+     "screen": "coach",
+     "ask": "It's 9 PM and I can't stop replaying tomorrow.",
+     "reply": "You've prepared enough to begin. Give your mind one clear place to start.",
+     "action": "Write Monday's first task on paper. Then phone down."
+    }
+   ],
+   "emph": [
+    "tiny",
+    "first"
+   ]
+  },
+  {
+   "text": "Monday, 10 AM. Still a little nervous, but you walked in rested.",
+   "scene": "office",
+   "outfit": "office",
+   "mood": [
+    "think",
+    "happy"
+   ],
+   "pose": "down",
+   "props": [
+    {
+     "type": "sparkles"
+    }
+   ],
+   "emph": [
+    "rested"
+   ]
+  },
+  {
+   "text": "Send this to your Sunday-night overthinker. ManifestAI, link in bio.",
+   "scene": "terrace",
+   "outfit": "casual",
+   "mood": "happy",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "comment",
+     "text": "SEND IT",
+     "x": 760,
+     "y": 470
+    }
+   ],
+   "emph": [
+    "send",
+    "ManifestAI"
+   ]
+  }
+ ]
+}
