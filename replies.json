@@ -21,5 +21,28 @@
     "classification": "skeptic",
     "replied_at": "2026-12-06T16:44:45Z",
     "lead": false
+  },
+  {
+    "platform": "youtube",
+    "comment_id": "UgziNeUXcXpxwnFCqAh4AaABAg.Ae4kQdXVsdJAe4sth91btm",
+    "media_id": "TVHs99OqrGs",
+    "username": "(channel UCHFbuaKtmcr9YiT-ypHtO0Q)",
+    "their_text": "Hire some real artists and maybe more people will use your app.",
+    "our_reply": "That's honest feedback and you may well be right. We've passed it on to the team. Thanks for taking the time to say it.",
+    "reply_id": "UgziNeUXcXpxwnFCqAh4AaABAg.Ae4kQdXVsdJAe66F5TB47Y",
+    "classification": "skeptic (second-touch)",
+    "replied_at": "2026-12-07T04:44:16Z",
+    "lead": false
+  },
+  {
+    "platform": "youtube",
+    "comment_id": "UgxKgJkJ54jRUDCMmdl4AaABAg",
+    "media_id": "TVHs99OqrGs",
+    "username": "(channel UCifcv9FncVwcGsfROwABM2w)",
+    "their_text": "Been seeing the name Taren Veyra lately. His whole idea about your mind filtering reality...",
+    "our_reply": null,
+    "skipped": "spam/other promoter (name-drop pattern)",
+    "replied_at": "2026-12-07T04:44:30Z",
+    "lead": false
   }
 ]
