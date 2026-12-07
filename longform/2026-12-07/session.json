@@ -1,0 +1,94 @@
+{
+ "name": "ManifestAI_Session_2026-12-07_career-success",
+ "thumb": ["CAREER", "AFFIRMATIONS"],
+ "thumb_badge": "10 MIN",
+ "outfit": "office",
+ "parts": [
+  {"title": "Welcome", "scene": "office",
+   "lines": [
+    {"say": "Hello, and welcome to your ten minute career affirmations.", "mood": "happy", "pose": "wave", "pause": 1.0},
+    {"say": "Whether you are looking for a new job, growing in the one you have, or building something of your own, this time is for you.", "mood": "happy", "pause": 1.5},
+    {"say": "I will say each affirmation twice. Then it's your turn: say it out loud, or quietly in your mind.", "mood": "happy", "pause": 1.0},
+    {"say": "Sit up tall, relax your shoulders, and let's begin.", "mood": "calm", "pose": "namaste", "pause": 1.5}
+   ]},
+  {"title": "Breathe", "scene": "office",
+   "lines": [
+    {"say": "First, three slow breaths to clear your mind.", "mood": "calm", "pose": "namaste", "pause": 1.0},
+    {"say": "Breathe in through your nose. One, two, three, four.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 1.5},
+    {"say": "And breathe out, letting the rush of the day slow down.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+    {"say": "Again. Breathe in focus.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 3.0},
+    {"say": "And breathe out any doubt.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+    {"say": "One more. Breathe in courage.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 3.0},
+    {"say": "And breathe out, steady and ready.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+    {"say": "Good. Here we go.", "mood": "happy", "pause": 1.5}
+   ]},
+  {"title": "Part 1: I believe in my skills", "scene": "desk", "mood": "happy",
+   "affirmations": [
+    "I am good at what I do, and I keep getting better.",
+    "My skills are valuable, and the right people see them.",
+    "I learn quickly, and I enjoy learning new things.",
+    "I trust my ideas and I share them with confidence.",
+    "Every project I finish makes me stronger.",
+    "I bring something special to every team I join.",
+    "I am allowed to be proud of my work.",
+    "Mistakes help me grow, and I keep moving forward.",
+    "I solve problems with a calm and clear mind.",
+    "My experience has prepared me for what comes next.",
+    "I speak about my strengths with ease.",
+    "I deserve work that uses my talents.",
+    "I believe in myself, even on the hard days."
+   ],
+   "repeat_pause": 6.0},
+  {"title": "Part 2: Confident at work", "scene": "office", "mood": "happy",
+   "affirmations": [
+    "I walk into every meeting calm and prepared.",
+    "My voice matters, and I use it.",
+    "I ask for what I need, clearly and kindly.",
+    "I handle pressure with patience and focus.",
+    "I build good relationships with the people I work with.",
+    "I give my best effort, and that is enough.",
+    "I set healthy boundaries and I protect my energy.",
+    "I am calm and confident in interviews.",
+    "I answer questions honestly and with confidence.",
+    "Feedback helps me grow, and I welcome it.",
+    "I am a leader in my own way.",
+    "I make decisions with confidence and care.",
+    "I bring calm energy wherever I go."
+   ],
+   "repeat_pause": 6.0},
+  {"title": "Part 3: My dream career", "scene": "cafe", "outfit": "casual", "mood": "happy",
+   "affirmations": [
+    "I am open to new opportunities in my career.",
+    "Doors are opening for me, one step at a time.",
+    "I am ready for work that feels meaningful to me.",
+    "I know what I want, and I take action towards it.",
+    "My career grows a little every single day.",
+    "I am becoming the professional I want to be.",
+    "I welcome growth, new challenges and new rewards.",
+    "I am patient with my journey, and I keep going.",
+    "The right job and the right people are finding me.",
+    "I create a career that fits the life I want.",
+    "Every small step I take today matters.",
+    "I bring joy and purpose to the work I do.",
+    "My future at work is bright, and I am ready for it."
+   ],
+   "repeat_pause": 6.0},
+  {"title": "Visualise", "scene": "street", "outfit": "casual",
+   "lines": [
+    {"say": "Now close your eyes if you like, and picture a normal work day, one year from now.", "mood": "calm", "pose": "namaste", "pause": 3.0},
+    {"say": "Where are you? What kind of work fills your day? Who is around you?", "mood": "calm", "pose": "namaste", "pause": 4.0},
+    {"say": "Notice how you walk in. Calm, confident, and glad to be there.", "mood": "calm", "pose": "namaste", "pause": 4.0},
+    {"say": "Someone thanks you for your help, and you feel proud of the work you do.", "mood": "happy", "pose": "namaste", "pause": 4.0},
+    {"say": "Now think of one small step you can take this week to move towards that day.", "mood": "calm", "pose": "namaste", "pause": 5.0},
+    {"say": "Hold that step in your mind. It is yours.", "mood": "happy", "pose": "namaste", "pause": 3.0}
+   ]},
+  {"title": "Close", "scene": "office",
+   "lines": [
+    {"say": "Well done. Come back to these words before an interview, a big meeting, or any day you need a boost.", "mood": "happy", "pause": 1.5},
+    {"say": "Save this session, so it's ready whenever you need it.", "mood": "happy", "pause": 1.0},
+    {"say": "And if you want affirmations written about your own career goals, type your goal into ManifestAI. It writes them for you, with a five minute daily practice. The link is in the description.", "mood": "happy", "pause": 1.0},
+    {"say": "Go and have a wonderful day. See you next time.", "mood": "happy", "pose": "wave", "pause": 2.5}
+   ]}
+ ],
+ "thumb_part": 0
+}
