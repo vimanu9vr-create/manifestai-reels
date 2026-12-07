@@ -1342,5 +1342,40 @@
   "youtube_id": "6z_46VSIEPw",
   "folder": "longform/2026-12-07",
   "thumbnail_set": false
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "reel-2",
+  "keyword": "self worth affirmations",
+  "type": "reel",
+  "reel_format": "affirmations",
+  "folder": "daily/2026-12-07/reel-2",
+  "hook": "Left on read again, and wondering what's wrong with you?",
+  "format": "cartoon (build_toon + Kokoro af_heart)",
+  "cta": "Screenshot the one you need. Download ManifestAI. (screenshot/save CTA + send line in caption)",
+  "duration": 30.18,
+  "instagram_media_id": "18143813956653144",
+  "youtube_id": "sSR4lYJxhNg",
+  "scenes": [
+   "cafe",
+   "room_night",
+   "mirror",
+   "street",
+   "park",
+   "terrace",
+   "balcony",
+   "phone"
+  ],
+  "outfits": [
+   "casual (pink tee, open hair)",
+   "casual (pink tee, open hair)",
+   "casual (pink tee, open hair)",
+   "casual (pink tee, open hair)",
+   "casual (pink tee, open hair)",
+   "casual (pink tee, open hair)",
+   "casual (pink tee, open hair)",
+   "casual (pink tee, open hair)"
+  ],
+  "clips": []
  }
 ]
