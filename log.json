@@ -1287,5 +1287,42 @@
     "query": "two friends laughing with notebooks at cafe"
    }
   ]
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "reel-1",
+  "reel_format": "story_affirmations",
+  "keyword": "future self",
+  "type": "reel",
+  "folder": "daily/2026-12-07/reel-1",
+  "hook": "Every Monday I become her. By 10 AM, I quit again.",
+  "format": "cartoon (build_toon + Kokoro af_heart)",
+  "cta": "What would she do first today? Type it into ManifestAI. Link in bio. (open question + app CTA; send line in caption)",
+  "duration": 34.75,
+  "instagram_media_id": "18193124623413553",
+  "youtube_id": "4nK8THQhnPc",
+  "scenes": [
+   "room_morning",
+   "mirror",
+   "phone",
+   "phone",
+   "office",
+   "cafe",
+   "park",
+   "desk",
+   "phone"
+  ],
+  "outfits": [
+   "pajamas",
+   "kurta_mustard",
+   "kurta_mustard",
+   "kurta_mustard",
+   "office",
+   "kurta_mustard",
+   "kurta_mustard",
+   "kurta_mustard",
+   "kurta_mustard"
+  ],
+  "clips": []
  }
 ]
