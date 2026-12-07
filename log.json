@@ -1377,5 +1377,86 @@
    "casual (pink tee, open hair)"
   ],
   "clips": []
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "carousel",
+  "type": "carousel",
+  "keyword": "overthinking affirmations",
+  "secondary_keywords": [
+   "calm affirmations",
+   "night affirmations"
+  ],
+  "folder": "daily/2026-12-07/carousel",
+  "posted_at_utc": "2026-12-07T17:14Z",
+  "hook": "It's 1 AM. You're replaying it again.",
+  "format": "carousel-before-after (10 slides, 5 late-night replays rewritten, app on slide 6; anxiety cluster = W49 YT winner)",
+  "slides": 10,
+  "cta": "save for your next 1 AM + comment which replay keeps you up",
+  "instagram_media_id": "18096400424233060",
+  "instagram_url": "https://www.instagram.com/p/Dgp8Lt6F4ez/",
+  "commit": "b3f53565080eed2a7d1a350da13a8e92e2f98a36",
+  "photos": [
+   {
+    "id": 7622526,
+    "url": "https://www.pexels.com/photo/calm-female-relaxing-on-bed-with-mobile-phone-7622526/",
+    "by": "Miriam Alonso",
+    "query": "woman awake in bed at night looking at phone"
+   },
+   {
+    "id": 6421577,
+    "url": "https://www.pexels.com/photo/alluring-young-woman-lying-on-bed-and-covering-eyes-from-sunlight-6421577/",
+    "by": "Dario Fernandez Ruz",
+    "query": "woman lying awake in dark bedroom"
+   },
+   {
+    "id": 6954462,
+    "url": "https://www.pexels.com/photo/a-man-talking-to-his-friend-6954462/",
+    "by": "cottonbro studio",
+    "query": "friends talking at dinner table"
+   },
+   {
+    "id": 8487200,
+    "url": "https://www.pexels.com/photo/person-writing-a-to-do-list-8487200/",
+    "by": "Ron Lach",
+    "query": "notebook with to do list on bedside table"
+   },
+   {
+    "id": 9390684,
+    "url": "https://www.pexels.com/photo/woman-wearing-eyeglasses-behind-a-glass-window-9390684/",
+    "by": "Enzo Varsi",
+    "query": "woman looking out window at night city lights"
+   },
+   {
+    "id": 6598229,
+    "url": "https://www.pexels.com/photo/a-woman-using-her-smartphone-while-lying-in-bed-6598229/",
+    "by": "Hanna Pad",
+    "query": "woman typing on phone in bed with soft lamp light"
+   },
+   {
+    "id": 6184767,
+    "url": "https://www.pexels.com/photo/candles-and-wine-glasses-on-the-dining-table-6184767/",
+    "by": "cottonbro studio",
+    "query": "festive dinner table with candles"
+   },
+   {
+    "id": 31916359,
+    "url": "https://www.pexels.com/photo/relaxed-woman-looking-out-from-a-rustic-window-31916359/",
+    "by": "Anh Tuấn Lê",
+    "query": "woman breathing calmly by window in morning light"
+   },
+   {
+    "id": 8112344,
+    "url": "https://www.pexels.com/photo/electric-lamp-and-a-stool-next-to-a-bed-8112344/",
+    "by": "Rachel Claire",
+    "query": "mug of tea beside bed in dark room"
+   },
+   {
+    "id": 36639777,
+    "url": "https://www.pexels.com/photo/cozy-bedroom-interior-with-warm-lighting-36639777/",
+    "by": "Novirina",
+    "query": "cozy bed with blanket and warm lamp"
+   }
+  ]
  }
 ]
