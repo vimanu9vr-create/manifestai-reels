@@ -27,20 +27,22 @@ and what is spoken (both apps transcribe audio). So the keyword must appear in t
   Tags matter little; the title, description and spoken words matter most.
 
 ## 4. Keyword bank (refresh with research; seasonal first)
-Seasonal now (Dec–Jan): `vision board 2027`, `manifest 2027`, `new year affirmations`, `2027 goals`, `new year manifestation`.
+Seasonal now (Dec–Jan): `new year affirmations` (best Short of W49, 1,365 views), `manifest 2027`, `new year manifestation`, `2027 goals`, `vision board 2027`.
 
-Order updated 2026-11-30 (reports/2026-W48.md): seasonal first, then clusters with the best early signals (self-love/mirror, habits/day-4) and untested clusters to try (money, sleep, methods). Early signals only — small numbers.
+Order updated 2026-12-07 (reports/2026-W49.md), by YouTube Shorts views since the Shorts feed picked us up on 1 Dec (median 939/Short).
+Feelings everyone knows at a specific moment won (anxiety 1,287, self love 1,248, love 1,017, sleep 939); money (209, 221) and career (396) were the weakest — money only as a specific story/identity moment, not a list. Early signals: 1–3 Shorts per cluster.
 
 | cluster | primary keywords | niche hashtags |
 |---|---|---|
-| affirmations (highest volume) | affirmations, daily affirmations, positive affirmations, affirmations that actually work, why affirmations don't work | #affirmations #dailyaffirmations #positiveaffirmations |
-| self-love / confidence | self love affirmations, confidence affirmations, mirror affirmations (rising) | #selflove #confidence #mirrorwork |
-| habits | 21 day challenge, morning routine affirmations, consistency | #21daychallenge #morningroutine |
-| money | money affirmations, abundance affirmations, manifest money, wealth mindset | #moneyaffirmations #abundancemindset #manifestmoney |
-| career | manifest dream job, career affirmations, affirmations for success | #careergoals #successmindset |
-| methods | how to manifest, manifestation techniques, 369 method, 55x5 method, scripting manifestation, future self journaling | #369method #scripting #manifestationtips |
+| anxiety / calm (new, W49 #2) | affirmations for anxiety, calm affirmations, overthinking affirmations, sunday scaries | #anxietyrelief #overthinking #calmmind |
+| self-love / confidence | self love affirmations, people pleaser affirmations, confidence affirmations, mirror affirmations | #selflove #confidence #mirrorwork |
+| love | love affirmations, self worth affirmations, manifest love | #loveaffirmations #selfworth #manifestlove |
+| methods | 369 method, future self, scripting manifestation, 55x5 method, how to manifest, manifestation techniques | #369method #scripting #manifestationtips |
 | sleep / night | sleep affirmations, night affirmations, affirmations before bed | #sleepaffirmations #nightroutine |
-| love | love affirmations, manifest love, manifest a relationship | #loveaffirmations #manifestlove |
+| affirmations (highest volume) | affirmations, daily affirmations, positive affirmations, affirmations that actually work | #affirmations #dailyaffirmations #positiveaffirmations |
+| habits | 21 day challenge, morning routine affirmations, consistency | #21daychallenge #morningroutine |
+| money (story only this week) | wealth mindset, money affirmations, abundance affirmations, manifest money | #moneyaffirmations #abundancemindset #manifestmoney |
+| career | manifest dream job, career affirmations, affirmations for success | #careergoals #successmindset |
 | law of attraction | law of attraction, manifestation for beginners, manifesting tips | #lawofattraction #manifestation #manifesting |
 | app | manifestation app, affirmation app, AI affirmations | #manifestai #manifestationapp |
 

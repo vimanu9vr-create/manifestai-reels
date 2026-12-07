@@ -2,6 +2,17 @@
 
 **AUDIENCE: everyone worldwide, not only India (owner, 2026-12-02). See the Audience line below.**
 
+## What's working (updated 2026-12-07)
+From reports/2026-W49.md. YouTube Shorts took off on 1 Dec (median 939 views/Short, ~80% US); Instagram is flat (median 1 like). Early signals, 1–3 reels per group.
+- **Topic + moment beat format.** Winners named a feeling everyone has at a specific time: Sunday-night worry (1,287), "6 plans, zero nos" (1,248), 11 PM Saturday (1,017), 1:40 AM (939). Remake each winner within 3 days with a NEW moment.
+- **New year is the strongest seasonal keyword** ("fail by Jan 4th, start today", 1,365). Use it at least twice a week until 1 Jan.
+- **Money and career were the weakest** (money list 221, money "20th" 209, career rejection 396). Money stays in (owner-approved note below: identity, ≥2×/week) but ONLY as a specific story/identity moment, never a generic "manifest millions" list.
+- **Format medians (YT views):** story 1,017 · story_affirmations 822 · affirmations 578 · tips 1,036 (one reel, best retention 65%, most subs). Keep the rotation; in `affirmations` reels pick an identity/feeling desire ("become her"), not money.
+- **Length:** viewers leave at 11–16 s on every format; the 23–30 s reels kept the most. Aim 22–30 s and put the turn before 10 s.
+- **Carousels:** 5 of 6 got 0 likes. Only before→after rewrites or lists of a topic that already won on YouTube this week.
+- Post every slot (5 Dec carousel was missed). Rules that still stand: send/save CTAs, say "ManifestAI" twice, no bare "comment X", no promises of results (MARKETING.md §5).
+- Long-form sessions: 5 posted, 1 view total (no custom thumbnails). Owner is asked to phone-verify the channel; until then keep following LONGFORM.md.
+
 ## ⏸ FORMAT E `asha_bedtime` — ON HOLD (owner did not like the sample on 2026-12-04; do NOT use it until a new direction is agreed)
 Why: four months, no viral reel. Our reels hold people ~5 s (IG avg watch 5 s of 30). The owner's reference reel
 (@hothighpriestess × the app "Stella", ~9.9M views, 129K likes, 118K sends, 197K saves) is a plain affirmation list said
@@ -92,25 +103,11 @@ Data: reports/competitors-2026-12-06.md (our YouTube Shorts + @hothighpriestess,
 - **Comment keyword = her biggest comment driver** ("Comment LUCKY" → 914 comments on 11K likes, ~8x her normal rate).
   Still ONLY once the owner confirms a ManyChat / auto-DM flow is live (rule in format E above). Until then: send/save CTAs.
 
-## What's working (updated 2026-11-30)
-From reports/2026-W48.md — tiny numbers, treat as early signals. Account median = 2 IG likes/post; beat that.
-- **Post every slot.** 25–28 Nov had no posts (12 of 21 slots missed). A short, good post beats a missed one.
-- Hooks that name one recognisable failure moment did best: "You quit on day 4" (21 day challenge) and "Your mirror affirmations feel fake" (3 likes in <8 h, best start yet). Prefer this over generic-affirmation hooks.
-- Cartoon reels started stronger than Pexels story-voice (median 1 like). Keep cartoon.
-- **Read MARKETING.md first** (how IG/YouTube distribution and app growth work, with sources). Key consequences:
-  - Instagram's top signal for reaching non-followers is **sends per reach**: every reel needs a moment people send to
-    a friend. Rotate CTAs between "Send this to the friend who…", a genuine open question, and "Type your one sentence
-    into ManifestAI, link in bio". **No bare one-word "comment X" CTAs** (Instagram treats them as engagement bait).
-  - Always say "ManifestAI" out loud at least twice (people search the app store by name).
-  - Asha is a recurring character with a life people follow (like Finch or Duolingo's Duo), not a new stick figure per lecture.
-    Prefer story arcs that can continue ("Asha's 21 days", "Day 4 again").
-  - Never promise money, a job, marriage or a cure, and never use fake urgency (ASCI / CCPA, see MARKETING.md §5).
-- Two reels a day again since 2026-12-06 (owner): reel-1 morning, reel-2 evening, each with a different topic, hook family and CTA. Never post the carousel within 30 min of a reel; keep it at ~11 PM IST.
-- YouTube gives 12–42 views per Short; the median for new channels is ~1,350 (vidIQ). The problem is the opening
-  seconds and the swipe-away rate, not the topic. Shorts description links are NOT clickable; see SEO.md §3.
-- December: lead with seasonal keywords (new year affirmations, manifest 2027, vision board 2027); untested clusters to try this week: money, sleep, 369 method.
-- Retention is the weak point: YouTube shows viewers leaving at 5–14 s (right after the hook). Since 30 Nov every reel is
-  a 20–30 s story (hook = first line of Asha's story, payoff by ~60%); the checker enforces it. See §3.
+### Standing rules (moved from the 2026-11-30 section, still valid)
+- Read MARKETING.md first. Instagram's top signal for non-followers is sends per reach: every reel needs a moment people send to a friend.
+- Asha is a recurring character with a life people follow; prefer story arcs that can continue.
+- Two reels a day since 2026-12-06 (owner), each with a different topic, hook family and CTA. Never post the carousel within 30 min of a reel; keep it at ~11 PM IST.
+- Shorts description links are NOT clickable; see SEO.md §3.
 
 **Posting times since 2026-12-03 (worldwide audience): reel-1 ~6:30 AM IST, long-form YouTube session ~6:30 PM IST (LONGFORM.md), reel-2 ~7:30 PM IST, carousel ~11 PM IST.**
 Each post is made by its own scheduled run. Every run is told its SLOT:
