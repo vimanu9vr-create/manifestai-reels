@@ -1,0 +1,28 @@
+{
+ "name": "reel",
+ "style": "toon",
+ "format": "story",
+ "hook": {
+  "text": "Things every Indian mom says at 7 pm, starting with: aaj kya banaye?"
+ },
+ "beats": [
+  {
+   "text": "Two: I bought sabzi yesterday, so where did it all go?"
+  },
+  {
+   "text": "Three: I ask everyone what they want, and they all say kuch bhi."
+  },
+  {
+   "text": "SpiceBox answers the first one with dinners from what's already at home."
+  },
+  {
+   "text": "And it plans the whole week, so nobody has to say kuch bhi."
+  },
+  {
+   "text": "Now the only 7 pm line is: khana ready hai, come and eat."
+  },
+  {
+   "text": "Easier evenings for the whole family, free early access. Link in bio."
+  }
+ ]
+}

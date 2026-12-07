@@ -1,0 +1,35 @@
+{
+ "name": "reel",
+ "title": "WHAT MOM\nSAYS AT 7 PM",
+ "story": {
+  "moment": "7 pm in an Indian home: the same three lines every evening",
+  "want": "an evening where dinner already has an answer",
+  "payoff_shot": 5,
+  "app_turn": 3
+ },
+ "shots": [
+  {"text": "Things every Indian mom says at 7 pm, starting with: aaj kya banaye?",
+   "scene": "kitchen", "mood": ["happy", "think"], "pose": "think",
+   "props": [{"type": "thought", "text": "AAJ KYA\nBANAYE?", "x": 840, "y": 620}], "emph": ["banaye"]},
+  {"text": "Two: I bought sabzi yesterday, so where did it all go?",
+   "scene": "street", "mood": "surprised", "pose": "down",
+   "props": [{"type": "thought", "text": "SABZI\nKHATAM?", "x": 840, "y": 620}], "emph": ["sabzi"]},
+  {"text": "Three: I ask everyone what they want, and they all say kuch bhi.",
+   "scene": "terrace", "mood": ["think", "tired"], "pose": "down",
+   "props": [{"type": "thought", "text": "KUCH\nBHI", "x": 840, "y": 620}], "emph": ["kuch", "bhi"]},
+  {"text": "SpiceBox answers the first one with dinners from what's already at home.",
+   "scene": "phone", "mood": "surprised", "pose": "down",
+   "props": [{"type": "app", "screen": "cook", "dishes": [{"name": "Aloo gobi + roti", "have": true}, {"name": "Dal tadka + rice", "have": true}, {"name": "Palak paneer", "missing": "paneer"}]}],
+   "emph": ["home"]},
+  {"text": "And it plans the whole week, so nobody has to say kuch bhi.",
+   "scene": "phone", "mood": "happy", "pose": "down",
+   "props": [{"type": "app", "screen": "plan", "days": [["Mon", "Aloo gobi + roti"], ["Tue", "Rajma chawal"], ["Wed", "Bhindi + dal"], ["Thu", "Idli sambar"], ["Fri", "Chole + rice"]]}],
+   "emph": ["week"]},
+  {"text": "Now the only 7 pm line is: khana ready hai, come and eat.",
+   "scene": "room_night", "mood": "happy", "pose": "namaste",
+   "props": [{"type": "sparkles"}], "emph": ["ready"]},
+  {"text": "Easier evenings for the whole family, free early access. Link in bio.",
+   "scene": "phone", "mood": "happy", "pose": "wave",
+   "props": [{"type": "app", "screen": "cta"}], "emph": ["free"]}
+ ]
+}
