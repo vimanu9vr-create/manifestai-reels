@@ -1,0 +1,94 @@
+{
+ "name": "ManifestAI_Session_2026-12-08_calm-anxiety",
+ "thumb": ["CALM", "AFFIRMATIONS"],
+ "thumb_badge": "10 MIN",
+ "outfit": "kurta_teal",
+ "parts": [
+  {"title": "Welcome", "scene": "balcony",
+   "lines": [
+    {"say": "Hello, and welcome to your ten minute affirmations for anxiety and calm.", "mood": "happy", "pose": "wave", "pause": 1.0},
+    {"say": "If your mind feels busy or your chest feels tight today, you are in the right place. You don't have to fix anything right now.", "mood": "calm", "pause": 1.5},
+    {"say": "I will say each affirmation twice. Then it's your turn: say it softly, or simply let it settle in your mind.", "mood": "happy", "pause": 1.0},
+    {"say": "Find a comfortable seat, let your hands rest, and let's slow down together.", "mood": "calm", "pose": "namaste", "pause": 1.5}
+   ]},
+  {"title": "Breathe", "scene": "balcony",
+   "lines": [
+    {"say": "Let's begin with three slow breaths.", "mood": "calm", "pose": "namaste", "pause": 1.0},
+    {"say": "Breathe in through your nose. One, two, three, four.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 1.5},
+    {"say": "And breathe out slowly, a little longer than you breathed in.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+    {"say": "Again. Breathe in, and feel your feet on the ground.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 3.0},
+    {"say": "And breathe out, letting your shoulders drop.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+    {"say": "One more. Breathe in space.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 3.0},
+    {"say": "And breathe out, soft and slow.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+    {"say": "Good. You are here, and that is enough. Let's begin.", "mood": "happy", "pause": 1.5}
+   ]},
+  {"title": "Part 1: I am safe right now", "scene": "balcony", "mood": "calm",
+   "affirmations": [
+    "In this moment, I am safe.",
+    "I can feel my breath, and my breath is steady.",
+    "My feelings are real, and they will pass.",
+    "I am bigger than this feeling.",
+    "I can slow down whenever I need to.",
+    "My body knows how to come back to calm.",
+    "I notice my thoughts, and I let them float by.",
+    "A thought is just a thought. It is not a fact.",
+    "I am allowed to take a pause.",
+    "I come back to this breath, again and again.",
+    "I have felt this before, and I came through it.",
+    "Right here, right now, I am okay.",
+    "I am gentle with myself today."
+   ],
+   "repeat_pause": 6.0},
+  {"title": "Part 2: Letting go of worry", "scene": "park", "outfit": "casual", "mood": "calm",
+   "affirmations": [
+    "I release what I cannot control.",
+    "I focus on the one next step in front of me.",
+    "I don't need every answer today.",
+    "I let go of the need to get everything perfect.",
+    "Worry does not help me, so I set it down.",
+    "I trust myself to handle what comes.",
+    "I choose kind thoughts about my future.",
+    "I can solve one small thing at a time.",
+    "I let my mind rest, even for a minute.",
+    "My worries get smaller when I breathe slowly.",
+    "I can ask for help, and that is a strength.",
+    "I make space for calm in my busy day.",
+    "I am learning to feel peaceful, one day at a time."
+   ],
+   "repeat_pause": 6.0},
+  {"title": "Part 3: Calm and strong", "scene": "path", "outfit": "casual", "mood": "happy",
+   "affirmations": [
+    "I am calm, steady and strong.",
+    "I meet each day at my own pace.",
+    "Peace is always available to me, one breath away.",
+    "I protect my energy, and I rest when I need to.",
+    "I speak to myself the way I would speak to a friend.",
+    "I am proud of how far I have come.",
+    "I handle challenges with a clear and quiet mind.",
+    "I give myself permission to feel good.",
+    "I choose what I pay attention to.",
+    "My calm grows stronger every time I practise.",
+    "I have everything I need to get through today.",
+    "I welcome peace into my body and my mind.",
+    "I am calm, I am safe, and I am enough."
+   ],
+   "repeat_pause": 6.0},
+  {"title": "Visualise", "scene": "terrace", "outfit": "casual",
+   "lines": [
+    {"say": "Now close your eyes if you like, and picture a place where you feel completely at ease.", "mood": "calm", "pose": "namaste", "pause": 3.0},
+    {"say": "It might be a beach, a quiet room, or a walk under the trees. Notice the colours, the sounds, the air on your skin.", "mood": "calm", "pose": "namaste", "pause": 5.0},
+    {"say": "With every breath out, your body feels a little softer and a little heavier.", "mood": "calm", "pose": "namaste", "pause": 4.0},
+    {"say": "Picture yourself later today, handling a busy moment slowly and calmly.", "mood": "calm", "pose": "namaste", "pause": 4.0},
+    {"say": "You take one breath, you choose your next step, and you feel steady.", "mood": "happy", "pose": "namaste", "pause": 4.0},
+    {"say": "This calm place is always here. You can come back to it any time.", "mood": "happy", "pose": "namaste", "pause": 3.0}
+   ]},
+  {"title": "Close", "scene": "balcony",
+   "lines": [
+    {"say": "Well done. Taking ten minutes for yourself is a real act of care.", "mood": "happy", "pause": 1.5},
+    {"say": "Save this session, so it's ready the next time your mind feels busy.", "mood": "happy", "pause": 1.0},
+    {"say": "And if you want calming affirmations written for your own life, type what's on your mind into ManifestAI. It writes them for you, with a five minute daily practice. The link is in the description.", "mood": "happy", "pause": 1.0},
+    {"say": "Be gentle with yourself today. See you next time.", "mood": "happy", "pose": "wave", "pause": 2.5}
+   ]}
+ ],
+ "thumb_part": 0
+}
