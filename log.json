@@ -1516,5 +1516,45 @@
   "thumbnail_set": false,
   "commit": "87f20cc81b4a1d80e890c5b3c2b0a5ac61439ca0",
   "notes": "Custom thumbnail refused again: channel not phone-verified."
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "reel-2",
+  "reel_format": "story_affirmations",
+  "keyword": "confidence affirmations",
+  "type": "reel",
+  "folder": "daily/2026-12-08/reel-2",
+  "hook": "11 sorrys before lunch, and I wasn't wrong once.",
+  "format": "cartoon (build_toon + Kokoro af_heart)",
+  "cta": "Next time you type sorry, type your goal into ManifestAI. Link in bio. (app-try CTA echoing the hook)",
+  "duration": 34.9,
+  "instagram_media_id": "18127042442061409",
+  "instagram_url": "https://www.instagram.com/reel/DgsI8A-JrDz/",
+  "youtube_id": "zBipwWeN-QU",
+  "scenes": [
+   "office",
+   "mirror",
+   "phone",
+   "phone",
+   "room_morning",
+   "street",
+   "park",
+   "office",
+   "phone"
+  ],
+  "outfits": [
+   "office",
+   "office",
+   "office",
+   "office",
+   "yoga",
+   "office",
+   "office",
+   "office",
+   "office"
+  ],
+  "clips": [],
+  "commit": "2115780ca6c2f96cedc9b36df3bcf82456ac3cbf",
+  "notes": "Remake of the W49 people-pleaser winner (6 plans, zero nos) with a new moment: over-apologising at work. IG first publish returned 'still processing'; after 3 min it was not on the account, retried once -> posted once."
  }
 ]
