@@ -1556,5 +1556,74 @@
   "clips": [],
   "commit": "2115780ca6c2f96cedc9b36df3bcf82456ac3cbf",
   "notes": "Remake of the W49 people-pleaser winner (6 plans, zero nos) with a new moment: over-apologising at work. IG first publish returned 'still processing'; after 3 min it was not on the account, retried once -> posted once."
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "carousel",
+  "type": "carousel",
+  "keyword": "self love affirmations",
+  "secondary_keywords": [
+   "mirror affirmations",
+   "positive affirmations"
+  ],
+  "folder": "daily/2026-12-08/carousel",
+  "posted_at_utc": "2026-12-08T17:14Z",
+  "hook": "5 December moments \"I love myself\" fails you",
+  "format": "carousel-before-after (10 slides, 5 holiday self-love moments rewritten, app on slide 6; self-love = W49 YT winner, best carousel format = before->after)",
+  "cta": "save before your next family dinner + send to the friend hardest on herself + comment which moment gets you most",
+  "instagram_media_id": "17923883643533221",
+  "commit": "317ac9d4d0143f26d1aed6af3681cc310de4ae19",
+  "photos": [
+   {
+    "id": 4589782,
+    "url": "https://www.pexels.com/photo/woman-in-gray-sweater-looking-in-the-mirror-4589782/",
+    "by": "ArtHouse Studio"
+   },
+   {
+    "id": 7225790,
+    "url": "https://www.pexels.com/photo/a-woman-holding-a-book-7225790/",
+    "by": "cottonbro studio"
+   },
+   {
+    "id": 6554681,
+    "url": "https://www.pexels.com/photo/woman-sitting-in-front-of-the-dining-table-6554681/",
+    "by": "cottonbro studio"
+   },
+   {
+    "id": 6862122,
+    "url": "https://www.pexels.com/photo/a-woman-wearing-her-dress-while-looking-at-the-mirror-6862122/",
+    "by": "cottonbro studio"
+   },
+   {
+    "id": 7219912,
+    "url": "https://www.pexels.com/photo/woman-lying-on-the-sofa-while-using-a-cellphone-7219912/",
+    "by": "Thirdman"
+   },
+   {
+    "id": 7616795,
+    "url": "https://www.pexels.com/photo/woman-smiling-while-using-her-smartphone-7616795/",
+    "by": "Los Muertos Crew"
+   },
+   {
+    "id": 29895052,
+    "url": "https://www.pexels.com/photo/hand-holding-wrapped-gift-with-green-ribbon-outdoors-29895052/",
+    "by": "Özge Arsoy"
+   },
+   {
+    "id": 6288431,
+    "url": "https://www.pexels.com/photo/a-man-smiling-while-holding-a-champagne-6288431/",
+    "by": "cottonbro studio"
+   },
+   {
+    "id": 7623613,
+    "url": "https://www.pexels.com/photo/woman-in-checked-shirt-journaling-7623613/",
+    "by": "Miriam Alonso"
+   },
+   {
+    "id": 5832630,
+    "url": "https://www.pexels.com/photo/women-in-knitted-sweater-hugging-each-other-5832630/",
+    "by": "Antoni Shkraba"
+   }
+  ]
  }
 ]
