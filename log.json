@@ -1458,5 +1458,43 @@
     "query": "cozy bed with blanket and warm lamp"
    }
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "reel-1",
+  "reel_format": "story",
+  "keyword": "new year affirmations",
+  "type": "reel",
+  "folder": "daily/2026-12-08/reel-1",
+  "hook": "Same 10 goals, third year running. You never finished one.",
+  "format": "cartoon (build_toon + Kokoro af_heart)",
+  "cta": "Send this to the friend with the same list. ManifestAI, link in bio. (send CTA)",
+  "duration": 34.27,
+  "instagram_media_id": "18096309902288985",
+  "instagram_url": "https://www.instagram.com/reel/DgqvjuQSM1-/",
+  "youtube_id": "bqSzkeI9a5g",
+  "scenes": [
+   "desk",
+   "mirror",
+   "phone",
+   "phone",
+   "room_morning",
+   "phone",
+   "balcony",
+   "terrace"
+  ],
+  "outfits": [
+   "kurta_teal",
+   "kurta_teal",
+   "kurta_teal",
+   "kurta_teal",
+   "yoga",
+   "kurta_teal",
+   "festive",
+   "festive"
+  ],
+  "clips": [],
+  "commit": "ca7279ebaaf6eaf525d201a4f4af48f4cfbaca54",
+  "notes": "Remake of W49 new-year winner as a story; YT 7 Dec reel-1 (future self) only 10 views after ~30h vs Sunday-night anxiety story 1,292. IG first publish 'still processing', not on feed after 3 min, retried once -> posted."
  }
 ]
