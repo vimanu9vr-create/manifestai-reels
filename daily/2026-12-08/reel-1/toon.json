@@ -1,0 +1,177 @@
+{
+ "name": "ManifestAI_2026-12-08_reel-1",
+ "format": "story",
+ "title": "SAME 10 GOALS.\nYEAR THREE.",
+ "outfit": "kurta_teal",
+ "story": {
+  "moment": "early December, evening at her desk, Asha copies the same 10 goals onto next year's list, third year running",
+  "want": "to stop starting over every January and finish one goal for real",
+  "stakes": "a third year of the same list; new year affirmations dropped by January 4th again",
+  "loop": "what does she do differently before January even starts?",
+  "payoff_shot": 4,
+  "app_turn": 2
+ },
+ "shots": [
+  {
+   "text": "Same 10 goals, third year running. You never finished one.",
+   "scene": "desk",
+   "mood": [
+    "think",
+    "sad"
+   ],
+   "pose": "hold",
+   "props": [
+    {
+     "type": "notebook"
+    }
+   ],
+   "emph": [
+    "same",
+    "never"
+   ]
+  },
+  {
+   "text": "Every January you say new year affirmations. But by the 4th, you quit.",
+   "scene": "mirror",
+   "mood": [
+    "happy",
+    "tired"
+   ],
+   "pose": "namaste",
+   "props": [
+    {
+     "type": "thought",
+     "text": "MY YEAR!",
+     "faded": true,
+     "x": 760,
+     "y": 320
+    }
+   ],
+   "emph": [
+    "new year",
+    "quit"
+   ]
+  },
+  {
+   "text": "So this time, you type one real goal into ManifestAI.",
+   "scene": "phone",
+   "mood": "think",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "app",
+     "screen": "type",
+     "typed": "Stop starting over every January. Finish one thing before the year ends."
+    }
+   ],
+   "emph": [
+    "one",
+    "ManifestAI"
+   ]
+  },
+  {
+   "text": "It writes a line about your life, not a poster.",
+   "scene": "phone",
+   "mood": "surprised",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "app",
+     "screen": "anchor",
+     "line": "I don't wait for January. I take one small step today.",
+     "more": [
+      "I finish what I start.",
+      "Small steps still count.",
+      "My year starts this morning."
+     ]
+    }
+   ],
+   "emph": [
+    "your",
+    "life"
+   ]
+  },
+  {
+   "text": "Next morning: five minutes, one small step. Not on January 1st. Today.",
+   "scene": "room_morning",
+   "outfit": "yoga",
+   "mood": [
+    "calm",
+    "determined"
+   ],
+   "pose": "namaste",
+   "props": [
+    {
+     "type": "rings"
+    }
+   ],
+   "emph": [
+    "today"
+   ]
+  },
+  {
+   "text": "Day 4, when you always quit, the coach gives you a tiny step.",
+   "scene": "phone",
+   "mood": [
+    "tired",
+    "determined"
+   ],
+   "pose": "phone",
+   "props": [
+    {
+     "type": "app",
+     "screen": "coach",
+     "ask": "Day 4. This is where I always stop.",
+     "reply": "Then today we make it tiny. Two minutes still keeps the streak.",
+     "action": "Do just step one of your goal before lunch."
+    }
+   ],
+   "emph": [
+    "day 4",
+    "tiny"
+   ]
+  },
+  {
+   "text": "New Year's Eve, and you're not starting over. You're on day 23.",
+   "scene": "balcony",
+   "outfit": "festive",
+   "mood": "happy",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "calendar",
+     "text": [
+      "DEC 31",
+      "DAY 23"
+     ],
+     "switch": 0.5,
+     "x": 880,
+     "y": 600
+    }
+   ],
+   "emph": [
+    "not",
+    "23"
+   ]
+  },
+  {
+   "text": "Send this to the friend with the same list. ManifestAI, link in bio.",
+   "scene": "terrace",
+   "outfit": "festive",
+   "mood": "happy",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "comment",
+     "text": "SAME LIST?",
+     "x": 760,
+     "y": 470
+    }
+   ],
+   "emph": [
+    "send",
+    "ManifestAI"
+   ]
+  }
+ ]
+}
