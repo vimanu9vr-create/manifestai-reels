@@ -1,0 +1,28 @@
+{
+ "name": "reel",
+ "style": "toon",
+ "format": "story",
+ "hook": {
+  "text": "Leftover rice from last night? Don't throw it, make one of these three."
+ },
+ "beats": [
+  {
+   "text": "One: lemon rice, with rai, curry leaves, haldi and a squeeze of nimbu."
+  },
+  {
+   "text": "Two: curd rice, with dahi, a little milk and a jeera tadka."
+  },
+  {
+   "text": "Three: fried rice, with any veggies you have and a splash of soy sauce."
+  },
+  {
+   "text": "SpiceBox suggests dinners like these from what's already in your kitchen."
+  },
+  {
+   "text": "Nothing thrown away, and dinner is sorted before anyone asks."
+  },
+  {
+   "text": "Which one are you making? Comment 1, 2 or 3. Link in bio."
+  }
+ ]
+}
