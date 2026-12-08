@@ -1,0 +1,76 @@
+{
+ "photos": [
+  {
+   "id": 4589782,
+   "url": "https://www.pexels.com/photo/woman-in-gray-sweater-looking-in-the-mirror-4589782/",
+   "by": "ArtHouse Studio",
+   "query": "woman looking at herself in mirror with holiday lights"
+  },
+  {
+   "id": 7225790,
+   "url": "https://www.pexels.com/photo/a-woman-holding-a-book-7225790/",
+   "by": "cottonbro studio",
+   "query": "woman sitting by window with warm sweater and tea"
+  },
+  {
+   "id": 6554681,
+   "url": "https://www.pexels.com/photo/woman-sitting-in-front-of-the-dining-table-6554681/",
+   "by": "cottonbro studio",
+   "query": "family dinner table with candles"
+  },
+  {
+   "id": 6862122,
+   "url": "https://www.pexels.com/photo/a-woman-wearing-her-dress-while-looking-at-the-mirror-6862122/",
+   "by": "cottonbro studio",
+   "query": "woman getting dressed in front of mirror"
+  },
+  {
+   "id": 7219912,
+   "url": "https://www.pexels.com/photo/woman-lying-on-the-sofa-while-using-a-cellphone-7219912/",
+   "by": "Thirdman",
+   "query": "woman scrolling phone on sofa"
+  },
+  {
+   "id": 7616795,
+   "url": "https://www.pexels.com/photo/woman-smiling-while-using-her-smartphone-7616795/",
+   "by": "Los Muertos Crew",
+   "query": "woman typing on phone smiling softly"
+  },
+  {
+   "id": 29895052,
+   "url": "https://www.pexels.com/photo/hand-holding-wrapped-gift-with-green-ribbon-outdoors-29895052/",
+   "by": "\u00d6zge Arsoy",
+   "query": "small wrapped gift in hands"
+  },
+  {
+   "id": 6288431,
+   "url": "https://www.pexels.com/photo/a-man-smiling-while-holding-a-champagne-6288431/",
+   "by": "cottonbro studio",
+   "query": "friends laughing together at holiday party"
+  },
+  {
+   "id": 7623613,
+   "url": "https://www.pexels.com/photo/woman-in-checked-shirt-journaling-7623613/",
+   "by": "Miriam Alonso",
+   "query": "woman journaling with cozy blanket"
+  },
+  {
+   "id": 5832630,
+   "url": "https://www.pexels.com/photo/women-in-knitted-sweater-hugging-each-other-5832630/",
+   "by": "Antoni Shkraba",
+   "query": "two friends hugging in winter"
+  }
+ ],
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg",
+  "slide_07.jpg",
+  "slide_08.jpg",
+  "slide_09.jpg",
+  "slide_10.jpg"
+ ]
+}
