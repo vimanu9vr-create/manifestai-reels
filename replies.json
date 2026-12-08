@@ -44,5 +44,104 @@
     "skipped": "spam/other promoter (name-drop pattern)",
     "replied_at": "2026-12-07T04:44:30Z",
     "lead": false
+  },
+  {
+    "platform": "youtube",
+    "comment_id": "Ugy7zaTisY0uVMmPMBt4AaABAg",
+    "media_id": "bqSzkeI9a5g",
+    "username": "(channel UCp5VpeKFrXyM6MfAvQJuAQw)",
+    "their_text": "It's wild how the more \"advanced\" manifestation content becomes... A friend quietly sent me a book: Laws of Tavon by Tavon Riel...",
+    "our_reply": null,
+    "skipped": "spam/other promoter (Tavon Riel book ring, top comment, 17 likes)",
+    "replied_at": "2026-12-08T12:20:00Z",
+    "lead": false
+  },
+  {
+    "platform": "youtube",
+    "comment_id": "Ugy7zaTisY0uVMmPMBt4AaABAg.Ae9S3zW2iCzAe9TgNWVQl2",
+    "media_id": "bqSzkeI9a5g",
+    "username": "(channel UCpzFirAbR7X5GK9Jy6ACpcw)",
+    "their_text": "this comment should be pinned to the top imo",
+    "our_reply": null,
+    "skipped": "spam ring sockpuppet reply",
+    "replied_at": "2026-12-08T12:20:00Z",
+    "lead": false
+  },
+  {
+    "platform": "youtube",
+    "comment_id": "Ugy7zaTisY0uVMmPMBt4AaABAg.Ae9S3zW2iCzAe9TgvUloxu",
+    "media_id": "bqSzkeI9a5g",
+    "username": "(channel UCx08A1VMG0eqb1IywvB0kfQ)",
+    "their_text": "I wanna listen to audiobook can someone tell me is there version of it...",
+    "our_reply": null,
+    "skipped": "spam ring sockpuppet reply",
+    "replied_at": "2026-12-08T12:20:00Z",
+    "lead": false
+  },
+  {
+    "platform": "youtube",
+    "comment_id": "Ugy7zaTisY0uVMmPMBt4AaABAg.Ae9S3zW2iCzAe9ThS0zZ9D",
+    "media_id": "bqSzkeI9a5g",
+    "username": "(channel UCATRNQEn1CdLd-JH78XQJdw)",
+    "their_text": "Thank you for sharing this. I managed to find it on the official website via Google...",
+    "our_reply": null,
+    "skipped": "spam ring sockpuppet reply",
+    "replied_at": "2026-12-08T12:20:00Z",
+    "lead": false
+  },
+  {
+    "platform": "youtube",
+    "comment_id": "Ugy7zaTisY0uVMmPMBt4AaABAg.Ae9S3zW2iCzAe9ThV_euSj",
+    "media_id": "bqSzkeI9a5g",
+    "username": "(channel UCklMRTleacAuHkvx8pEWT8g)",
+    "their_text": "just started reading it",
+    "our_reply": null,
+    "skipped": "spam ring sockpuppet reply",
+    "replied_at": "2026-12-08T12:20:00Z",
+    "lead": false
+  },
+  {
+    "platform": "youtube",
+    "comment_id": "Ugy7zaTisY0uVMmPMBt4AaABAg.Ae9S3zW2iCzAe9ThvWp8lP",
+    "media_id": "bqSzkeI9a5g",
+    "username": "(channel UC7UJ3HVDXcOgvQOfY8qdo2w)",
+    "their_text": "agree, insane book",
+    "our_reply": null,
+    "skipped": "spam ring sockpuppet reply",
+    "replied_at": "2026-12-08T12:20:00Z",
+    "lead": false
+  },
+  {
+    "platform": "youtube",
+    "comment_id": "UgyKnz4Xj_2zddMVuqh4AaABAg",
+    "media_id": "bqSzkeI9a5g",
+    "username": "(channel UCYcQwNTCiFqcezGI3mwKJfA)",
+    "their_text": "There's a guy called Tavon Riel ex-Masonic inner circle. He just released a book Laws of Tavon...",
+    "our_reply": null,
+    "skipped": "spam/other promoter (copy-paste #1)",
+    "replied_at": "2026-12-08T12:20:00Z",
+    "lead": false
+  },
+  {
+    "platform": "youtube",
+    "comment_id": "Ugz9AJXaqPzcGp-9REl4AaABAg",
+    "media_id": "bqSzkeI9a5g",
+    "username": "(channel UCx4B6tAzVivgKPiTb7y2CTA)",
+    "their_text": "There's a guy called Tavon Riel ex-Masonic inner circle...",
+    "our_reply": null,
+    "skipped": "spam/other promoter (copy-paste #2)",
+    "replied_at": "2026-12-08T12:20:00Z",
+    "lead": false
+  },
+  {
+    "platform": "youtube",
+    "comment_id": "UgzyoE5EhdzF3j6fpiR4AaABAg",
+    "media_id": "bqSzkeI9a5g",
+    "username": "(channel UCg0z0J1D7vD53isEw4n1Xqg)",
+    "their_text": "There's a guy called Tavon Riel ex-Masonic inner circle...",
+    "our_reply": null,
+    "skipped": "spam/other promoter (copy-paste #3)",
+    "replied_at": "2026-12-08T12:20:00Z",
+    "lead": false
   }
 ]
