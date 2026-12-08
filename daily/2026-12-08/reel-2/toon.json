@@ -1,0 +1,34 @@
+{
+ "name": "ManifestAI_2026-12-08_reel-2",
+ "format": "story_affirmations",
+ "title": "11 SORRYS.\nBEFORE LUNCH.",
+ "outfit": "office",
+ "story": {
+  "moment": "Tuesday at work, 11 AM: Asha has typed sorry 11 times in one work chat, and none of it was her fault",
+  "want": "to speak up at work without apologising first, and say her idea out loud in Thursday's meeting",
+  "stakes": "another meeting where she stays quiet and her idea goes unsaid",
+  "loop": "what does she say instead of sorry, and does she share the idea?",
+  "payoff_shot": 7,
+  "app_turn": 2
+ },
+ "shots": [
+  {"text": "11 sorrys before lunch, and I wasn't wrong once.", "scene": "office", "mood": ["think", "sad"], "pose": "phone",
+   "props": [{"type": "thought", "text": "SORRY!\nSORRY!", "x": 850, "y": 640}], "emph": ["sorrys", "wrong"]},
+  {"text": "Every morning I said confidence affirmations like \"I am confident.\"", "scene": "mirror", "mood": ["happy", "tired"], "pose": "namaste",
+   "props": [{"type": "thought", "text": "I AM\nCONFIDENT", "faded": true, "x": 760, "y": 320}], "emph": ["confidence", "affirmations"]},
+  {"text": "So I typed my real goal into ManifestAI.", "scene": "phone", "mood": "think", "pose": "wave",
+   "props": [{"type": "app", "screen": "type", "typed": "Stop apologising at work and say my ideas out loud in meetings"}], "emph": ["real", "ManifestAI"]},
+  {"text": "It wrote three affirmations about my life. I said them every morning:", "scene": "phone", "mood": "surprised", "pose": "wave",
+   "props": [{"type": "app", "screen": "anchor", "line": "My ideas deserve to be heard the first time.", "more": ["I can ask without saying sorry.", "Taking up space is not a mistake."]}], "emph": ["three", "every"]},
+  {"text": "I can ask a question without saying sorry first.", "scene": "room_morning", "outfit": "yoga", "mood": "calm", "pose": "namaste",
+   "props": [{"type": "card", "label": "1 / 3", "text": "I can ask a question without saying sorry first."}], "emph": ["without", "sorry"]},
+  {"text": "My ideas deserve to be heard the first time.", "scene": "street", "mood": "determined", "pose": "down",
+   "props": [{"type": "card", "label": "2 / 3", "text": "My ideas deserve to be heard the first time."}], "emph": ["ideas", "heard"]},
+  {"text": "Taking up space is not a mistake.", "scene": "park", "mood": "happy", "pose": "namaste",
+   "props": [{"type": "card", "label": "3 / 3", "text": "Taking up space is not a mistake."}], "emph": ["space", "mistake"]},
+  {"text": "Thursday's meeting, I shared my idea. No sorry first. Just the idea.", "scene": "office", "mood": "happy", "pose": "wave",
+   "props": [{"type": "sparkles"}], "emph": ["shared", "no sorry"]},
+  {"text": "Next time you type sorry, type your goal into ManifestAI. Link in bio.", "scene": "phone", "mood": "happy", "pose": "wave",
+   "props": [{"type": "app", "screen": "done", "days": 21, "action": "Say one idea out loud today."}], "emph": ["sorry", "ManifestAI"]}
+ ]
+}
