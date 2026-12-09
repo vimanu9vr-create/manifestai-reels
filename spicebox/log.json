@@ -89,5 +89,18 @@
   ],
   "notes": "New from PLAN.md #4. Instagram first attempt returned 'still processing'; not live after 3 min, retried once OK. Waitlist 0 total / 0 last 24h.",
   "instagram_url": "https://www.instagram.com/reel/DgsFOZghXzh/"
+ },
+ {
+  "date": "2026-12-09",
+  "hook": "Kuch bhi bana do is the hardest order in any Indian kitchen.",
+  "folder": "spicebox/daily/2026-12-09",
+  "youtube_id": "uhjORBJ2oow",
+  "instagram_media_id": "17921620404468015",
+  "published": [
+   "youtube",
+   "instagram"
+  ],
+  "notes": "New from PLAN.md #5 (#3 covered by 12-05 rajma-soak reel). Direct Zapier tools ignored connection_id (youtube_find_channel returned Manifest AI), so used execute_zapier_*_action with the SpiceBox connection_ids; channel verified as spicebox. Instagram first attempt 'still processing'; not live after 3 min, retried once OK. Waitlist 0 total / 0 last 24h.",
+  "instagram_url": "https://www.instagram.com/reel/DguqC9HSIn_/"
  }
 ]
