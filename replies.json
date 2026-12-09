@@ -143,5 +143,60 @@
     "skipped": "spam/other promoter (copy-paste #3)",
     "replied_at": "2026-12-08T12:20:00Z",
     "lead": false
+  },
+  {
+    "platform": "youtube",
+    "comment_id": "Ugy7zaTisY0uVMmPMBt4AaABAg.Ae9S3zW2iCzAe9TiZVDfUr",
+    "media_id": "bqSzkeI9a5g",
+    "username": "(channel UCnSe_1H2tYCaAl29M1a7mvw)",
+    "their_text": "agreed. i don't know why no one talks anout it",
+    "our_reply": null,
+    "skipped": "spam ring sockpuppet reply",
+    "replied_at": "2026-12-09T04:44:31Z",
+    "lead": false
+  },
+  {
+    "platform": "youtube",
+    "comment_id": "Ugy7zaTisY0uVMmPMBt4AaABAg.Ae9S3zW2iCzAe9Tj40srBk",
+    "media_id": "bqSzkeI9a5g",
+    "username": "(channel UCY6gDlY_hnliROkUxfEsLGQ)",
+    "their_text": "what a timing i just got it yesterday",
+    "our_reply": null,
+    "skipped": "spam ring sockpuppet reply",
+    "replied_at": "2026-12-09T04:44:31Z",
+    "lead": false
+  },
+  {
+    "platform": "youtube",
+    "comment_id": "Ugy7zaTisY0uVMmPMBt4AaABAg.Ae9S3zW2iCzAe9TjGm-GoJ",
+    "media_id": "bqSzkeI9a5g",
+    "username": "(channel UC7hpbNQlYfKE3nHwHARs5iw)",
+    "their_text": "wait how do you know about this book? i thought it was like some secret thing",
+    "our_reply": null,
+    "skipped": "spam ring sockpuppet reply",
+    "replied_at": "2026-12-09T04:44:31Z",
+    "lead": false
+  },
+  {
+    "platform": "youtube",
+    "comment_id": "Ugy7zaTisY0uVMmPMBt4AaABAg.Ae9S3zW2iCzAe9TpaLxRgj",
+    "media_id": "bqSzkeI9a5g",
+    "username": "(channel UCFmds2BLNzndqiumU3uqu3A)",
+    "their_text": "Realllll, people forget how good this book is...",
+    "our_reply": null,
+    "skipped": "spam ring sockpuppet reply",
+    "replied_at": "2026-12-09T04:44:31Z",
+    "lead": false
+  },
+  {
+    "platform": "youtube",
+    "comment_id": "Ugy7zaTisY0uVMmPMBt4AaABAg.Ae9S3zW2iCzAe9Tu0EgOQw",
+    "media_id": "bqSzkeI9a5g",
+    "username": "(channel UChMEo9TiFoMzZFEjp83MAIQ)",
+    "their_text": "Where to buy please??",
+    "our_reply": null,
+    "skipped": "spam ring sockpuppet reply",
+    "replied_at": "2026-12-09T04:44:31Z",
+    "lead": false
   }
 ]
