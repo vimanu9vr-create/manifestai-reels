@@ -1,0 +1,154 @@
+{
+ "name": "ManifestAI_2026-12-09_reel-1",
+ "format": "affirmations",
+ "title": "LUCKY GIRL\nAFFIRMATIONS",
+ "outfit": {
+  "preset": "casual",
+  "c1": [
+   0.98,
+   0.78,
+   0.25
+  ],
+  "hair": "open"
+ },
+ "shots": [
+  {
+   "text": "Do you want to become the luckiest girl you know?",
+   "scene": "street",
+   "mood": [
+    "think",
+    "surprised"
+   ],
+   "pose": "think",
+   "props": [
+    {
+     "type": "sparkles"
+    }
+   ],
+   "emph": [
+    "luckiest",
+    "girl"
+   ]
+  },
+  {
+   "text": "Say these five lucky girl affirmations every morning this week.",
+   "scene": "room_morning",
+   "mood": "determined",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "card",
+     "text": "SAY THESE EVERY MORNING",
+     "size": 68
+    }
+   ],
+   "emph": [
+    "lucky",
+    "girl",
+    "affirmations"
+   ]
+  },
+  {
+   "text": "I notice the good things that find me, every single day.",
+   "scene": "mirror",
+   "mood": "happy",
+   "pose": "namaste",
+   "props": [
+    {
+     "type": "card",
+     "label": "1 / 5",
+     "text": "I notice the good things that find me, every single day."
+    }
+   ],
+   "emph": [
+    "notice",
+    "good"
+   ]
+  },
+  {
+   "text": "I trust that things work out for me, even when they take time.",
+   "scene": "park",
+   "mood": "calm",
+   "pose": "down",
+   "props": [
+    {
+     "type": "card",
+     "label": "2 / 5",
+     "text": "I trust that things work out for me, even when they take time."
+    }
+   ],
+   "emph": [
+    "trust",
+    "work"
+   ]
+  },
+  {
+   "text": "I walk into every room expecting kindness and good news.",
+   "scene": "office",
+   "mood": "happy",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "card",
+     "label": "3 / 5",
+     "text": "I walk into every room expecting kindness and good news."
+    }
+   ],
+   "emph": [
+    "kindness",
+    "news"
+   ]
+  },
+  {
+   "text": "I make my own luck with every small, brave yes.",
+   "scene": "cafe",
+   "mood": "determined",
+   "pose": "down",
+   "props": [
+    {
+     "type": "card",
+     "label": "4 / 5",
+     "text": "I make my own luck with every small, brave yes."
+    }
+   ],
+   "emph": [
+    "luck",
+    "brave"
+   ]
+  },
+  {
+   "text": "I know something good is already on its way to me today.",
+   "scene": "terrace",
+   "mood": "calm",
+   "pose": "namaste",
+   "props": [
+    {
+     "type": "card",
+     "label": "5 / 5",
+     "text": "I know something good is already on its way to me today."
+    }
+   ],
+   "emph": [
+    "good",
+    "today"
+   ]
+  },
+  {
+   "text": "Send this to your luckiest friend. Want lucky girl lines written for your life? Download ManifestAI.",
+   "scene": "phone",
+   "mood": "happy",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "app",
+     "screen": "type",
+     "typed": "Feel like the luckiest girl I know"
+    }
+   ],
+   "emph": [
+    "send",
+    "ManifestAI"
+   ]
+  }
+ ]
+}
