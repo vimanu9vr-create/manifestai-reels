@@ -1625,5 +1625,41 @@
     "by": "Antoni Shkraba"
    }
   ]
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "reel-1",
+  "reel_format": "affirmations",
+  "keyword": "lucky girl affirmations",
+  "type": "reel",
+  "folder": "daily/2026-12-09/reel-1/",
+  "hook": "Do you want to become the luckiest girl you know?",
+  "format": "cartoon (build_toon + Kokoro af_heart)",
+  "cta": "Send this to your luckiest friend. Download ManifestAI. (send CTA + save line in caption)",
+  "duration": 31.57,
+  "instagram_media_id": "17900575818413509",
+  "instagram_permalink": "https://www.instagram.com/reel/DgtUWfEBB52/",
+  "youtube_id": "PEmsZBPknxM",
+  "scenes": [
+   "street",
+   "room_morning",
+   "mirror",
+   "park",
+   "office",
+   "cafe",
+   "terrace",
+   "phone"
+  ],
+  "outfits": [
+   "casual (yellow tee, open hair)",
+   "casual (yellow tee, open hair)",
+   "casual (yellow tee, open hair)",
+   "casual (yellow tee, open hair)",
+   "casual (yellow tee, open hair)",
+   "casual (yellow tee, open hair)",
+   "casual (yellow tee, open hair)",
+   "casual (yellow tee, open hair)"
+  ],
+  "clips": []
  }
 ]
