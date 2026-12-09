@@ -1717,5 +1717,87 @@
    "festive"
   ],
   "clips": []
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "carousel",
+  "type": "carousel",
+  "keyword": "scripting manifestation",
+  "secondary_keywords": [
+   "new year manifestation",
+   "manifest 2027"
+  ],
+  "folder": "daily/2026-12-09/carousel",
+  "posted_at_utc": "2026-12-09T17:14Z",
+  "hook": "Don't write 2027 goals. Script them instead.",
+  "format": "carousel-before-after (10 slides, 5 vague 2027 wishes rewritten as past-tense scripts + 3 rules, app on slide 6)",
+  "slides": 10,
+  "cta": "save for your new year planning night + send to the friend with the same goals list + comment which wish you're scripting first",
+  "instagram_media_id": "18001584975025709",
+  "instagram_url": "https://www.instagram.com/p/DgvFzDxl0uB/",
+  "commit": "f529c6a9b04f1cb4368e3137f8ecd7a3afc38f50",
+  "notes": "First publish call failed with 'Cannot Create Media' (nothing posted, checked); retry once succeeded.",
+  "photos": [
+   {
+    "id": 19342306,
+    "url": "https://www.pexels.com/photo/a-woman-sitting-at-a-desk-and-writing-in-a-notebook-19342306/",
+    "by": "Rümeysa",
+    "query": "woman writing in notebook at desk with candle at night"
+   },
+   {
+    "id": 37323042,
+    "url": "https://www.pexels.com/photo/open-notebook-on-wooden-table-for-writing-inspiration-37323042/",
+    "by": "Letícia Alvares",
+    "query": "open journal and pen on wooden table"
+   },
+   {
+    "id": 19800418,
+    "url": "https://www.pexels.com/photo/woman-in-coat-walking-in-snow-at-seashore-19800418/",
+    "by": "Efrem  Efre",
+    "query": "woman walking outdoors in winter coat"
+   },
+   {
+    "id": 8784608,
+    "url": "https://www.pexels.com/photo/happy-woman-in-white-tank-top-sitting-on-chair-8784608/",
+    "by": "Los Muertos Crew",
+    "query": "woman laughing at cafe table"
+   },
+   {
+    "id": 8259506,
+    "url": "https://www.pexels.com/photo/a-woman-using-a-laptop-8259506/",
+    "by": "Tiger Lily",
+    "query": "woman working on laptop by bright window"
+   },
+   {
+    "id": 6280907,
+    "url": "https://www.pexels.com/photo/smiling-black-woman-using-smartphone-near-decorated-christmas-tree-6280907/",
+    "by": "Uriel Mont",
+    "query": "woman typing on phone smiling"
+   },
+   {
+    "id": 9304672,
+    "url": "https://www.pexels.com/photo/elegant-woman-during-presentation-9304672/",
+    "by": "Mikhail Nilov",
+    "query": "confident woman speaking in meeting"
+   },
+   {
+    "id": 16497538,
+    "url": "https://www.pexels.com/photo/white-pillows-on-bed-under-iron-frame-16497538/",
+    "by": "Erofili Charkoftaki",
+    "query": "cozy bedroom morning light sheets"
+   },
+   {
+    "id": 8518990,
+    "url": "https://www.pexels.com/photo/person-writing-on-a-notebook-with-a-pen-8518990/",
+    "by": "Artem Podrez",
+    "query": "handwritten notes in journal close up"
+   },
+   {
+    "id": 35239256,
+    "url": "https://www.pexels.com/photo/couple-enjoying-hot-drinks-indoors-in-winter-35239256/",
+    "by": "Alexander Mass",
+    "query": "two friends with coffee mugs at home"
+   }
+  ]
  }
 ]
