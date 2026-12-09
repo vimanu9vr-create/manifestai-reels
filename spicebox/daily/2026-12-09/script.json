@@ -1,0 +1,28 @@
+{
+ "name": "reel",
+ "style": "toon",
+ "format": "story",
+ "hook": {
+  "text": "Kuch bhi bana do is the hardest order in any Indian kitchen."
+ },
+ "beats": [
+  {
+   "text": "You suggest rajma, and someone says we had that on Monday."
+  },
+  {
+   "text": "You suggest pasta, and the kids want aloo paratha instead."
+  },
+  {
+   "text": "By eight, it's khichdi again, and nobody is happy."
+  },
+  {
+   "text": "SpiceBox plans the whole week from what's at home, with no repeats."
+  },
+  {
+   "text": "So the next time someone says kuch bhi, the answer is ready."
+  },
+  {
+   "text": "What do you cook when they say kuch bhi? Comment below. Link in bio."
+  }
+ ]
+}

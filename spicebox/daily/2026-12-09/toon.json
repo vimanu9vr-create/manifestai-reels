@@ -1,0 +1,34 @@
+{
+ "name": "reel",
+ "title": "KUCH BHI\nBANA DO?",
+ "story": {
+  "moment": "7 pm, she asks the family what to cook and hears 'kuch bhi bana do'",
+  "want": "a dinner everyone agrees on without the nightly back-and-forth",
+  "payoff_shot": 5,
+  "app_turn": 4
+ },
+ "shots": [
+  {"text": "Kuch bhi bana do is the hardest order in any Indian kitchen.",
+   "scene": "kitchen", "mood": ["think", "tired"], "pose": "think",
+   "props": [{"type": "thought", "text": "KUCH\nBHI?", "x": 840, "y": 620}], "emph": ["hardest"]},
+  {"text": "You suggest rajma, and someone says we had that on Monday.",
+   "scene": "terrace", "mood": ["happy", "surprised"], "pose": "down",
+   "props": [{"type": "thought", "text": "RAJMA?\nNO.", "x": 840, "y": 620}], "emph": ["Monday"]},
+  {"text": "You suggest pasta, and the kids want aloo paratha instead.",
+   "scene": "cafe", "mood": ["happy", "sad"], "pose": "down",
+   "props": [{"type": "thought", "text": "PASTA?\nNO.", "x": 840, "y": 620}], "emph": ["paratha"]},
+  {"text": "By eight, it's khichdi again, and nobody is happy.",
+   "scene": "room_night", "mood": "tired", "pose": "down",
+   "props": [{"type": "thought", "text": "KHICHDI\nAGAIN", "x": 840, "y": 620}], "emph": ["khichdi"]},
+  {"text": "SpiceBox plans the whole week from what's at home, with no repeats.",
+   "scene": "phone", "mood": "happy", "pose": "down",
+   "props": [{"type": "app", "screen": "plan", "days": [["Mon", "Rajma chawal"], ["Tue", "Aloo paratha"], ["Wed", "Dal tadka + rice"], ["Thu", "Veg pulao"], ["Fri", "Chole + roti"]]}],
+   "emph": ["week"]},
+  {"text": "So the next time someone says kuch bhi, the answer is ready.",
+   "scene": "kitchen", "mood": "happy", "pose": "namaste",
+   "props": [{"type": "sparkles"}], "emph": ["ready"]},
+  {"text": "What do you cook when they say kuch bhi? Comment below. Link in bio.",
+   "scene": "phone", "mood": "happy", "pose": "wave",
+   "props": [{"type": "app", "screen": "cta"}], "emph": ["comment"]}
+ ]
+}
