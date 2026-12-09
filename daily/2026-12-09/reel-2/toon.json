@@ -1,0 +1,174 @@
+{
+ "name": "ManifestAI_2026-12-09_reel-2",
+ "format": "story",
+ "title": "12 GIFTS.\n200 LEFT.",
+ "outfit": "pajamas",
+ "story": {
+  "moment": "December night in bed, Asha has 12 gifts in her cart and 200 left until payday, and she never says no",
+  "want": "to give gifts she's proud of without dreading January",
+  "stakes": "another January paying off December; money affirmations while pressing buy feel like lying",
+  "loop": "what does she do with the cart?",
+  "payoff_shot": 4,
+  "app_turn": 2
+ },
+ "shots": [
+  {
+   "text": "12 gifts. 200 left. You never say no.",
+   "scene": "room_night",
+   "mood": [
+    "think",
+    "sad"
+   ],
+   "pose": "phone",
+   "props": [
+    {
+     "type": "calendar",
+     "text": [
+      "12 GIFTS",
+      "200 LEFT"
+     ],
+     "switch": 0.45,
+     "x": 880,
+     "y": 600
+    }
+   ],
+   "emph": [
+    "never",
+    "200"
+   ]
+  },
+  {
+   "text": "Your money affirmations say \"I am abundant.\" But you press buy anyway.",
+   "scene": "mirror",
+   "mood": [
+    "happy",
+    "tired"
+   ],
+   "pose": "namaste",
+   "props": [
+    {
+     "type": "thought",
+     "text": "I AM\nABUNDANT",
+     "faded": true,
+     "x": 760,
+     "y": 320
+    }
+   ],
+   "emph": [
+    "money affirmations",
+    "anyway"
+   ]
+  },
+  {
+   "text": "So this time, you type the real goal into ManifestAI.",
+   "scene": "phone",
+   "mood": "think",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "app",
+     "screen": "type",
+     "typed": "Give gifts I'm proud of this December without dreading January"
+    }
+   ],
+   "emph": [
+    "real",
+    "ManifestAI"
+   ]
+  },
+  {
+   "text": "It writes a line you can actually believe tonight.",
+   "scene": "phone",
+   "mood": "surprised",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "app",
+     "screen": "anchor",
+     "line": "I give from what I have, and January me says thank you.",
+     "more": [
+      "Love isn't measured at checkout.",
+      "I keep my word to my savings.",
+      "A no today is a yes to me."
+     ]
+    }
+   ],
+   "emph": [
+    "believe"
+   ]
+  },
+  {
+   "text": "Next morning, you cut it to five and handwrite notes instead.",
+   "scene": "desk",
+   "outfit": "kurta_maroon",
+   "mood": "determined",
+   "pose": "hold",
+   "props": [
+    {
+     "type": "notebook"
+    }
+   ],
+   "emph": [
+    "five",
+    "notes"
+   ]
+  },
+  {
+   "text": "Day 4, the sale emails hit. The coach gives one tiny step.",
+   "scene": "phone",
+   "mood": [
+    "tired",
+    "determined"
+   ],
+   "pose": "phone",
+   "props": [
+    {
+     "type": "app",
+     "screen": "coach",
+     "ask": "Day 4. Everything is 40% off. Just one more gift?",
+     "reply": "Day 4 is where you usually cave. Sleep on it first.",
+     "action": "Move 50 to savings before you open any sale."
+    }
+   ],
+   "emph": [
+    "4",
+    "tiny"
+   ]
+  },
+  {
+   "text": "On the big night, they read your notes first.",
+   "scene": "kitchen",
+   "outfit": "festive",
+   "mood": "happy",
+   "pose": "namaste",
+   "props": [
+    {
+     "type": "sparkles"
+    }
+   ],
+   "emph": [
+    "notes",
+    "first"
+   ]
+  },
+  {
+   "text": "Save this for your next full cart. ManifestAI, link in bio.",
+   "scene": "terrace",
+   "outfit": "festive",
+   "mood": "happy",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "comment",
+     "text": "SAVE IT",
+     "x": 760,
+     "y": 470
+    }
+   ],
+   "emph": [
+    "save",
+    "ManifestAI"
+   ]
+  }
+ ]
+}
