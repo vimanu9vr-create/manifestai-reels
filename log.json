@@ -1681,5 +1681,41 @@
   "thumbnail_set": false,
   "commit": "01d7e4ef9eca5e540f7b8d4389b56bd0a36eadf9",
   "notes": "Custom thumbnail refused again: channel not phone-verified."
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "reel-2",
+  "keyword": "money affirmations",
+  "type": "reel",
+  "reel_format": "story",
+  "folder": "daily/2026-12-09/reel-2",
+  "hook": "12 gifts. 200 left. You never say no.",
+  "format": "cartoon (build_toon + Kokoro af_heart)",
+  "cta": "Save this for your next full cart. ManifestAI, link in bio. (save CTA; send line in caption)",
+  "duration": 31.08,
+  "instagram_media_id": "17912747742328712",
+  "instagram_permalink": "https://www.instagram.com/reel/Dguto3ziTjk/",
+  "youtube_id": "igI7HOCsFQE",
+  "scenes": [
+   "room_night",
+   "mirror",
+   "phone",
+   "phone",
+   "desk",
+   "phone",
+   "kitchen",
+   "terrace"
+  ],
+  "outfits": [
+   "pajamas",
+   "pajamas",
+   "pajamas",
+   "pajamas",
+   "kurta_maroon",
+   "pajamas",
+   "festive",
+   "festive"
+  ],
+  "clips": []
  }
 ]
