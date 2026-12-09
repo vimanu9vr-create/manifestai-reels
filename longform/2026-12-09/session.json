@@ -1,0 +1,85 @@
+{
+ "name": "ManifestAI_Session_2026-12-09_new-year-2027",
+ "thumb": ["NEW YEAR", "AFFIRMATIONS"],
+ "thumb_year": "2027",
+ "thumb_badge": "10 MIN",
+ "outfit": "kurta_maroon",
+ "parts": [
+  {"title": "Welcome", "scene": "terrace", "lines": [
+    {"say": "Hello, and welcome. This is your ten minute new year affirmation session for 2027.", "mood": "happy", "pose": "wave", "pause": 1.0},
+    {"say": "Sit somewhere comfortable. Keep your eyes soft, or close them if that feels good.", "pause": 1.5},
+    {"say": "I will say each affirmation twice. Then you repeat it, out loud or in your mind.", "mood": "happy", "pause": 1.0},
+    {"say": "Think of this as planting seeds for the year ahead. Gently, with no pressure.", "mood": "calm", "pose": "namaste", "pause": 1.5}
+  ]},
+  {"title": "Breathe", "scene": "terrace", "lines": [
+    {"say": "First, let's take three slow breaths together.", "mood": "calm", "pose": "namaste", "pause": 1.0},
+    {"say": "Breathe in through your nose. One, two, three, four.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 1.5},
+    {"say": "And breathe out slowly, all the way.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+    {"say": "Again. Breathe in, and let your jaw relax.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 3.0},
+    {"say": "And breathe out.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+    {"say": "Last one. Breathe in everything this new year can be.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 3.0},
+    {"say": "And release the old year with a long, easy breath out.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+    {"say": "Beautiful. Let's begin.", "mood": "happy", "pause": 1.5}
+  ]},
+  {"title": "Part 1: Letting go of the old year", "scene": "terrace", "mood": "calm", "affirmations": [
+    "I thank this year for everything it taught me.",
+    "I forgive myself for the plans that did not work out.",
+    "I let go of old stories that no longer fit me.",
+    "I keep the lessons and release the heaviness.",
+    "I am not the same person I was a year ago.",
+    "I make peace with my past, so I can move forward lightly.",
+    "I have survived every hard day so far.",
+    "I am proud of the small wins nobody else saw.",
+    "I release what drains me and keep what lifts me.",
+    "My past does not decide my future.",
+    "I close this chapter with a grateful heart.",
+    "I am ready for something new.",
+    "I step into the new year feeling light and clear."
+  ], "repeat_pause": 6.0},
+  {"title": "Part 2: My vision for 2027", "scene": "desk", "outfit": "casual", "mood": "happy", "affirmations": [
+    "I know what I want, and I allow myself to want it.",
+    "My goals for 2027 are clear and meaningful to me.",
+    "I can see my vision, and I move towards it every day.",
+    "I choose goals that excite me, not goals that impress others.",
+    "I break big dreams into small, simple steps.",
+    "I am focused on what matters most to me.",
+    "I say yes to what supports my vision.",
+    "I say no to what pulls me away from it, kindly and clearly.",
+    "New opportunities find me, and I am ready for them.",
+    "I believe 2027 can be my best year so far.",
+    "I am open to growth, joy and abundance this year.",
+    "My vision board is a promise I make to myself.",
+    "Every day, I become more like the person in my vision."
+  ], "repeat_pause": 6.0},
+  {"title": "Part 3: Habits for a fresh start", "scene": "park", "outfit": "casual", "mood": "happy", "affirmations": [
+    "I build good habits, one day at a time.",
+    "Small actions, repeated daily, change my life.",
+    "I show up for myself, even when it's hard.",
+    "When I miss a day, I simply begin again.",
+    "I am patient with my progress.",
+    "I take care of my body, my mind and my energy.",
+    "I make time for rest, fun and the people I love.",
+    "I keep my promises to myself.",
+    "I celebrate every step forward, no matter how small.",
+    "I have the discipline to follow through.",
+    "I choose progress over perfection.",
+    "My future self will thank me for the choices I make today.",
+    "This is my year to grow, and I am ready."
+  ], "repeat_pause": 6.0},
+  {"title": "Visualise", "scene": "balcony", "outfit": "kurta_maroon", "lines": [
+    {"say": "Now, take a slow breath, and imagine it is the last night of 2027.", "mood": "calm", "pose": "namaste", "pause": 3.0},
+    {"say": "You are looking back over the whole year, and you are smiling.", "mood": "calm", "pose": "namaste", "pause": 3.0},
+    {"say": "See one goal you reached. Where are you? Who is with you?", "mood": "calm", "pose": "namaste", "pause": 4.0},
+    {"say": "Feel the pride, the relief, and the quiet joy of knowing you did it.", "mood": "happy", "pose": "namaste", "pause": 4.0},
+    {"say": "Now ask yourself: what is one small step I can take this week, to begin that journey?", "mood": "think", "pose": "think", "pause": 5.0},
+    {"say": "Remember that step. That is how your new year starts.", "mood": "determined", "pause": 2.0}
+  ]},
+  {"title": "Close", "scene": "terrace", "lines": [
+    {"say": "Take one more deep breath, and slowly open your eyes.", "mood": "calm", "pose": "namaste", "pause": 2.0},
+    {"say": "Save this session and come back to it whenever you want to reconnect with your vision.", "mood": "happy", "pause": 1.0},
+    {"say": "And if you want affirmations written about your own goals, type them into ManifestAI. It writes them for you, with a five minute daily practice and a vision board. The link is in the description.", "mood": "happy", "pose": "wave", "pause": 1.0},
+    {"say": "Here's to a beautiful new year. See you next time.", "mood": "happy", "pose": "wave", "pause": 2.5}
+  ]}
+ ],
+ "thumb_part": 0
+}
