@@ -1,0 +1,142 @@
+{
+ "name": "ManifestAI_2026-12-10_reel-2",
+ "format": "affirmations",
+ "title": "FEELING BEHIND\nAGAIN?",
+ "outfit": "kurta_mustard",
+ "shots": [
+  {
+   "text": "Everyone's posting their best year. Do you feel behind again?",
+   "scene": "park",
+   "mood": [
+    "happy",
+    "sad"
+   ],
+   "pose": "phone",
+   "props": [],
+   "emph": [
+    "best",
+    "behind"
+   ]
+  },
+  {
+   "text": "Say these five self love affirmations before you scroll again.",
+   "scene": "room_morning",
+   "mood": "determined",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "card",
+     "text": "SAY THESE BEFORE YOU SCROLL",
+     "size": 68
+    }
+   ],
+   "emph": [
+    "self",
+    "love",
+    "affirmations"
+   ]
+  },
+  {
+   "text": "I am allowed to grow at my own pace.",
+   "scene": "mirror",
+   "mood": "calm",
+   "pose": "namaste",
+   "props": [
+    {
+     "type": "card",
+     "label": "1 / 5",
+     "text": "I am allowed to grow at my own pace."
+    }
+   ],
+   "emph": [
+    "own",
+    "pace"
+   ]
+  },
+  {
+   "text": "I survived days this year that nobody clapped for.",
+   "scene": "balcony",
+   "mood": "determined",
+   "pose": "down",
+   "props": [
+    {
+     "type": "card",
+     "label": "2 / 5",
+     "text": "I survived days this year that nobody clapped for."
+    }
+   ],
+   "emph": [
+    "survived",
+    "nobody"
+   ]
+  },
+  {
+   "text": "I can be happy for them and still proud of me.",
+   "scene": "cafe",
+   "mood": "happy",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "card",
+     "label": "3 / 5",
+     "text": "I can be happy for them and still proud of me."
+    }
+   ],
+   "emph": [
+    "happy",
+    "proud"
+   ]
+  },
+  {
+   "text": "My quiet year still counts.",
+   "scene": "kitchen",
+   "mood": "calm",
+   "pose": "down",
+   "props": [
+    {
+     "type": "card",
+     "label": "4 / 5",
+     "text": "My quiet year still counts."
+    }
+   ],
+   "emph": [
+    "quiet",
+    "counts"
+   ]
+  },
+  {
+   "text": "I love who I am now, not only who I'm becoming.",
+   "scene": "terrace",
+   "mood": "happy",
+   "pose": "namaste",
+   "props": [
+    {
+     "type": "card",
+     "label": "5 / 5",
+     "text": "I love who I am now, not only who I'm becoming."
+    }
+   ],
+   "emph": [
+    "love",
+    "now"
+   ]
+  },
+  {
+   "text": "Which one did you need? ManifestAI can write the next one about your year. Link in bio.",
+   "scene": "phone",
+   "mood": "happy",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "app",
+     "screen": "type",
+     "typed": "Feel proud of my year, even the quiet parts"
+    }
+   ],
+   "emph": [
+    "need",
+    "ManifestAI"
+   ]
+  }
+ ]
+}
