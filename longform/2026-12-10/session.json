@@ -1,0 +1,84 @@
+{
+ "name": "ManifestAI_Session_2026-12-10_love",
+ "thumb": ["LOVE", "AFFIRMATIONS"],
+ "thumb_badge": "10 MIN",
+ "outfit": "kurta_mustard",
+ "parts": [
+  {"title": "Welcome", "scene": "balcony", "lines": [
+    {"say": "Hi, and welcome. These are ten minutes of love affirmations, made just for you.", "mood": "happy", "pose": "wave", "pause": 1.0},
+    {"say": "Whether you are single, in a relationship, or healing, you belong here.", "mood": "happy", "pause": 1.5},
+    {"say": "You will hear each affirmation two times. Then there is a quiet space to say it yourself.", "pause": 1.0},
+    {"say": "If a line doesn't feel true yet, that's okay. Just let it keep you company.", "mood": "calm", "pose": "namaste", "pause": 1.5}
+  ]},
+  {"title": "Breathe", "scene": "balcony", "lines": [
+    {"say": "Place a hand on your heart, if you like. We'll take three slow breaths.", "mood": "calm", "pose": "namaste", "pause": 1.5},
+    {"say": "Breathe in gently, and feel your chest rise.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 3.0},
+    {"say": "Breathe out, and let your shoulders drop.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+    {"say": "Breathe in some kindness for yourself.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 3.0},
+    {"say": "Breathe out any hurry.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+    {"say": "One more. Breathe in, slow and warm.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 3.0},
+    {"say": "And breathe out, soft and long.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+    {"say": "Lovely. Here is your first affirmation.", "mood": "happy", "pause": 1.5}
+  ]},
+  {"title": "Part 1: I am worthy of love", "scene": "mirror", "mood": "happy", "affirmations": [
+    "I am worthy of love exactly as I am today.",
+    "I do not have to earn love by being perfect.",
+    "I am a whole person, with or without a partner.",
+    "The way I treat myself teaches others how to treat me.",
+    "My heart is allowed to heal in its own time.",
+    "Being turned down does not make me less lovable.",
+    "I have so much warmth to give.",
+    "My feelings matter, and I listen to them.",
+    "I can miss someone and still choose myself.",
+    "I stop comparing my love story with anyone else's.",
+    "I enjoy my own company.",
+    "I speak about myself with tenderness.",
+    "Love already lives in me."
+  ], "repeat_pause": 6.0},
+  {"title": "Part 2: Open to healthy love", "scene": "cafe", "outfit": "casual", "mood": "happy", "affirmations": [
+    "I am open to love that feels calm and kind.",
+    "I choose people who choose me too.",
+    "I notice how I feel around someone, and I trust it.",
+    "I can be myself from the very first hello.",
+    "I respect my boundaries, and I say them out loud.",
+    "I do not chase love that keeps running away.",
+    "I let good people get to know the real me.",
+    "I look for honesty, respect and laughter.",
+    "It is safe to take things slowly.",
+    "I can walk away from what hurts me.",
+    "I welcome new connections with a relaxed heart.",
+    "I let myself receive care without feeling guilty.",
+    "I deserve a love where I can rest."
+  ], "repeat_pause": 6.0},
+  {"title": "Part 3: Loving the people close to me", "scene": "park", "outfit": "casual", "mood": "calm", "affirmations": [
+    "I listen to understand, not just to answer.",
+    "I share what is on my mind before it turns into distance.",
+    "I say sorry when I am wrong.",
+    "I notice the little things people do for me.",
+    "I give my full attention to the people I love.",
+    "We can disagree and still be gentle with each other.",
+    "I give love freely, without losing myself.",
+    "I tell people what they mean to me.",
+    "I make room for other people to grow and change.",
+    "Trust grows through the small things I do each day.",
+    "I bring patience into my relationships.",
+    "I celebrate the happiness of the people around me.",
+    "I am loving, I am loved, and I am at peace."
+  ], "repeat_pause": 6.0},
+  {"title": "Visualise", "scene": "terrace", "outfit": "kurta_mustard", "lines": [
+    {"say": "Now let your eyes rest, and picture an ordinary evening filled with love.", "mood": "calm", "pose": "namaste", "pause": 3.0},
+    {"say": "Maybe you are with a partner, a friend, your family, or happily on your own.", "mood": "calm", "pose": "namaste", "pause": 3.0},
+    {"say": "Notice the light, the sounds, and how relaxed your body feels.", "mood": "calm", "pose": "namaste", "pause": 4.0},
+    {"say": "Nobody here needs you to be different. You are simply welcome.", "mood": "happy", "pose": "namaste", "pause": 4.0},
+    {"say": "Now think of one person who would love to hear from you. What kind words could you send them today?", "mood": "think", "pose": "think", "pause": 5.0},
+    {"say": "Keep those words. And say something just as kind to yourself.", "mood": "happy", "pause": 3.0}
+  ]},
+  {"title": "Close", "scene": "balcony", "lines": [
+    {"say": "Take a full breath in, let it go, and come back to the room.", "mood": "calm", "pose": "namaste", "pause": 2.0},
+    {"say": "Save this video for the days when your heart needs a little care.", "mood": "happy", "pause": 1.0},
+    {"say": "If you'd like affirmations about your own story, type your goal into ManifestAI. It writes them for you, and gives you a five minute practice for each day. The link is in the description.", "mood": "happy", "pause": 1.0},
+    {"say": "Thank you for spending this time with me. Be gentle with your heart. Bye for now.", "mood": "happy", "pose": "wave", "pause": 2.5}
+  ]}
+ ],
+ "thumb_part": 0
+}
