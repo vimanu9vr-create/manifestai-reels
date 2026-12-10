@@ -1,0 +1,34 @@
+{
+ "name": "ManifestAI_2026-12-10_reel-1",
+ "format": "story_affirmations",
+ "title": "\"LOVE YOU, BYE\"\nTO MY BOSS.",
+ "outfit": {"preset": "pajamas", "c1": [0.45, 0.62, 0.86], "hair": "open"},
+ "story": {
+  "moment": "2 AM: Asha is awake replaying the work call she ended with 'love you, bye' to her boss",
+  "want": "to let one awkward moment go and sleep",
+  "stakes": "a whole night lost, and dreading work tomorrow",
+  "loop": "does she sleep, and what happens when she faces her boss?",
+  "payoff_shot": 7,
+  "app_turn": 2
+ },
+ "shots": [
+  {"text": "I told my boss \"love you.\" 2 AM, still awake.", "scene": "room_night", "mood": ["surprised", "tired"], "pose": "think",
+   "props": [{"type": "calendar", "text": ["2 AM"], "x": 900, "y": 620}], "emph": ["love", "boss", "awake"]},
+  {"text": "I tried overthinking affirmations like \"I am calm.\" But I wasn't calm.", "scene": "mirror", "mood": ["calm", "tired"], "pose": "namaste",
+   "props": [{"type": "thought", "text": "I AM\nCALM", "faded": true, "x": 760, "y": 320}], "emph": ["overthinking", "affirmations", "wasn't"]},
+  {"text": "So I typed what really happened into ManifestAI.", "scene": "phone", "mood": "think", "pose": "wave",
+   "props": [{"type": "app", "screen": "type", "typed": "Stop replaying the awkward thing I said to my boss and sleep"}], "emph": ["really", "ManifestAI"]},
+  {"text": "It wrote three lines about my life. I said them slowly:", "scene": "phone", "mood": "surprised", "pose": "wave",
+   "props": [{"type": "app", "screen": "anchor", "line": "One awkward moment is not who I am.", "more": ["I can laugh at this and let it go.", "Tonight, I choose sleep over the replay."]}], "emph": ["three", "my"]},
+  {"text": "One awkward moment is not who I am.", "scene": "balcony", "mood": "calm", "pose": "namaste",
+   "props": [{"type": "card", "label": "1 / 3", "text": "One awkward moment is not who I am."}], "emph": ["awkward", "not"]},
+  {"text": "I can laugh at this and let it go.", "scene": "mirror", "mood": "happy", "pose": "down",
+   "props": [{"type": "card", "label": "2 / 3", "text": "I can laugh at this and let it go."}], "emph": ["laugh", "go"]},
+  {"text": "Tonight, I choose sleep over the replay.", "scene": "room_night", "mood": "calm", "pose": "namaste",
+   "props": [{"type": "card", "label": "3 / 3", "text": "Tonight, I choose sleep over the replay."}], "emph": ["sleep"]},
+  {"text": "Next morning, I joked about it first. My boss laughed too.", "scene": "office", "outfit": "office", "mood": "happy", "pose": "wave",
+   "props": [{"type": "sparkles"}], "emph": ["joked", "laughed"]},
+  {"text": "What are you still replaying? Type it into ManifestAI. Link in bio.", "scene": "phone", "outfit": "office", "mood": "happy", "pose": "wave",
+   "props": [{"type": "app", "screen": "type", "typed": "Let go of the thing I said today"}], "emph": ["replaying", "ManifestAI"]}
+ ]
+}
