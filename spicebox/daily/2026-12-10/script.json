@@ -1,0 +1,28 @@
+{
+ "name": "reel",
+ "style": "toon",
+ "format": "story",
+ "hook": {
+  "text": "You buy fresh dhaniya on Sunday, and by Wednesday it's slimy."
+ },
+ "beats": [
+  {
+   "text": "The problem is water, so don't wash it before storing."
+  },
+  {
+   "text": "Step one: pick out the yellow leaves and trim off the roots."
+  },
+  {
+   "text": "Step two: wrap it in a dry paper napkin or cotton cloth."
+  },
+  {
+   "text": "Step three: close it in a dabba, and keep it in the fridge."
+  },
+  {
+   "text": "And SpiceBox shows what you can cook with what's already at home."
+  },
+  {
+   "text": "How do you store your dhaniya? Comment below. Link in bio."
+  }
+ ]
+}

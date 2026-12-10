@@ -1,0 +1,34 @@
+{
+ "name": "reel",
+ "title": "DHANIYA ROTTING\nIN 3 DAYS?",
+ "story": {
+  "moment": "fresh dhaniya bought on Sunday is slimy by Wednesday",
+  "want": "dhaniya that stays fresh long enough to be used",
+  "payoff_shot": 3,
+  "app_turn": 5
+ },
+ "shots": [
+  {"text": "You buy fresh dhaniya on Sunday, and by Wednesday it's slimy.",
+   "scene": "street", "mood": ["happy", "sad"], "pose": "down",
+   "props": [{"type": "calendar", "text": ["SUN", "WED"], "switch": 0.5, "x": 900, "y": 620}], "emph": ["slimy"]},
+  {"text": "The problem is water, so don't wash it before storing.",
+   "scene": "kitchen", "mood": ["think", "surprised"], "pose": "think",
+   "props": [{"type": "thought", "text": "DON'T\nWASH!", "x": 800, "y": 620}], "emph": ["water", "don't"]},
+  {"text": "Step one: pick out the yellow leaves and trim off the roots.",
+   "scene": "terrace", "mood": "determined", "pose": "down",
+   "props": [{"type": "card", "label": "1 / 3", "text": "Remove yellow leaves, trim the roots"}], "emph": ["trim"]},
+  {"text": "Step two: wrap it in a dry paper napkin or cotton cloth.",
+   "scene": "terrace", "mood": "happy", "pose": "down",
+   "props": [{"type": "card", "label": "2 / 3", "text": "Wrap in a dry napkin or cotton cloth"}], "emph": ["dry"]},
+  {"text": "Step three: close it in a dabba, and keep it in the fridge.",
+   "scene": "kitchen", "mood": "happy", "pose": "down",
+   "props": [{"type": "card", "label": "3 / 3", "text": "Airtight dabba, into the fridge"}], "emph": ["dabba"]},
+  {"text": "And SpiceBox shows what you can cook with what's already at home.",
+   "scene": "phone", "mood": "happy", "pose": "down",
+   "props": [{"type": "app", "screen": "cook", "dishes": [{"name": "Dhaniya chutney", "have": true}, {"name": "Dal tadka + rice", "have": true}, {"name": "Hara bhara kabab", "missing": "palak"}]}],
+   "emph": ["SpiceBox"]},
+  {"text": "How do you store your dhaniya? Comment below. Link in bio.",
+   "scene": "phone", "mood": "happy", "pose": "wave",
+   "props": [{"type": "app", "screen": "cta"}], "emph": ["comment"]}
+ ]
+}
