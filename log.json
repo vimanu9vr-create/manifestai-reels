@@ -1800,7 +1800,144 @@
    }
   ]
  },
- {"date": "2026-12-10", "slot": "blog", "type": "blog", "keyword": "13 wishes ritual", "url": "https://vimanu9vr-create.github.io/manifestai-reels/posts/13-wishes-ritual.html"},
- {"date": "2026-12-10", "slot": "longform", "type": "long-form", "keyword": "love affirmations", "title": "10 Minute Love Affirmations | Self Worth, Trust & Healthy Love", "duration": 655.3, "youtube_id": "Wotkss21gyc", "folder": "longform/2026-12-10", "thumbnail_set": false, "commit": "47dfc50247599f5a74dc358510e160ee0b1465c8", "notes": "Custom thumbnail refused again: channel not phone-verified."},
- {"date": "2026-12-10", "slot": "reel-2", "reel_format": "affirmations", "keyword": "self love affirmations", "type": "reel", "folder": "daily/2026-12-10/reel-2", "hook": "Everyone's posting their best year. Do you feel behind again?", "format": "cartoon (build_toon + Kokoro af_heart)", "cta": "Which one did you need? ManifestAI can write the next one about your year. Link in bio. (app-try CTA; send line in caption)", "duration": 27.77, "instagram_media_id": "18160257331544010", "instagram_permalink": "https://www.instagram.com/reel/DgxSbCchaGj/", "youtube_id": "GPX5ZKb0NJE", "scenes": ["park", "room_morning", "mirror", "balcony", "cafe", "kitchen", "terrace", "phone"], "outfits": ["kurta_mustard", "kurta_mustard", "kurta_mustard", "kurta_mustard", "kurta_mustard", "kurta_mustard", "kurta_mustard", "kurta_mustard"], "clips": [], "commit": "33e95ba20b4e2cfa232b594945def58e7466f70b", "notes": "Reel-1 of 2026-12-10 was built but not posted (commit dfccee3 says awaiting owner); not posted by this run. IG first publish 'still processing', not on account after 3 min, retried once -> posted once."}
+ {
+  "date": "2026-12-10",
+  "slot": "blog",
+  "type": "blog",
+  "keyword": "13 wishes ritual",
+  "url": "https://vimanu9vr-create.github.io/manifestai-reels/posts/13-wishes-ritual.html"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "longform",
+  "type": "long-form",
+  "keyword": "love affirmations",
+  "title": "10 Minute Love Affirmations | Self Worth, Trust & Healthy Love",
+  "duration": 655.3,
+  "youtube_id": "Wotkss21gyc",
+  "folder": "longform/2026-12-10",
+  "thumbnail_set": false,
+  "commit": "47dfc50247599f5a74dc358510e160ee0b1465c8",
+  "notes": "Custom thumbnail refused again: channel not phone-verified."
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "reel-2",
+  "reel_format": "affirmations",
+  "keyword": "self love affirmations",
+  "type": "reel",
+  "folder": "daily/2026-12-10/reel-2",
+  "hook": "Everyone's posting their best year. Do you feel behind again?",
+  "format": "cartoon (build_toon + Kokoro af_heart)",
+  "cta": "Which one did you need? ManifestAI can write the next one about your year. Link in bio. (app-try CTA; send line in caption)",
+  "duration": 27.77,
+  "instagram_media_id": "18160257331544010",
+  "instagram_permalink": "https://www.instagram.com/reel/DgxSbCchaGj/",
+  "youtube_id": "GPX5ZKb0NJE",
+  "scenes": [
+   "park",
+   "room_morning",
+   "mirror",
+   "balcony",
+   "cafe",
+   "kitchen",
+   "terrace",
+   "phone"
+  ],
+  "outfits": [
+   "kurta_mustard",
+   "kurta_mustard",
+   "kurta_mustard",
+   "kurta_mustard",
+   "kurta_mustard",
+   "kurta_mustard",
+   "kurta_mustard",
+   "kurta_mustard"
+  ],
+  "clips": [],
+  "commit": "33e95ba20b4e2cfa232b594945def58e7466f70b",
+  "notes": "Reel-1 of 2026-12-10 was built but not posted (commit dfccee3 says awaiting owner); not posted by this run. IG first publish 'still processing', not on account after 3 min, retried once -> posted once."
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "carousel",
+  "type": "carousel",
+  "keyword": "new year manifestation",
+  "secondary_keywords": [
+   "13 wishes ritual",
+   "manifest 2027"
+  ],
+  "folder": "daily/2026-12-10/carousel",
+  "posted_at_utc": "2026-12-10T17:14Z",
+  "hook": "Don't waste your 13 wishes. Copy these.",
+  "format": "carousel-list (10 slides, 13 copyable wishes in 4 groups + one test + dates, app on slide 6)",
+  "slides": 10,
+  "cta": "save for the night you write your 13 + send to the friend you'd open the last slip with + comment which number you'd want as your last slip",
+  "instagram_media_id": "18138303874775056",
+  "instagram_url": "https://www.instagram.com/p/DgxqlniDpN-/",
+  "commit": "a46c68f103e424ebdda429f22622b75cba450395",
+  "notes": "build_carousel.py now supports \\n in body for lists. Posted on first try.",
+  "photos": [
+   {
+    "id": 6037383,
+    "url": "https://www.pexels.com/photo/hand-putting-the-cigarette-in-the-ashtray-6037383/",
+    "by": "cottonbro studio",
+    "query": "person writing with pen on paper candle dark"
+   },
+   {
+    "id": 9931095,
+    "url": "https://www.pexels.com/photo/folded-colored-papers-inside-the-glass-jar-9931095/",
+    "by": "Capped X",
+    "query": "folded paper notes in glass jar"
+   },
+   {
+    "id": 7120920,
+    "url": "https://www.pexels.com/photo/a-woman-holding-a-notepad-and-a-pen-7120920/",
+    "by": "Pavel Danilyuk",
+    "query": "woman thinking holding pen and notebook"
+   },
+   {
+    "id": 6269897,
+    "url": "https://www.pexels.com/photo/woman-holding-cup-of-tea-in-a-kitchen-6269897/",
+    "by": "cottonbro studio",
+    "query": "woman standing by window with tea peaceful"
+   },
+   {
+    "id": 10681561,
+    "url": "https://www.pexels.com/photo/couple-walking-on-a-beach-full-of-snow-10681561/",
+    "by": "Денис и Катя Sakelari",
+    "query": "friends walking together from behind winter"
+   },
+   {
+    "id": 5902268,
+    "url": "https://www.pexels.com/photo/woman-texting-while-sitting-under-covers-on-sofa-5902268/",
+    "by": "kaboompics",
+    "query": "woman using smartphone on sofa cozy evening"
+   },
+   {
+    "id": 27086202,
+    "url": "https://www.pexels.com/photo/a-woman-sitting-at-a-table-with-her-laptop-27086202/",
+    "by": "Helena Lopes",
+    "query": "woman working at desk with laptop and notebook warm light"
+   },
+   {
+    "id": 31145676,
+    "url": "https://www.pexels.com/photo/cozy-bed-with-book-and-coffee-mug-31145676/",
+    "by": "Letícia Alvares",
+    "query": "cozy bed with book and coffee morning"
+   },
+   {
+    "id": 35894472,
+    "url": "https://www.pexels.com/photo/cozy-christmas-decor-with-fir-branches-and-candles-35894472/",
+    "by": "Darya Grey_Owl",
+    "query": "candle and fir branches on wooden table"
+   },
+   {
+    "id": 39572250,
+    "url": "https://www.pexels.com/photo/glowing-candle-with-wax-dripping-in-darkness-39572250/",
+    "by": "Jahra Tasfia Reza",
+    "query": "lit candles in dark cozy room"
+   }
+  ]
+ }
 ]
