@@ -102,5 +102,16 @@
   ],
   "notes": "New from PLAN.md #5 (#3 covered by 12-05 rajma-soak reel). Direct Zapier tools ignored connection_id (youtube_find_channel returned Manifest AI), so used execute_zapier_*_action with the SpiceBox connection_ids; channel verified as spicebox. Instagram first attempt 'still processing'; not live after 3 min, retried once OK. Waitlist 0 total / 0 last 24h.",
   "instagram_url": "https://www.instagram.com/reel/DguqC9HSIn_/"
+ },
+ {
+  "date": "2026-12-10",
+  "hook": "You buy fresh dhaniya on Sunday, and by Wednesday it's slimy.",
+  "folder": "spicebox/daily/2026-12-10",
+  "youtube_id": "aOhre8bqL4s",
+  "instagram_media_id": "",
+  "published": [
+   "youtube"
+  ],
+  "notes": "YouTube live; Instagram first attempt 'still processing', check pending."
  }
 ]
