@@ -108,10 +108,12 @@
   "hook": "You buy fresh dhaniya on Sunday, and by Wednesday it's slimy.",
   "folder": "spicebox/daily/2026-12-10",
   "youtube_id": "aOhre8bqL4s",
-  "instagram_media_id": "",
+  "instagram_media_id": "18104024480536220",
   "published": [
-   "youtube"
+   "youtube",
+   "instagram"
   ],
-  "notes": "YouTube live; Instagram first attempt 'still processing', check pending."
+  "notes": "New from PLAN.md #7 (#6 feature vote skipped: 12-04 reel already asked the same vote). Used execute_zapier_*_action with SpiceBox connection_ids; both accounts verified. Instagram first attempt 'still processing'; not live after 3 min, retried once OK. Waitlist 0 total / 0 last 24h.",
+  "instagram_url": "https://www.instagram.com/reel/DgxO3vWq_ym/"
  }
 ]
