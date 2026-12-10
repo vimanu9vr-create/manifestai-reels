@@ -12,7 +12,7 @@ carousel.json:
     {"title": "Want yours written for your goal?", "body": "ManifestAI — link in bio", "query": "sunrise", "cta": true}
   ]
 }
-3–10 slides. "query" describes what is VISIBLE. Writes slide_01.jpg ... and clips.json (Pexels photo credits).
+3–10 slides. "\\n" in a body starts a new paragraph (for lists). "query" describes what is VISIBLE. Writes slide_01.jpg ... and clips.json (Pexels photo credits).
 """
 import json, os, sys, urllib.request, urllib.parse, io
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
@@ -71,7 +71,7 @@ def slide(bg, s, idx, total, out):
     tf = ImageFont.truetype(BOLD, 92 if hook else 70)
     bf = ImageFont.truetype(SEMI, 46)
     title = s["title"].upper() if hook else s["title"]
-    tl = wrap(title, tf, 900); bl = wrap(s.get("body", ""), bf, 880) if s.get("body") else []
+    tl = wrap(title, tf, 900); bl = [l for para in s.get("body", "").split("\n") if para.strip() for l in wrap(para, bf, 880) + [""]][:-1]  # "\n" in body = new paragraph
     th, bh = tf.size * 1.18, bf.size * 1.32
     block = len(tl) * th + (40 + len(bl) * bh if bl else 0)
     y = (H - block) / 2 - (30 if hook else 0)
