@@ -1,22 +1,32 @@
 # Daily ManifestAI content — runbook
 
-## ⚠️ BOTH REELS ARE B-ROLL NOW, NOT CARTOON (owner, 2026-12-11) — overrides every "cartoon" / TOON.md line below
-The owner saw the 2026-12-11 cartoon reel-2 and said "content is not at all nice, change to b roll", and that the
-SCRIPT was the problem too, not only the visuals. From now on:
-- **Build every reel (reel-1 and reel-2) with `tools/build_story.py`** (Pexels portrait footage per line + Kokoro `af_heart`
-  + white captions). Do NOT use `build_toon.py` / TOON.md for daily reels. Needs `PEXELS_API_KEY` in the env (never commit it).
-- **Script style:** warm and simple, like a friend saying it to you at night: a soft question hook naming the desire →
-  "Say these … tonight, slowly" (keyword spoken) → five first-person lines that each START with "I" (the checker
-  requires it) → one CTA line naming ManifestAI + save/send. No made-up Asha stories, no "you're doing it wrong",
-  no fake-specific numbers. Worked example (passes QC): `daily/2026-12-11/reel-2b/script.json`.
-- `script.json` = `{"name", "format": "affirmations", "hook": {"text", "query"}, "beats": [{"text", "query"}…]}`;
-  `query` describes what is VISIBLE (a woman's face/action, light, place), never the meaning.
-- **Look at `_build/contact.jpg`:** every shot should show a person whose face/action fits the line, and the hook frame
-  must show a face (no curtains, empty fields, silhouettes). If not, change that beat's `query`, delete
-  `_build/rawNN.mp4` for that beat only, and rebuild (other clips are reused).
-- QC unchanged: `hook_check.py script` (SCRIPT OK) + `seo_check.py` (SEO OK). Log `"format": "b-roll (build_story + Kokoro af_heart)"`,
-  `clips` from clips.json (the builder won't reuse a logged clip id), no `scenes`/`outfits`.
-- Until told otherwise, use the `affirmations` structure for both reels and vary the desire (rotation list in format E below).
+## ⚠️ BOTH REELS: UPBEAT B-ROLL (owner, 2026-12-11) — overrides EVERYTHING below about format, tone, hooks and Asha
+Why: the owner said the reels "feel depressed", "no one is watching", "even I'm not watching", and followers are unfollowing
+(Instagram 109 → 104 in a week). Almost every hook since November opened on failure ("Rejected again", "You quit on day 4",
+"Broke by the 20th", "Left on read", "Do you feel behind again?"). The cartoon was retired the same day. The owner approved
+the upbeat style below and the first one posted: `daily/2026-12-11/reel-3/` (money affirmations, "rich era").
+- **Tone: hopeful, happy, aspirational, high energy.** Never open on pain, failure, loneliness, money stress, "you're doing it
+  wrong", "again", or a sad moment. No Asha stories, no lecturing. The older "drop them into the painful moment" hook advice
+  in §3 and the "stakes" rule NO LONGER APPLY. Every line should feel good to hear.
+- **Hooks (≤ 10 words), e.g.:** "This is your sign: 2027 is your year." · "Say this if you're ready for your rich era." ·
+  "Want to feel like the luckiest girl you know?" · "Your glow-up era starts tonight." Keyword spoken in the hook or line 2.
+- **Shape (`"format": "affirmations"`):** hook → "Five <keyword>. Say them out loud, like you already believe them." →
+  five first-person lines, each STARTING with "I" (checker requires it), ≤ 12 words, upbeat identity/feeling lines →
+  CTA naming ManifestAI + save/send ("Save this and say it every morning. Want yours personalised? ManifestAI, link in bio.").
+  25–32 s. No promises of results from the account ("this WILL make you rich"); first-person affirmations are fine.
+- **Build with `tools/build_story.py`** (not build_toon.py). Reel-level `"voice": "af_bella"`, `"speed": 1.08`, `"bright": true`.
+  Every line uses `"queries": [two searches]` so the picture changes every ~1.5 s. Queries describe what is VISIBLE and
+  BRIGHT: smiling/laughing women, friends, sunshine, travel, pools, celebrations, getting ready, cafés. Avoid night, beds,
+  sleeping, dark rooms, backs of heads, silhouettes, empty landscapes, hands-only shots.
+  Example script: `daily/2026-12-11/reel-3/script.json`. Needs `PEXELS_API_KEY` in the env (never commit it).
+- **Look at the build:** `ffmpeg -i <mp4> -vf "fps=16/<dur>,scale=216:384,tile=8x2" -frames:v 1 _build/contact16.jpg`, then
+  view it. Every frame bright, a happy face where possible, hook frame shows a face, picture fits the line. To fix one clip,
+  change that query in script.json and rebuild (the builder re-fetches only changed queries). Expect 1–3 fix rounds.
+- Rotate the desire daily (never the same two days or within the same day): money / rich era, lucky girl, new year 2027,
+  glow-up / confidence, self-love, love, dream job / success, travel / dream life, health & energy, gratitude.
+- Caption: keyword in the first line, the 5 lines listed, save + send line, 3–5 hashtags. QC unchanged: `hook_check.py script`
+  (SCRIPT OK) + `seo_check.py` (SEO OK). Log `"format": "b-roll upbeat (build_story + Kokoro af_bella)"`, `clips` from clips.json.
+- Weekly reminder to the owner: adding a trending sound in the Instagram app helps reach (the auto-post has voice only).
 
 **AUDIENCE: everyone worldwide, not only India (owner, 2026-12-02). See the Audience line below.**
 
