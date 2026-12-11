@@ -1,0 +1,181 @@
+{
+ "name": "ManifestAI_2026-12-11_reel-1",
+ "format": "story",
+ "title": "47 SCREENSHOTS.\nNOT YOURS.",
+ "outfit": "pajamas",
+ "story": {
+  "moment": "December 11th, 11 PM in bed, Asha has 47 screenshots saved for her 2027 vision board, none of them her own life",
+  "want": "a 2027 vision board she still looks at after January",
+  "stakes": "last year's board ended up behind the wardrobe by February",
+  "loop": "what goes on the board this time, and is it still up in February?",
+  "payoff_shot": 4,
+  "app_turn": 2
+ },
+ "shots": [
+  {
+   "text": "47 screenshots. Not one is your life.",
+   "scene": "room_night",
+   "mood": [
+    "think",
+    "sad"
+   ],
+   "pose": "phone",
+   "props": [
+    {
+     "type": "thought",
+     "text": "HER LIFE",
+     "faded": true,
+     "x": 860,
+     "y": 540
+    }
+   ],
+   "emph": [
+    "47",
+    "not"
+   ]
+  },
+  {
+   "text": "Last year's vision board? Behind the wardrobe by February.",
+   "scene": "desk",
+   "mood": [
+    "happy",
+    "tired"
+   ],
+   "pose": "down",
+   "props": [
+    {
+     "type": "calendar",
+     "text": [
+      "JAN",
+      "FEB"
+     ],
+     "switch": 0.5,
+     "x": 880,
+     "y": 560
+    }
+   ],
+   "emph": [
+    "vision board",
+    "february"
+   ]
+  },
+  {
+   "text": "But this time, you type what you want into ManifestAI.",
+   "scene": "phone",
+   "mood": "think",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "app",
+     "screen": "type",
+     "typed": "A 2027 that feels like mine. Calm mornings, my own plans, more yes to me."
+    }
+   ],
+   "emph": [
+    "actually",
+    "ManifestAI"
+   ]
+  },
+  {
+   "text": "It writes lines about your life. Not a stranger's.",
+   "scene": "phone",
+   "mood": "surprised",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "app",
+     "screen": "anchor",
+     "line": "My 2027 looks like my life, just braver.",
+     "more": [
+      "I keep my mornings for me.",
+      "I say yes to my own plans.",
+      "I am kind to myself."
+     ]
+    }
+   ],
+   "emph": [
+    "your",
+    "life"
+   ]
+  },
+  {
+   "text": "Next morning, you stick one line on the mirror and say it.",
+   "scene": "mirror",
+   "mood": [
+    "calm",
+    "happy"
+   ],
+   "pose": "namaste",
+   "props": [
+    {
+     "type": "sparkles"
+    }
+   ],
+   "emph": [
+    "one",
+    "say"
+   ]
+  },
+  {
+   "text": "Five minutes each morning, one small step. Day 12, still going.",
+   "scene": "phone",
+   "mood": [
+    "calm",
+    "determined"
+   ],
+   "pose": "phone",
+   "props": [
+    {
+     "type": "app",
+     "screen": "practice",
+     "days": 12
+    }
+   ],
+   "emph": [
+    "five minutes",
+    "12"
+   ]
+  },
+  {
+   "text": "February: your board is still up. You still read it.",
+   "scene": "room_morning",
+   "outfit": "casual",
+   "mood": "happy",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "calendar",
+     "text": [
+      "DEC 11",
+      "FEB 2"
+     ],
+     "switch": 0.5,
+     "x": 880,
+     "y": 560
+    }
+   ],
+   "emph": [
+    "still"
+   ]
+  },
+  {
+   "text": "Send this to your friend with 47 screenshots. ManifestAI, link in bio.",
+   "scene": "cafe",
+   "outfit": "casual",
+   "mood": "happy",
+   "pose": "wave",
+   "props": [
+    {
+     "type": "comment",
+     "text": "47 PICS?",
+     "x": 760,
+     "y": 470
+    }
+   ],
+   "emph": [
+    "send",
+    "ManifestAI"
+   ]
+  }
+ ]
+}
