@@ -119,27 +119,38 @@ def main():
     logp = os.path.join(ROOT, "log.json")
     if os.path.exists(logp):
         for e in json.load(open(logp)): used.update(c["id"] for c in e.get("clips", []))
+    # optional reel-level style (owner 2026-12-11: brighter, faster cuts): "voice", "speed", "bright": true
+    # optional per-beat "queries": [..] = several quick clips under one line (cut every ~1-2 s) instead of one "query"
+    voice_id, speed = sc.get("voice", VOICE), sc.get("speed", SPEED)
+    eqf = "eq=brightness=0.03:saturation=1.15:contrast=1.03" if sc.get("bright") else "eq=brightness=-0.06:saturation=0.9"
+    cache = {}
+    cp = os.path.join(wd, "clips.json")
+    if os.path.exists(cp): cache = {c.get("key"): c for c in json.load(open(cp))["clips"] if c.get("key")}
     credits, segs, voice = [], [], []
     for i, b in enumerate(beats):
-        a, sr = k.create(tts_text(b["text"]), voice=VOICE, speed=SPEED, lang="en-us")
+        a, sr = k.create(tts_text(b["text"]), voice=voice_id, speed=speed, lang="en-us")
         a = np.concatenate([np.zeros(int(0.12 * sr)), a, np.zeros(int(PAD * sr))])
         dur = len(a) / sr; voice.append(a)
         if i == 0: hook_seconds = round((len(a) / sr) - PAD, 2)   # time until the hook is fully spoken
-        raw = os.path.join(tmp, f"raw{i:02d}.mp4")
-        if offline: placeholder_clip(i, raw, dur)
-        elif os.path.exists(raw) and os.path.exists(os.path.join(wd, "clips.json")) and i < len(json.load(open(os.path.join(wd, "clips.json")))["clips"]):
-            c = json.load(open(os.path.join(wd, "clips.json")))["clips"][i]; credits.append(c); used.add(c["id"])
-        else: credits.append(pexels_clip(b["query"], dur, used, raw))
+        qs = b.get("queries") or [b["query"]]
         png = os.path.join(tmp, f"cap{i:02d}.png"); caption_png(b["text"], b["hook"], png)
-        seg = os.path.join(tmp, f"seg{i:02d}.mp4")
-        # fill 9:16, slow push-in so frame 0 is already moving, slight darken for text legibility
-        # fill 9:16 with 10% headroom and drift slowly so frame 0 is already moving; slight darken for legibility
-        vf = (f"[0:v]fps={FPS},scale={int(W*1.1)}:{int(H*1.1)}:force_original_aspect_ratio=increase,"
-              f"crop={W}:{H}:x='(iw-ow)/2':y='(ih-oh)*(0.15+0.7*t/{dur:.2f})',"
-              f"eq=brightness=-0.06:saturation=0.9[v];[v][1:v]overlay=0:0,format=yuv420p")
-        sh("ffmpeg", "-loglevel", "error", "-y", "-i", raw, "-loop", "1", "-i", png, "-filter_complex", vf,
-           "-t", f"{dur:.3f}", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", seg)
-        segs.append(seg)
+        part = dur / len(qs)
+        for j, q in enumerate(qs):
+            key = f"{i:02d}{j}"
+            raw = os.path.join(tmp, f"raw{key}.mp4")
+            if offline: placeholder_clip(i, raw, part)
+            elif os.path.exists(raw) and key in cache and cache[key].get("query") == q:
+                c = cache[key]; credits.append(c); used.add(c["id"])
+            else:
+                c = pexels_clip(q, part, used, raw); c["key"] = key; credits.append(c)
+            seg = os.path.join(tmp, f"seg{key}.mp4")
+            # fill 9:16 with 10% headroom and drift so frame 0 is already moving
+            vf = (f"[0:v]fps={FPS},scale={int(W*1.1)}:{int(H*1.1)}:force_original_aspect_ratio=increase,"
+                  f"crop={W}:{H}:x='(iw-ow)/2':y='(ih-oh)*(0.15+0.7*t/{part:.2f})',"
+                  f"{eqf}[v];[v][1:v]overlay=0:0,format=yuv420p")
+            sh("ffmpeg", "-loglevel", "error", "-y", "-i", raw, "-loop", "1", "-i", png, "-filter_complex", vf,
+               "-t", f"{part:.3f}", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", seg)
+            segs.append(seg)
     sr = 24000
     sf.write(os.path.join(tmp, "voice.wav"), np.concatenate(voice), sr)
     with open(os.path.join(tmp, "list.txt"), "w") as fh:

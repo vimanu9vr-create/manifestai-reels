@@ -1,0 +1,65 @@
+{
+ "name": "ManifestAI_sample_upbeat",
+ "format": "affirmations",
+ "voice": "af_bella",
+ "speed": 1.08,
+ "bright": true,
+ "hook": {
+  "text": "This is your sign: 2027 is your year.",
+  "queries": [
+   "happy woman laughing sunshine",
+   "woman spinning happy sunlight"
+  ]
+ },
+ "beats": [
+  {
+   "text": "Say these new year affirmations out loud, and smile while you say them.",
+   "queries": [
+    "woman smiling at camera bright room",
+    "woman laughing writing notebook sunlight"
+   ]
+  },
+  {
+   "text": "I am becoming the woman I always knew I could be.",
+   "queries": [
+    "confident woman walking city sunny",
+    "woman smiling getting ready mirror"
+   ]
+  },
+  {
+   "text": "I wake up excited for my own life.",
+   "queries": [
+    "woman smiling holding coffee morning sunlight",
+    "woman drinking coffee balcony sunrise"
+   ]
+  },
+  {
+   "text": "I attract people who love and support me.",
+   "queries": [
+    "friends laughing together outdoors sunny",
+    "women hugging laughing"
+   ]
+  },
+  {
+   "text": "I find something to celebrate in every month of 2027.",
+   "queries": [
+    "woman dancing confetti",
+    "friends sparklers celebration"
+   ]
+  },
+  {
+   "text": "I am so proud of who I'm becoming.",
+   "queries": [
+    "woman beach sunset arms open",
+    "woman smiling travel sunshine"
+   ]
+  },
+  {
+   "text": "Save this, and send it to someone who deserves a good 2027. ManifestAI, link in bio.",
+   "queries": [
+    "friends taking selfie laughing",
+    "woman smiling phone outdoors sunny"
+   ]
+  }
+ ]
+}
