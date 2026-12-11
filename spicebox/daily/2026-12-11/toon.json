@@ -1,0 +1,34 @@
+{
+ "name": "reel",
+ "title": "ONLY ALOO\nAND PYAZ?",
+ "story": {
+  "moment": "7 pm, Meera checks the sabzi basket: only aloo and pyaz left",
+  "want": "a proper sabzi tonight without going to the market",
+  "payoff_shot": 2,
+  "app_turn": 5
+ },
+ "shots": [
+  {"text": "Only aloo and pyaz in the basket, and nothing else at home?",
+   "scene": "kitchen", "mood": ["surprised", "think"], "pose": "think",
+   "props": [{"type": "thought", "text": "ALOO +\nPYAZ ?", "x": 800, "y": 620}], "emph": ["aloo", "pyaz"]},
+  {"text": "Skip the sabzi market today. That's three different sabzis already.",
+   "scene": "street", "mood": "determined", "pose": "wave",
+   "props": [{"type": "sparkles"}], "emph": ["three", "sabzis"]},
+  {"text": "One: sukhi aloo pyaz with jeera and haldi, perfect with roti.",
+   "scene": "kitchen", "mood": "happy", "pose": "down",
+   "props": [{"type": "card", "label": "1 / 3", "text": "Sukhi aloo pyaz, jeera + haldi"}], "emph": ["jeera", "haldi"]},
+  {"text": "Two: aloo rassa, a thin spicy gravy that loves hot puri.",
+   "scene": "terrace", "mood": "happy", "pose": "down",
+   "props": [{"type": "card", "label": "2 / 3", "text": "Aloo rassa with hot puri"}], "emph": ["rassa"]},
+  {"text": "Three: crispy aloo pyaz bhujia, thin slices tossed in a hot kadai.",
+   "scene": "kitchen", "mood": "surprised", "pose": "down",
+   "props": [{"type": "card", "label": "3 / 3", "text": "Crispy aloo pyaz bhujia"}], "emph": ["crispy"]},
+  {"text": "SpiceBox looks at what you have and shows what you can cook.",
+   "scene": "phone", "mood": "happy", "pose": "down",
+   "props": [{"type": "app", "screen": "cook", "dishes": [{"name": "Sukhi aloo pyaz", "have": true}, {"name": "Aloo rassa + puri", "have": true}, {"name": "Aloo pyaz bhujia", "have": true}]}],
+   "emph": ["SpiceBox"]},
+  {"text": "Which one is your favourite? Comment 1, 2 or 3. Link in bio.",
+   "scene": "phone", "mood": "happy", "pose": "wave",
+   "props": [{"type": "app", "screen": "cta"}], "emph": ["comment"]}
+ ]
+}

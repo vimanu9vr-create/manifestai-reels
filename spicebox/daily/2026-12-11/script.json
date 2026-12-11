@@ -1,0 +1,28 @@
+{
+ "name": "reel",
+ "style": "toon",
+ "format": "story",
+ "hook": {
+  "text": "Only aloo and pyaz in the basket, and nothing else at home?"
+ },
+ "beats": [
+  {
+   "text": "Skip the sabzi market today. That's three different sabzis already."
+  },
+  {
+   "text": "One: sukhi aloo pyaz with jeera and haldi, perfect with roti."
+  },
+  {
+   "text": "Two: aloo rassa, a thin spicy gravy that loves hot puri."
+  },
+  {
+   "text": "Three: crispy aloo pyaz bhujia, thin slices tossed in a hot kadai."
+  },
+  {
+   "text": "SpiceBox looks at what you have and shows what you can cook."
+  },
+  {
+   "text": "Which one is your favourite? Comment 1, 2 or 3. Link in bio."
+  }
+ ]
+}
