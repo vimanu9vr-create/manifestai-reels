@@ -1992,5 +1992,45 @@
   "youtube_id": "G7bfVuGIrEI",
   "folder": "longform/2026-12-11",
   "thumbnail_set": false
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "reel-2",
+  "reel_format": "story_affirmations",
+  "keyword": "lucky girl affirmations",
+  "type": "reel",
+  "folder": "daily/2026-12-11/reel-2",
+  "hook": "Lucky girl affirmations don't survive this Friday.",
+  "format": "cartoon (build_toon + Kokoro af_heart)",
+  "cta": "Save this for your next unlucky Friday. ManifestAI, link in bio. (save CTA)",
+  "duration": 36.69,
+  "instagram_media_id": "17949559023373823",
+  "instagram_permalink": "https://www.instagram.com/reel/Dgz3LCkNDW2/",
+  "youtube_id": "tGLEjxscK1k",
+  "scenes": [
+   "street",
+   "office",
+   "phone",
+   "phone",
+   "cafe",
+   "park",
+   "terrace",
+   "balcony",
+   "phone"
+  ],
+  "outfits": [
+   "office",
+   "office",
+   "office",
+   "office",
+   "office",
+   "office",
+   "office",
+   "office",
+   "office"
+  ],
+  "clips": [],
+  "commit": "7e3f233a8e16edc5366cd8fbbc8921a768fba396",
+  "notes": "Remake of the 12-09 lucky girl winner (1,059 YT views) with a new moment (bad Friday). Hook trimmed once (3.6s->under 3.5s). IG 'still processing' on first try; not on account after 3 min, retried once, posted."
  }
 ]
