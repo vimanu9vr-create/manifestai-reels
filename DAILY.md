@@ -1,5 +1,23 @@
 # Daily ManifestAI content — runbook
 
+## ⚠️ BOTH REELS ARE B-ROLL NOW, NOT CARTOON (owner, 2026-12-11) — overrides every "cartoon" / TOON.md line below
+The owner saw the 2026-12-11 cartoon reel-2 and said "content is not at all nice, change to b roll", and that the
+SCRIPT was the problem too, not only the visuals. From now on:
+- **Build every reel (reel-1 and reel-2) with `tools/build_story.py`** (Pexels portrait footage per line + Kokoro `af_heart`
+  + white captions). Do NOT use `build_toon.py` / TOON.md for daily reels. Needs `PEXELS_API_KEY` in the env (never commit it).
+- **Script style:** warm and simple, like a friend saying it to you at night: a soft question hook naming the desire →
+  "Say these … tonight, slowly" (keyword spoken) → five first-person lines that each START with "I" (the checker
+  requires it) → one CTA line naming ManifestAI + save/send. No made-up Asha stories, no "you're doing it wrong",
+  no fake-specific numbers. Worked example (passes QC): `daily/2026-12-11/reel-2b/script.json`.
+- `script.json` = `{"name", "format": "affirmations", "hook": {"text", "query"}, "beats": [{"text", "query"}…]}`;
+  `query` describes what is VISIBLE (a woman's face/action, light, place), never the meaning.
+- **Look at `_build/contact.jpg`:** every shot should show a person whose face/action fits the line, and the hook frame
+  must show a face (no curtains, empty fields, silhouettes). If not, change that beat's `query`, delete
+  `_build/rawNN.mp4` for that beat only, and rebuild (other clips are reused).
+- QC unchanged: `hook_check.py script` (SCRIPT OK) + `seo_check.py` (SEO OK). Log `"format": "b-roll (build_story + Kokoro af_heart)"`,
+  `clips` from clips.json (the builder won't reuse a logged clip id), no `scenes`/`outfits`.
+- Until told otherwise, use the `affirmations` structure for both reels and vary the desire (rotation list in format E below).
+
 **AUDIENCE: everyone worldwide, not only India (owner, 2026-12-02). See the Audience line below.**
 
 ## What's working (updated 2026-12-07)

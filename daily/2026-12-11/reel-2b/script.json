@@ -1,0 +1,38 @@
+{
+ "name": "ManifestAI_2026-12-11_reel-2b",
+ "format": "affirmations",
+ "hook": {
+  "text": "Want to feel like the luckiest girl you know?",
+  "query": "woman laughing portrait golden hour"
+ },
+ "beats": [
+  {
+   "text": "Say these lucky girl affirmations tonight, slowly, like you mean them.",
+   "query": "woman bed night lamp cozy"
+  },
+  {
+   "text": "I find good things easily, even on ordinary days.",
+   "query": "woman walking city smiling"
+  },
+  {
+   "text": "I'm always in the right place at the right time.",
+   "query": "woman laughing friends cafe"
+  },
+  {
+   "text": "I walk through every door that opens for me.",
+   "query": "woman walking into sunlight smiling"
+  },
+  {
+   "text": "I notice the little wins, and they keep coming.",
+   "query": "hands coffee cup morning sunlight"
+  },
+  {
+   "text": "I am the luckiest girl I know, and it feels natural.",
+   "query": "happy woman dancing in sunlight"
+  },
+  {
+   "text": "Want lines written for your life? Try ManifestAI. Save this for tonight.",
+   "query": "woman phone bed smiling night"
+  }
+ ]
+}

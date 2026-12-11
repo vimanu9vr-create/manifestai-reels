@@ -1,4 +1,5 @@
-# Cartoon reels (reel-1 and reel-2)
+# Cartoon reels — RETIRED for daily reels (owner, 2026-12-11)
+**Daily reels are B-roll now (see the top of DAILY.md). Keep this file only for reference; don't build daily reels with build_toon.py.**
 
 Both daily reels are cartoon reels built with `tools/build_toon.py`: our own character **Asha** (teal kurta, pink dupatta,
 hair bun) in drawn scenes, Kokoro `af_heart` narration, and big 1–2 word captions that pop in time with the voice
