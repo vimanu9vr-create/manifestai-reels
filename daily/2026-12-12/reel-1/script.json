@@ -1,0 +1,65 @@
+{
+ "name": "ManifestAI_2026-12-12_reel-1",
+ "format": "affirmations",
+ "voice": "af_bella",
+ "speed": 1.08,
+ "bright": true,
+ "hook": {
+  "text": "Say this if you're ready for your rich era.",
+  "queries": [
+   "woman sunglasses smiling luxury closeup",
+   "woman smiling shopping bags street"
+  ]
+ },
+ "beats": [
+  {
+   "text": "Five money affirmations. Say them out loud, like you already believe them.",
+   "queries": [
+    "woman smiling mirror getting ready",
+    "woman laughing coffee cafe sunlight"
+   ]
+  },
+  {
+   "text": "I am a magnet for money and good opportunities.",
+   "queries": [
+    "woman working laptop smiling bright office",
+    "woman celebrating laptop success excited"
+   ]
+  },
+  {
+   "text": "I love money, and money loves me back.",
+   "queries": [
+    "woman counting money smiling",
+    "woman happy online shopping phone"
+   ]
+  },
+  {
+   "text": "I make smart, calm choices with every bit I earn.",
+   "queries": [
+    "woman writing planner coffee sunlight",
+    "woman smiling calculator desk"
+   ]
+  },
+  {
+   "text": "I deserve a rich, easy, beautiful life.",
+   "queries": [
+    "woman relaxing pool luxury resort",
+    "woman champagne terrace sunset"
+   ]
+  },
+  {
+   "text": "I am becoming the richest version of me.",
+   "queries": [
+    "woman smiling airplane window travel",
+    "woman convertible car happy"
+   ]
+  },
+  {
+   "text": "Save this and say it every morning. Want yours personalised? ManifestAI, link in bio.",
+   "queries": [
+    "woman smiling phone sunlight",
+    "happy woman smiling phone outdoors"
+   ]
+  }
+ ]
+}
