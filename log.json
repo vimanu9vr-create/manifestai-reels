@@ -2032,5 +2032,72 @@
   "clips": [],
   "commit": "7e3f233a8e16edc5366cd8fbbc8921a768fba396",
   "notes": "Remake of the 12-09 lucky girl winner (1,059 YT views) with a new moment (bad Friday). Hook trimmed once (3.6s->under 3.5s). IG 'still processing' on first try; not on account after 3 min, retried once, posted."
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "reel-2b",
+  "reel_format": "affirmations",
+  "keyword": "lucky girl affirmations",
+  "type": "reel",
+  "folder": "daily/2026-12-11/reel-2b",
+  "hook": "Want to feel like the luckiest girl you know?",
+  "format": "b-roll (build_story + Kokoro af_heart)",
+  "cta": "Want lines written for your life? Try ManifestAI. Save this for tonight. (save + send in caption)",
+  "duration": 28.53,
+  "instagram_media_id": "17902848498399089",
+  "instagram_permalink": "https://www.instagram.com/reel/Dgz6WQaSK8G/",
+  "youtube_id": "Rgz2t1t6eGg",
+  "clips": [
+   {
+    "id": 19155830,
+    "url": "https://www.pexels.com/video/pexels-meetup-berlin-november-model-04-19155830/",
+    "by": "Naro K",
+    "query": "woman laughing portrait golden hour"
+   },
+   {
+    "id": 6940834,
+    "url": "https://www.pexels.com/video/a-woman-combing-her-hair-while-sitting-on-the-bed-6940834/",
+    "by": "cottonbro studio",
+    "query": "woman bed night lamp cozy"
+   },
+   {
+    "id": 29375545,
+    "url": "https://www.pexels.com/video/stylish-woman-walking-outdoors-with-coffee-29375545/",
+    "by": "iddea photo",
+    "query": "woman walking city smiling"
+   },
+   {
+    "id": 6602066,
+    "url": "https://www.pexels.com/video/woman-talking-to-a-person-inside-a-coffee-shop-6602066/",
+    "by": "Pavel Danilyuk",
+    "query": "woman laughing friends cafe"
+   },
+   {
+    "id": 6565395,
+    "url": "https://www.pexels.com/video/fashionable-young-woman-posing-in-winter-clothes-6565395/",
+    "by": "Tim Douglas",
+    "query": "woman walking into sunlight smiling"
+   },
+   {
+    "id": 36124880,
+    "url": "https://www.pexels.com/video/cozy-cafe-coffee-pouring-experience-36124880/",
+    "by": "Letícia Alvares",
+    "query": "hands coffee cup morning sunlight"
+   },
+   {
+    "id": 7846000,
+    "url": "https://www.pexels.com/video/woman-is-dancing-7846000/",
+    "by": "Leeloo The First",
+    "query": "happy woman dancing in sunlight"
+   },
+   {
+    "id": 6598883,
+    "url": "https://www.pexels.com/video/a-woman-texting-while-lying-on-the-bed-6598883/",
+    "by": "Hanna Pad",
+    "query": "woman phone bed smiling night"
+   }
+  ],
+  "commit": "7fee79dc1a74c7272d22d2f079bc5c78877cd2df",
+  "notes": "Owner disliked the cartoon reel-2 (content and visuals) and asked for B-roll; posted as an extra reel, cartoon kept up (owner: don't delete). From now on both reels are B-roll (DAILY.md top). IG 'still processing' first try, retried once, posted once."
  }
 ]
