@@ -1,0 +1,231 @@
+{
+ "name": "ManifestAI_Session_2026-12-11_study",
+ "thumb": [
+  "STUDY",
+  "AFFIRMATIONS"
+ ],
+ "thumb_badge": "10 MIN",
+ "outfit": "student",
+ "thumb_part": 0,
+ "parts": [
+  {
+   "title": "Welcome",
+   "scene": "desk",
+   "lines": [
+    {
+     "say": "Hi, and welcome. This is your ten minute study and exam affirmations session.",
+     "mood": "happy",
+     "pause": 1.0,
+     "pose": "wave"
+    },
+    {
+     "say": "Put your books to one side for a moment, and sit comfortably. You can close your eyes if you like.",
+     "mood": "calm",
+     "pause": 1.5
+    },
+    {
+     "say": "I will say each affirmation twice. Then it's your turn. Say it out loud, or quietly in your mind.",
+     "mood": "happy",
+     "pause": 1.0
+    },
+    {
+     "say": "These ten minutes are a short break for your mind, so you can return to your work feeling clear.",
+     "mood": "calm",
+     "pause": 1.5,
+     "pose": "namaste"
+    }
+   ]
+  },
+  {
+   "title": "Breathe",
+   "scene": "desk",
+   "lines": [
+    {
+     "say": "Let's start with three slow breaths.",
+     "mood": "calm",
+     "pause": 1.0,
+     "pose": "namaste"
+    },
+    {
+     "say": "Breathe in through your nose. One, two, three, four.",
+     "mood": "calm",
+     "pause": 1.5,
+     "pose": "namaste",
+     "hint": "Breathe in"
+    },
+    {
+     "say": "And slowly breathe out.",
+     "mood": "calm",
+     "pause": 4.0,
+     "pose": "namaste",
+     "hint": "Breathe out"
+    },
+    {
+     "say": "Again. Breathe in, and let your jaw and shoulders relax.",
+     "mood": "calm",
+     "pause": 3.0,
+     "pose": "namaste",
+     "hint": "Breathe in"
+    },
+    {
+     "say": "And breathe out.",
+     "mood": "calm",
+     "pause": 4.0,
+     "pose": "namaste",
+     "hint": "Breathe out"
+    },
+    {
+     "say": "One last time. Breathe in focus.",
+     "mood": "calm",
+     "pause": 3.0,
+     "pose": "namaste",
+     "hint": "Breathe in"
+    },
+    {
+     "say": "And breathe out any pressure you are carrying.",
+     "mood": "calm",
+     "pause": 4.0,
+     "pose": "namaste",
+     "hint": "Breathe out"
+    },
+    {
+     "say": "Good. Let's begin.",
+     "mood": "happy",
+     "pause": 1.5
+    }
+   ]
+  },
+  {
+   "title": "Part 1: My mind is clear and focused",
+   "scene": "desk",
+   "mood": "determined",
+   "repeat_pause": 6.0,
+   "affirmations": [
+    "My mind is clear, calm and ready to learn.",
+    "I give my full attention to one thing at a time.",
+    "I start my study sessions easily, even when I don't feel like it.",
+    "Small, steady steps of study add up every day.",
+    "I can put my phone away and stay with my work.",
+    "When my mind wanders, I gently bring it back.",
+    "I take short breaks, and I return refreshed.",
+    "I plan my time, and I trust my plan.",
+    "I am patient with myself while I learn.",
+    "Hard topics become easier each time I practise them.",
+    "I am allowed to ask for help when I need it.",
+    "I study to understand, not just to finish.",
+    "Today, I show up for my future self."
+   ]
+  },
+  {
+   "title": "Part 2: I learn with ease",
+   "scene": "classroom",
+   "mood": "happy",
+   "repeat_pause": 6.0,
+   "affirmations": [
+    "I am a capable learner.",
+    "My brain grows stronger every time I practise.",
+    "I remember what I study, and I recall it when I need it.",
+    "Mistakes show me what to practise next.",
+    "I am curious, and curiosity makes learning easier.",
+    "I can understand difficult ideas when I go one step at a time.",
+    "Every page I read builds my knowledge.",
+    "I compare myself only to who I was yesterday.",
+    "My effort matters more than how fast I learn.",
+    "I explain things in my own words, and that helps me remember.",
+    "I enjoy the feeling of finally understanding something.",
+    "I am proud of the work I have already done.",
+    "I believe I can improve in every subject I practise."
+   ]
+  },
+  {
+   "title": "Part 3: Calm and confident on exam day",
+   "scene": "path",
+   "mood": "calm",
+   "repeat_pause": 6.0,
+   "affirmations": [
+    "I walk into my exam calm and prepared.",
+    "I have done the work, and I trust what I know.",
+    "I read each question slowly and carefully.",
+    "If I feel nervous, I breathe, and I carry on.",
+    "A difficult question does not shake my confidence.",
+    "I answer what I know first, and come back to the rest.",
+    "My mind stays clear under pressure.",
+    "I manage my time calmly from start to finish.",
+    "I give my best, and my best is enough.",
+    "One exam does not decide my worth.",
+    "I am more than any grade or score.",
+    "Whatever the result, I keep learning and growing.",
+    "I am ready, and I believe in myself."
+   ]
+  },
+  {
+   "title": "Visualise",
+   "scene": "classroom",
+   "lines": [
+    {
+     "say": "Now let your eyes rest, and picture the day of your next exam or test.",
+     "mood": "calm",
+     "pause": 3.0,
+     "pose": "namaste"
+    },
+    {
+     "say": "See yourself arriving early, with everything you need, feeling steady.",
+     "mood": "calm",
+     "pause": 3.0,
+     "pose": "namaste"
+    },
+    {
+     "say": "You sit down, take one slow breath, and turn over the first page.",
+     "mood": "calm",
+     "pause": 4.0,
+     "pose": "namaste"
+    },
+    {
+     "say": "You see a question you know. Your hand moves easily. You feel calm and focused.",
+     "mood": "happy",
+     "pause": 4.0,
+     "pose": "namaste"
+    },
+    {
+     "say": "Now think of the next small study step you could take today. What is it?",
+     "mood": "think",
+     "pause": 5.0,
+     "pose": "think"
+    },
+    {
+     "say": "Hold that step in your mind. It is enough for today.",
+     "mood": "happy",
+     "pause": 3.0
+    }
+   ]
+  },
+  {
+   "title": "Close",
+   "scene": "desk",
+   "lines": [
+    {
+     "say": "Take a full breath in, let it go, and come back to the room.",
+     "mood": "calm",
+     "pause": 2.0,
+     "pose": "namaste"
+    },
+    {
+     "say": "Save this video, and play it before you study or on the morning of an exam.",
+     "mood": "happy",
+     "pause": 1.0
+    },
+    {
+     "say": "If you'd like affirmations about your own goals, type them into ManifestAI. It writes them for you, and gives you a five minute practice for each day. The link is in the description.",
+     "mood": "happy",
+     "pause": 1.0
+    },
+    {
+     "say": "Thank you for spending this time with me. You've got this. Good luck, and bye for now.",
+     "mood": "happy",
+     "pause": 2.5,
+     "pose": "wave"
+    }
+   ]
+  }
+ ]
+}
