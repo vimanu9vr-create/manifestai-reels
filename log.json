@@ -1939,5 +1939,40 @@
     "query": "lit candles in dark cozy room"
    }
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "reel-1",
+  "reel_format": "story",
+  "keyword": "vision board",
+  "type": "reel",
+  "folder": "daily/2026-12-11/reel-1",
+  "hook": "47 screenshots. Not one is your life.",
+  "format": "cartoon (build_toon + Kokoro af_heart)",
+  "cta": "Send this to your friend with 47 screenshots. ManifestAI, link in bio. (send CTA)",
+  "duration": 31.47,
+  "instagram_media_id": "18137165078492396",
+  "youtube_id": "BKQWxltZO88",
+  "scenes": [
+   "room_night",
+   "desk",
+   "phone",
+   "phone",
+   "mirror",
+   "phone",
+   "room_morning",
+   "cafe"
+  ],
+  "outfits": [
+   "pajamas",
+   "pajamas",
+   "pajamas",
+   "pajamas",
+   "pajamas",
+   "pajamas",
+   "casual",
+   "casual"
+  ],
+  "clips": []
  }
 ]
