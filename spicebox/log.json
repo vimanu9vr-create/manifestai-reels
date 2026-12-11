@@ -115,5 +115,18 @@
   ],
   "notes": "New from PLAN.md #7 (#6 feature vote skipped: 12-04 reel already asked the same vote). Used execute_zapier_*_action with SpiceBox connection_ids; both accounts verified. Instagram first attempt 'still processing'; not live after 3 min, retried once OK. Waitlist 0 total / 0 last 24h.",
   "instagram_url": "https://www.instagram.com/reel/DgxO3vWq_ym/"
+ },
+ {
+  "date": "2026-12-11",
+  "hook": "Only aloo and pyaz in the basket, and nothing else at home?",
+  "folder": "spicebox/daily/2026-12-11",
+  "youtube_id": "XpaD7Zz_NFE",
+  "instagram_media_id": "17960940051292325",
+  "published": [
+   "youtube",
+   "instagram"
+  ],
+  "notes": "New from PLAN.md #8. Used execute_zapier_*_action with SpiceBox connection_ids; both accounts verified (spicebox / spicebox.app). Instagram first attempt 'still processing'; not live after 3 min, retried once OK. Waitlist 0 total / 0 last 24h.",
+  "instagram_url": "https://www.instagram.com/reel/Dgzz-QVh2Jc/"
  }
 ]
