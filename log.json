@@ -2230,5 +2230,85 @@
   ],
   "commit": "c192d278f6ed6e1d3713ea5da4f38fee5970e7df",
   "notes": "First reel in the owner-approved upbeat style (owner: content felt depressing, followers 109->104). Owner said 'post now'. YouTube upload throttled by Zapier twice; not on channel yet."
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "carousel",
+  "type": "carousel",
+  "keyword": "new year affirmations",
+  "secondary_keywords": [
+   "manifest 2027",
+   "positive affirmations"
+  ],
+  "folder": "daily/2026-12-11/carousel",
+  "hook": "Same 2027 goals. Words you'll actually love saying.",
+  "format": "before-after rewrite (resolutions -> new year affirmations), upbeat",
+  "cta": "save for New Year's Eve + send to the friend you'd write 2027 goals with + comment which resolution you're rewriting first",
+  "slides": 10,
+  "instagram_media_id": "18135487912893930",
+  "instagram_permalink": "https://www.instagram.com/p/Dg0PZYijP85/",
+  "commit": "d4a57415df9ae8c4b20fe818913833e47a102aec",
+  "photos": [
+   {
+    "id": 7578513,
+    "url": "https://www.pexels.com/photo/asian-woman-writing-in-diary-on-urban-bench-7578513/",
+    "by": "John Diez",
+    "query": "smiling woman writing in notebook sunlight"
+   },
+   {
+    "id": 8532783,
+    "url": "https://www.pexels.com/photo/woman-holding-a-mug-8532783/",
+    "by": "Hanna Pad",
+    "query": "happy woman holding coffee cup by bright window"
+   },
+   {
+    "id": 8770417,
+    "url": "https://www.pexels.com/photo/happy-woman-in-black-active-wear-running-on-park-8770417/",
+    "by": "Gustavo Fring",
+    "query": "woman jogging smiling sunny park"
+   },
+   {
+    "id": 6567276,
+    "url": "https://www.pexels.com/photo/young-woman-smiling-with-bright-gift-bags-6567276/",
+    "by": "Tim Douglas",
+    "query": "happy woman with shopping bags smiling street"
+   },
+   {
+    "id": 39598425,
+    "url": "https://www.pexels.com/photo/portrait-of-smiling-woman-in-denim-jacket-at-night-39598425/",
+    "by": "Elka Elias",
+    "query": "confident woman smiling portrait outdoors"
+   },
+   {
+    "id": 7242745,
+    "url": "https://www.pexels.com/photo/cheerful-ethnic-woman-with-smartphone-having-lunch-in-street-cafe-7242745/",
+    "by": "Blue Bird",
+    "query": "woman smiling looking at phone cafe"
+   },
+   {
+    "id": 13027642,
+    "url": "https://www.pexels.com/photo/friends-spending-time-together-13027642/",
+    "by": "Camilo Ospina",
+    "query": "friends laughing together outdoors sunny"
+   },
+   {
+    "id": 3807632,
+    "url": "https://www.pexels.com/photo/photo-of-woman-in-gray-tank-top-while-sitting-on-bed-3807632/",
+    "by": "Andrea Piacquadio",
+    "query": "woman stretching morning sunlight bedroom"
+   },
+   {
+    "id": 6953878,
+    "url": "https://www.pexels.com/photo/joyful-young-ethnic-lady-taking-notes-during-work-in-radio-station-6953878/",
+    "by": "George Milton",
+    "query": "happy young woman writing in planner at table"
+   },
+   {
+    "id": 5779172,
+    "url": "https://www.pexels.com/photo/family-celebrating-christmas-5779172/",
+    "by": "Nicole Michalou",
+    "query": "friends celebrating sparklers new year"
+   }
+  ]
  }
 ]
