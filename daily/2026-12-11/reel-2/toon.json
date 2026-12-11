@@ -1,0 +1,30 @@
+{
+ "name": "ManifestAI_2026-12-11_reel-2",
+ "format": "story_affirmations",
+ "title": "LUCKY GIRL?\nNOT THIS FRIDAY",
+ "outfit": "office",
+ "story": {
+  "moment": "Friday morning: missed bus, spilled coffee, Asha calls herself unlucky before 9 AM",
+  "want": "to stop letting one bad morning ruin her whole day"
+ },
+ "shots": [
+  {"text": "Lucky girl affirmations don't survive this Friday.", "scene": "street", "mood": ["happy", "sad"], "pose": "phone",
+   "props": [{"type": "calendar", "text": ["FRI 8 AM", "FRI 9 AM"], "switch": 0.5, "x": 880, "y": 640}], "emph": ["lucky", "Friday"]},
+  {"text": "Missed bus, spilled coffee, and I kept saying \"everything works out for me.\"", "scene": "office", "mood": ["think", "tired"], "pose": "namaste",
+   "props": [{"type": "thought", "text": "WORKS OUT\nFOR ME", "faded": true, "x": 760, "y": 320}], "emph": ["spilled", "everything"]},
+  {"text": "So at lunch, I typed what I really wanted into ManifestAI.", "scene": "phone", "mood": "think", "pose": "wave",
+   "props": [{"type": "app", "screen": "type", "typed": "Stop letting one bad morning ruin my whole day"}], "emph": ["really", "ManifestAI"]},
+  {"text": "It wrote three lucky girl affirmations about my real day:", "scene": "phone", "mood": "surprised", "pose": "wave",
+   "props": [{"type": "app", "screen": "anchor", "line": "Good things still find me, even on messy days.", "more": ["One moment doesn't decide my day.", "I say what goes right out loud."]}], "emph": ["three", "real"]},
+  {"text": "Good things still find me, even on messy days.", "scene": "cafe", "mood": "calm", "pose": "namaste",
+   "props": [{"type": "card", "label": "1 / 3", "text": "Good things still find me, even on messy days."}], "emph": ["still", "messy"]},
+  {"text": "One bad moment doesn't get to decide my whole day.", "scene": "park", "mood": "determined", "pose": "down",
+   "props": [{"type": "card", "label": "2 / 3", "text": "One bad moment doesn't get to decide my whole day."}], "emph": ["one", "whole"]},
+  {"text": "I notice what goes right, and I say it out loud.", "scene": "terrace", "mood": "happy", "pose": "namaste",
+   "props": [{"type": "card", "label": "3 / 3", "text": "I notice what goes right, and I say it out loud."}], "emph": ["right", "loud"]},
+  {"text": "By 6 PM I'd counted five good things. Then I texted my friend: dinner?", "scene": "balcony", "mood": "happy", "pose": "phone",
+   "props": [{"type": "sparkles"}], "emph": ["five", "dinner"]},
+  {"text": "Save this for your next unlucky Friday. ManifestAI, link in bio.", "scene": "phone", "mood": "happy", "pose": "wave",
+   "props": [{"type": "app", "screen": "done", "days": 3, "action": "Say one good thing out loud."}], "emph": ["save", "ManifestAI"]}
+ ]
+}
