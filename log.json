@@ -2429,5 +2429,103 @@
   "thumbnail_set": false,
   "commit": "02335ac38c53b027593be33732b85bbe611c47f1",
   "notes": "Custom thumbnail refused again: channel not phone-verified."
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "reel-2",
+  "reel_format": "affirmations",
+  "keyword": "dream life affirmations",
+  "type": "reel",
+  "folder": "daily/2026-12-12/reel-2",
+  "hook": "Want to wake up in your dream life?",
+  "format": "b-roll upbeat (build_story + Kokoro af_bella)",
+  "cta": "Send this to the friend you'd travel the world with. Want yours personalised? ManifestAI, link in bio. (save + send in caption)",
+  "duration": 30.2,
+  "instagram_media_id": "18140029399661813",
+  "instagram_permalink": "https://www.instagram.com/reel/Dg2cWRxhBe0/",
+  "youtube_id": "SEdpQJlw0w0",
+  "commit": "47a5d713e05ff80caaa85e9b753b3028cba7db9b",
+  "clips": [
+   {
+    "id": 20721652,
+    "url": "https://www.pexels.com/video/black-woman-on-afro-20721652/",
+    "query": "happy young woman smiling face closeup sunny"
+   },
+   {
+    "id": 7893150,
+    "url": "https://www.pexels.com/video/woman-smiling-while-talking-7893150/",
+    "query": "woman laughing sunglasses travel vacation"
+   },
+   {
+    "id": 6607910,
+    "url": "https://www.pexels.com/video/a-woman-in-orange-sweater-laughing-6607910/",
+    "query": "woman laughing sunny window bright"
+   },
+   {
+    "id": 8836081,
+    "url": "https://www.pexels.com/video/woman-drinking-from-a-mug-8836081/",
+    "query": "woman balcony coffee morning smiling"
+   },
+   {
+    "id": 8056004,
+    "url": "https://www.pexels.com/video/close-up-shot-of-the-lips-of-the-freckled-woman-8056004/",
+    "query": "woman smiling face closeup morning sunlight"
+   },
+   {
+    "id": 9281046,
+    "url": "https://www.pexels.com/video/a-woman-drinking-coffee-in-a-kitchen-9281046/",
+    "query": "woman laughing breakfast table bright"
+   },
+   {
+    "id": 7423652,
+    "url": "https://www.pexels.com/video/man-and-woman-hugging-outside-airport-7423652/",
+    "query": "happy woman smiling airport travel"
+   },
+   {
+    "id": 8456417,
+    "url": "https://www.pexels.com/video/a-woman-dancing-while-holding-a-cocktail-drink-8456417/",
+    "query": "woman smiling beach vacation sunny"
+   },
+   {
+    "id": 8684680,
+    "url": "https://www.pexels.com/video/friends-chatting-while-sitting-on-the-ground-8684680/",
+    "query": "group of young adult friends laughing outdoors summer"
+   },
+   {
+    "id": 13929626,
+    "url": "https://www.pexels.com/video/two-young-women-talking-while-having-coffee-13929626/",
+    "query": "women friends laughing cafe"
+   },
+   {
+    "id": 10039411,
+    "url": "https://www.pexels.com/video/a-woman-dancing-ang-jumping-into-the-pool-10039411/",
+    "query": "woman jumping into pool happy"
+   },
+   {
+    "id": 10203473,
+    "url": "https://www.pexels.com/video/a-woman-standing-beside-her-bicycles-10203473/",
+    "query": "woman riding bike smiling summer"
+   },
+   {
+    "id": 7467138,
+    "url": "https://www.pexels.com/video/a-woman-applying-sunscreen-on-her-face-7467138/",
+    "query": "woman smiling face arms open sunny beach"
+   },
+   {
+    "id": 7318817,
+    "url": "https://www.pexels.com/video/woman-in-a-yacht-7318817/",
+    "query": "young woman laughing sunglasses yacht"
+   },
+   {
+    "id": 6565830,
+    "url": "https://www.pexels.com/video/to-women-looking-at-phones-6565830/",
+    "query": "two women friends smiling phone outdoors"
+   },
+   {
+    "id": 7817075,
+    "url": "https://www.pexels.com/video/young-woman-sitting-while-uses-the-mobile-phone-7817075/",
+    "query": "woman smiling phone sunlight cafe"
+   }
+  ]
  }
 ]
