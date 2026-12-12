@@ -1,0 +1,118 @@
+{
+ "name": "ManifestAI_Session_2026-12-12_confidence",
+ "thumb": ["CONFIDENCE", "AFFIRMATIONS"],
+ "thumb_badge": "10 MIN",
+ "outfit": "casual",
+ "parts": [
+  {
+   "title": "Welcome",
+   "scene": "room_morning",
+   "lines": [
+    {"say": "Hi, and welcome. This is your ten minute session of confidence affirmations.", "mood": "happy", "pose": "wave", "pause": 1.0},
+    {"say": "Sit or stand somewhere comfortable. Let your hands rest, and lift your chin a little.", "pause": 1.5},
+    {"say": "I will say each affirmation twice. Then the pause is yours. Say it out loud, or say it in your mind.", "mood": "happy", "pause": 1.0},
+    {"say": "You don't have to feel confident yet. Confidence grows when you practise it, one word at a time.", "mood": "calm", "pose": "namaste", "pause": 1.5}
+   ]
+  },
+  {
+   "title": "Breathe",
+   "scene": "room_morning",
+   "lines": [
+    {"say": "First, let's take three slow breaths together.", "mood": "calm", "pose": "namaste", "pause": 1.0},
+    {"say": "Breathe in through your nose, and let your chest open.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 3.0},
+    {"say": "And breathe out, slowly.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+    {"say": "Breathe in again, and feel your feet on the ground.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 3.0},
+    {"say": "And let the breath go.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+    {"say": "One last time. Breathe in courage.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 3.0},
+    {"say": "And breathe out any doubt.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+    {"say": "Good. Let's begin.", "mood": "happy", "pause": 1.5}
+   ]
+  },
+  {
+   "title": "Part 1: I believe in me",
+   "scene": "mirror",
+   "mood": "happy",
+   "affirmations": [
+    "I believe in myself, and that belief grows every day.",
+    "I am capable of more than I know.",
+    "I stand tall, and I take up my space.",
+    "I look myself in the eye with respect.",
+    "I am learning to trust my own judgement.",
+    "I can do hard things.",
+    "My confidence comes from inside me, not from approval.",
+    "I remember every time I was braver than I thought.",
+    "I am becoming more sure of myself each day.",
+    "I am proud of the effort I make.",
+    "I don't need to be perfect to be confident.",
+    "I meet myself with kindness, and that makes me strong.",
+    "I am my own biggest supporter."
+   ],
+   "repeat_pause": 6.0
+  },
+  {
+   "title": "Part 2: I speak up and show up",
+   "scene": "office",
+   "outfit": "office",
+   "mood": "determined",
+   "affirmations": [
+    "I speak clearly, and people listen.",
+    "My ideas have value, and I share them.",
+    "I ask questions without feeling small.",
+    "I walk into new rooms with calm confidence.",
+    "I introduce myself with a warm and steady voice.",
+    "I can feel nervous and still do it anyway.",
+    "I ask for what I need, simply and kindly.",
+    "I accept compliments with a smile and a thank you.",
+    "I take credit for the good work I do.",
+    "I disagree with respect, and I stay calm.",
+    "I let my real personality shine.",
+    "I show up fully, even when it feels new.",
+    "Every time I speak up, it gets easier."
+   ],
+   "repeat_pause": 6.0
+  },
+  {
+   "title": "Part 3: Brave, steady and free",
+   "scene": "path",
+   "mood": "happy",
+   "affirmations": [
+    "I am brave enough to begin.",
+    "I treat mistakes as lessons, not as proof I failed.",
+    "I bounce back, and I keep going.",
+    "Other people's opinions do not define me.",
+    "I let go of the fear of being judged.",
+    "I step outside my comfort zone, one small step at a time.",
+    "I make decisions, and I stand by them.",
+    "I don't wait to feel ready. I start.",
+    "I am steady, even when things are uncertain.",
+    "I trust that I will handle whatever comes.",
+    "My past does not limit my future.",
+    "I am confident, calm and free to be me."
+   ],
+   "repeat_pause": 6.0
+  },
+  {
+   "title": "Visualise",
+   "scene": "park",
+   "lines": [
+    {"say": "Now take a slow breath, and picture a moment coming up soon where you want to feel confident.", "mood": "calm", "pose": "namaste", "pause": 3.0},
+    {"say": "Maybe it's a conversation, a meeting, a first step, or a new place.", "mood": "calm", "pose": "namaste", "pause": 3.0},
+    {"say": "See yourself walking in. Shoulders relaxed. Head up. Breathing slowly.", "mood": "calm", "pose": "namaste", "pause": 4.0},
+    {"say": "Hear yourself speak with a clear, kind voice. Notice how steady you feel.", "mood": "happy", "pose": "namaste", "pause": 4.0},
+    {"say": "Now ask yourself: what is one small brave thing I can do today?", "mood": "think", "pose": "think", "pause": 5.0},
+    {"say": "Keep that one thing in mind. That is your step for today.", "mood": "determined", "pause": 2.0}
+   ]
+  },
+  {
+   "title": "Close",
+   "scene": "room_morning",
+   "lines": [
+    {"say": "Take one more deep breath, and gently come back to the room.", "mood": "calm", "pose": "namaste", "pause": 2.0},
+    {"say": "Come back to this session whenever you need a boost. Save it, so it's here when you do.", "mood": "happy", "pause": 1.0},
+    {"say": "And if you want affirmations written about your own life, type your goal into ManifestAI. It writes them for you, with a five minute daily practice. The link is in the description.", "mood": "happy", "pose": "wave", "pause": 1.0},
+    {"say": "You've got this. See you next time.", "mood": "happy", "pose": "wave", "pause": 2.5}
+   ]
+  }
+ ],
+ "thumb_part": 2
+}
