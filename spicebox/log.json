@@ -128,5 +128,18 @@
   ],
   "notes": "New from PLAN.md #8. Used execute_zapier_*_action with SpiceBox connection_ids; both accounts verified (spicebox / spicebox.app). Instagram first attempt 'still processing'; not live after 3 min, retried once OK. Waitlist 0 total / 0 last 24h.",
   "instagram_url": "https://www.instagram.com/reel/Dgzz-QVh2Jc/"
+ },
+ {
+  "date": "2026-12-12",
+  "hook": "Every masala dabba has one katori that is always empty. Which is yours?",
+  "folder": "spicebox/daily/2026-12-12",
+  "youtube_id": "DVABXx5OKE8",
+  "instagram_media_id": "17913778299669263",
+  "published": [
+   "youtube",
+   "instagram"
+  ],
+  "notes": "New from PLAN.md #9. Used execute_zapier_*_action with SpiceBox connection_ids; both accounts verified (spicebox / spicebox.app). Instagram first attempt 'still processing'; not live after 3 min, retried once OK. Waitlist 0 total / 0 last 24h.",
+  "instagram_url": "https://www.instagram.com/reel/Dg2YsWzsiPq/"
  }
 ]
