@@ -1,0 +1,65 @@
+{
+ "name": "ManifestAI_2026-12-12_reel-1",
+ "format": "affirmations",
+ "voice": "af_bella",
+ "speed": 1.08,
+ "bright": true,
+ "hook": {
+  "text": "This is your sign: your glow-up era starts today.",
+  "queries": [
+   "young woman smiling at camera face closeup bright",
+   "woman laughing hair flip outdoors"
+  ]
+ },
+ "beats": [
+  {
+   "text": "Five glow up affirmations. Say them out loud, like you already believe them.",
+   "queries": [
+    "woman applying makeup mirror smiling",
+    "woman smiling skincare bathroom bright"
+   ]
+  },
+  {
+   "text": "I glow from the inside out, and everyone can feel it.",
+   "queries": [
+    "woman smiling face sunlight portrait",
+    "happy woman smiling golden hour field"
+   ]
+  },
+  {
+   "text": "I walk into every room like I belong there.",
+   "queries": [
+    "confident woman walking city street smiling",
+    "stylish woman walking sunglasses happy"
+   ]
+  },
+  {
+   "text": "I love the woman I see in the mirror.",
+   "queries": [
+    "woman smiling at reflection mirror",
+    "woman dressing up mirror happy"
+   ]
+  },
+  {
+   "text": "I take care of my body, and it loves me back.",
+   "queries": [
+    "woman yoga outdoors smiling morning",
+    "woman smoothie kitchen smiling bright"
+   ]
+  },
+  {
+   "text": "I am becoming her, the brightest version of me.",
+   "queries": [
+    "woman dancing smiling face sunlight",
+    "woman laughing spinning summer park"
+   ]
+  },
+  {
+   "text": "Save this and say it every morning. Want yours personalised? ManifestAI, link in bio.",
+   "queries": [
+    "woman smiling phone sunlight cafe",
+    "woman smiling phone park sunny day"
+   ]
+  }
+ ]
+}
