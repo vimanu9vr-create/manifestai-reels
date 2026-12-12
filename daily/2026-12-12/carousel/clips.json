@@ -1,0 +1,69 @@
+{
+ "photos": [
+  {
+   "id": 10877279,
+   "url": "https://www.pexels.com/photo/woman-dancing-and-holding-window-curtains-10877279/",
+   "by": "\u0415\u043b\u0435\u043d\u0430 \u0412\u043e\u0442\u0438\u043d\u0446\u0435\u0432\u0430",
+   "query": "smiling woman opening curtains morning sunlight"
+  },
+  {
+   "id": 7485071,
+   "url": "https://www.pexels.com/photo/a-woman-with-a-happy-face-7485071/",
+   "by": "Matilda Wormwood",
+   "query": "happy woman drinking coffee bright kitchen morning"
+  },
+  {
+   "id": 37346861,
+   "url": "https://www.pexels.com/photo/joyful-woman-dancing-in-a-sunny-field-37346861/",
+   "by": "Breno Cardoso",
+   "query": "joyful woman arms raised sunrise outdoors"
+  },
+  {
+   "id": 10158058,
+   "url": "https://www.pexels.com/photo/woman-smiling-while-looking-at-her-nails-10158058/",
+   "by": "ROMAN ODINTSOV",
+   "query": "woman smiling at her reflection in mirror"
+  },
+  {
+   "id": 12911874,
+   "url": "https://www.pexels.com/photo/woman-standing-next-to-a-clothing-rack-and-holding-a-blouse-on-a-hanger-12911874/",
+   "by": "Mizuno K",
+   "query": "happy woman choosing clothes wardrobe"
+  },
+  {
+   "id": 7242747,
+   "url": "https://www.pexels.com/photo/smiling-woman-with-smartphone-eating-broccoli-in-street-cafeteria-7242747/",
+   "by": "Blue Bird",
+   "query": "woman smiling looking at phone cafe sunlight"
+  },
+  {
+   "id": 3933694,
+   "url": "https://www.pexels.com/photo/woman-in-white-blazer-standing-on-street-3933694/",
+   "by": "Andrea Piacquadio",
+   "query": "smiling woman walking city street sunny morning"
+  },
+  {
+   "id": 3831844,
+   "url": "https://www.pexels.com/photo/woman-in-white-long-sleeve-shirt-holding-sticky-note-3831844/",
+   "by": "cottonbro studio",
+   "query": "happy woman writing sticky note on mirror"
+  },
+  {
+   "id": 8937483,
+   "url": "https://www.pexels.com/photo/a-man-laughing-while-holding-a-cup-of-coffee-8937483/",
+   "by": "Thirdman",
+   "query": "two friends laughing coffee morning sunny"
+  }
+ ],
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg",
+  "slide_07.jpg",
+  "slide_08.jpg",
+  "slide_09.jpg"
+ ]
+}
