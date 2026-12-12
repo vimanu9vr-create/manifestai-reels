@@ -26,6 +26,15 @@ the upbeat style below and the first one posted: `daily/2026-12-11/reel-3/` (mon
   glow-up / confidence, self-love, love, dream job / success, travel / dream life, health & energy, gratitude.
 - Caption: keyword in the first line, the 5 lines listed, save + send line, 3–5 hashtags. QC unchanged: `hook_check.py script`
   (SCRIPT OK) + `seo_check.py` (SEO OK). Log `"format": "b-roll upbeat (build_story + Kokoro af_bella)"`, `clips` from clips.json.
+- **Pre-built b-roll reel:** if `daily/YYYY-MM-DD/<slot>/` already holds a built `.mp4` + `script.json` + `post.json`
+  (made in a live session with the owner), do NOT write a new reel: re-run `hook_check.py script` and `seo_check.py`,
+  and if both pass publish it as-is with its `post.json`. Planned: `2026-12-13/reel-1` (new year "sign" format) is pre-built,
+  so no other reel on 2026-12-12/13 should use the new year desire.
+- **What's working now (YouTube search, 12 Dec 2026, views vs the channel's own average):** "IF YOU SEE THIS, IT'S YOUR
+  SIGN" (faceless, 13K-sub channel, 292K views, ~37x its average, 16.6K comments) · "3 POWERFUL manifestation
+  affirmations" (one woman on camera, 27K subs, 686K views, ~27x) · "Short positive affirmations, REPEAT DAILY"
+  (presenter, 264K, ~4x). Pattern: speak to "you" as a sign/message, a number, one face where possible, send-to-a-friend
+  CTA, end by echoing the hook ("This was your sign"). Rotate these shapes; keep every line upbeat.
 - Do NOT suggest trending sounds or songs to the owner (owner, 2026-12-12: "it doesn't work"). Voice-only reels are fine.
 
 **AUDIENCE: everyone worldwide, not only India (owner, 2026-12-02). See the Audience line below.**
