@@ -2527,5 +2527,79 @@
     "query": "woman smiling phone sunlight cafe"
    }
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "carousel",
+  "type": "carousel",
+  "keyword": "morning routine affirmations",
+  "secondary_keywords": [
+   "daily affirmations",
+   "positive affirmations"
+  ],
+  "folder": "daily/2026-12-12/carousel",
+  "hook": "Don't touch your phone until you say these 7.",
+  "format": "moment list (7 morning moments -> one affirmation each), upbeat",
+  "cta": "save for tomorrow morning + send to the friend who checks their phone first + comment which moment you'll start with",
+  "slides": 9,
+  "instagram_media_id": "17983771881160887",
+  "instagram_permalink": "https://www.instagram.com/p/Dg20N0jjLMF/",
+  "commit": "2e8077703f2b0976fe2947ae59910e9e38003870",
+  "photos": [
+   {
+    "id": 10877279,
+    "url": "https://www.pexels.com/photo/woman-dancing-and-holding-window-curtains-10877279/",
+    "by": "Елена Вотинцева",
+    "query": "smiling woman opening curtains morning sunlight"
+   },
+   {
+    "id": 7485071,
+    "url": "https://www.pexels.com/photo/a-woman-with-a-happy-face-7485071/",
+    "by": "Matilda Wormwood",
+    "query": "happy woman drinking coffee bright kitchen morning"
+   },
+   {
+    "id": 37346861,
+    "url": "https://www.pexels.com/photo/joyful-woman-dancing-in-a-sunny-field-37346861/",
+    "by": "Breno Cardoso",
+    "query": "joyful woman arms raised sunrise outdoors"
+   },
+   {
+    "id": 10158058,
+    "url": "https://www.pexels.com/photo/woman-smiling-while-looking-at-her-nails-10158058/",
+    "by": "ROMAN ODINTSOV",
+    "query": "woman smiling at her reflection in mirror"
+   },
+   {
+    "id": 12911874,
+    "url": "https://www.pexels.com/photo/woman-standing-next-to-a-clothing-rack-and-holding-a-blouse-on-a-hanger-12911874/",
+    "by": "Mizuno K",
+    "query": "happy woman choosing clothes wardrobe"
+   },
+   {
+    "id": 7242747,
+    "url": "https://www.pexels.com/photo/smiling-woman-with-smartphone-eating-broccoli-in-street-cafeteria-7242747/",
+    "by": "Blue Bird",
+    "query": "woman smiling looking at phone cafe sunlight"
+   },
+   {
+    "id": 3933694,
+    "url": "https://www.pexels.com/photo/woman-in-white-blazer-standing-on-street-3933694/",
+    "by": "Andrea Piacquadio",
+    "query": "smiling woman walking city street sunny morning"
+   },
+   {
+    "id": 3831844,
+    "url": "https://www.pexels.com/photo/woman-in-white-long-sleeve-shirt-holding-sticky-note-3831844/",
+    "by": "cottonbro studio",
+    "query": "happy woman writing sticky note on mirror"
+   },
+   {
+    "id": 8937483,
+    "url": "https://www.pexels.com/photo/a-man-laughing-while-holding-a-cup-of-coffee-8937483/",
+    "by": "Thirdman",
+    "query": "two friends laughing coffee morning sunny"
+   }
+  ]
  }
 ]
