@@ -2310,5 +2310,104 @@
     "query": "friends celebrating sparklers new year"
    }
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "reel-1",
+  "reel_format": "affirmations",
+  "keyword": "glow up affirmations",
+  "type": "reel",
+  "folder": "daily/2026-12-12/reel-1",
+  "hook": "This is your sign: your glow-up era starts today.",
+  "format": "b-roll upbeat (build_story + Kokoro af_bella)",
+  "cta": "Save this and say it every morning. ManifestAI, link in bio. (save + send in caption)",
+  "duration": 30.1,
+  "instagram_media_id": "18425397688082542",
+  "instagram_permalink": "https://www.instagram.com/reel/Dg1C8czh9bQ/",
+  "youtube_id": "nL7fkgZJARM",
+  "commit": "3647d89349f669aff0def6c4b4c54e83c62526c4",
+  "clips": [
+   {
+    "id": 8056181,
+    "url": "https://www.pexels.com/video/a-smiling-woman-8056181/",
+    "query": "young woman smiling at camera face closeup bright"
+   },
+   {
+    "id": 13437599,
+    "url": "https://www.pexels.com/video/woman-smiling-and-posing-13437599/",
+    "query": "woman laughing hair flip outdoors"
+   },
+   {
+    "id": 6868392,
+    "url": "https://www.pexels.com/video/a-woman-applying-makeup-while-looking-at-the-mirror-6868392/",
+    "query": "woman applying makeup mirror smiling"
+   },
+   {
+    "id": 6919219,
+    "url": "https://www.pexels.com/video/a-woman-s-reflection-in-the-mirror-6919219/",
+    "query": "woman smiling skincare bathroom bright"
+   },
+   {
+    "id": 8729490,
+    "url": "https://www.pexels.com/video/a-woman-with-a-beautiful-smile-8729490/",
+    "query": "woman smiling face sunlight portrait"
+   },
+   {
+    "id": 5102867,
+    "url": "https://www.pexels.com/video/beautiful-woman-standing-on-a-field-5102867/",
+    "query": "happy woman smiling golden hour field"
+   },
+   {
+    "id": 29389188,
+    "url": "https://www.pexels.com/video/stylish-woman-enjoying-coffee-outdoors-in-urban-setting-29389188/",
+    "query": "confident woman walking city street smiling"
+   },
+   {
+    "id": 8416562,
+    "url": "https://www.pexels.com/video/woman-walking-her-bicycle-on-the-sidewalk-8416562/",
+    "query": "stylish woman walking sunglasses happy"
+   },
+   {
+    "id": 20610542,
+    "url": "https://www.pexels.com/video/reflection-pexels-walk-20610542/",
+    "query": "woman smiling at reflection mirror"
+   },
+   {
+    "id": 8788595,
+    "url": "https://www.pexels.com/video/a-woman-looking-in-a-mirror-while-buttoning-her-shirt-8788595/",
+    "query": "woman dressing up mirror happy"
+   },
+   {
+    "id": 8173063,
+    "url": "https://www.pexels.com/video/elderly-woman-holding-yoga-mat-8173063/",
+    "query": "woman yoga outdoors smiling morning"
+   },
+   {
+    "id": 8090678,
+    "url": "https://www.pexels.com/video/young-woman-shaking-a-bullet-blender-8090678/",
+    "query": "woman smoothie kitchen smiling bright"
+   },
+   {
+    "id": 7049146,
+    "url": "https://www.pexels.com/video/close-up-of-a-woman-smiling-7049146/",
+    "query": "woman dancing smiling face sunlight"
+   },
+   {
+    "id": 20073489,
+    "url": "https://www.pexels.com/video/a-woman-in-a-pink-dress-is-dancing-20073489/",
+    "query": "woman laughing spinning summer park"
+   },
+   {
+    "id": 7234086,
+    "url": "https://www.pexels.com/video/woman-dining-al-fresco-7234086/",
+    "query": "woman smiling phone sunlight cafe"
+   },
+   {
+    "id": 7496396,
+    "url": "https://www.pexels.com/video/woman-sitting-on-bench-talking-on-the-phone-7496396/",
+    "query": "woman smiling phone park sunny day"
+   }
+  ],
+  "notes": "2 contact-sheet fix rounds (cropped hook face, hidden face, back view, dim CTA clip). IG first attempt 'still processing', not on feed after 3 min, retried once OK."
  }
 ]
