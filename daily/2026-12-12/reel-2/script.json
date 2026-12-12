@@ -1,0 +1,65 @@
+{
+ "name": "ManifestAI_2026-12-12_reel-2",
+ "format": "affirmations",
+ "voice": "af_bella",
+ "speed": 1.08,
+ "bright": true,
+ "hook": {
+  "text": "Want to wake up in your dream life?",
+  "queries": [
+   "happy young woman smiling face closeup sunny",
+   "woman laughing sunglasses travel vacation"
+  ]
+ },
+ "beats": [
+  {
+   "text": "Five dream life affirmations. Say them out loud, like you already believe them.",
+   "queries": [
+    "woman laughing sunny window bright",
+    "woman balcony coffee morning smiling"
+   ]
+  },
+  {
+   "text": "I wake up excited for the life I'm living.",
+   "queries": [
+    "woman smiling face closeup morning sunlight",
+    "woman laughing breakfast table bright"
+   ]
+  },
+  {
+   "text": "I travel the world and feel at home everywhere.",
+   "queries": [
+    "happy woman smiling airport travel",
+    "woman smiling beach vacation sunny"
+   ]
+  },
+  {
+   "text": "My days are full of sunshine, laughter and good people.",
+   "queries": [
+    "group of young adult friends laughing outdoors summer",
+    "women friends laughing cafe"
+   ]
+  },
+  {
+   "text": "I say yes to adventures that light me up.",
+   "queries": [
+    "woman jumping into pool happy",
+    "woman riding bike smiling summer"
+   ]
+  },
+  {
+   "text": "I am living the life I used to dream about.",
+   "queries": [
+    "woman smiling face arms open sunny beach",
+    "young woman laughing sunglasses yacht"
+   ]
+  },
+  {
+   "text": "Send this to the friend you'd travel the world with. Want yours personalised? ManifestAI, link in bio.",
+   "queries": [
+    "two women friends smiling phone outdoors",
+    "woman smiling phone sunlight cafe"
+   ]
+  }
+ ]
+}
