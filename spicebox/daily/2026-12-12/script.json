@@ -1,0 +1,28 @@
+{
+ "name": "reel",
+ "style": "toon",
+ "format": "story",
+ "hook": {
+  "text": "Every masala dabba has one katori that is always empty. Which is yours?"
+ },
+ "beats": [
+  {
+   "text": "In our house it's jeera, finished right when the tadka starts."
+  },
+  {
+   "text": "So someone runs to the kirana while the oil is already hot."
+  },
+  {
+   "text": "And the haldi katori quietly empties the very next week."
+  },
+  {
+   "text": "SpiceBox keeps an eye on your dabba and shows what's running low."
+  },
+  {
+   "text": "Then it adds them to the shopping list before the tadka needs them."
+  },
+  {
+   "text": "Comment the masala that always runs out in your dabba. Link in bio."
+  }
+ ]
+}
