@@ -1,0 +1,33 @@
+{
+ "name": "reel",
+ "title": "THE EMPTY\nDABBA KATORI",
+ "story": {
+  "moment": "Mid-tadka, Meera opens the masala dabba and one katori is empty again",
+  "want": "to know a masala is running low before the tadka, not during it",
+  "payoff_shot": 5,
+  "app_turn": 4
+ },
+ "shots": [
+  {"text": "Every masala dabba has one katori that is always empty. Which is yours?",
+   "scene": "kitchen", "mood": ["happy", "think"], "pose": "think",
+   "props": [{"type": "thought", "text": "WHICH\nONE?", "x": 840, "y": 620}], "emph": ["empty"]},
+  {"text": "In our house it's jeera, finished right when the tadka starts.",
+   "scene": "kitchen", "mood": "surprised", "pose": "down",
+   "props": [{"type": "thought", "text": "JEERA\nKHATAM", "x": 840, "y": 620}], "emph": ["jeera"]},
+  {"text": "So someone runs to the kirana while the oil is already hot.",
+   "scene": "street", "mood": "tired", "pose": "down",
+   "props": [{"type": "card", "label": "AGAIN", "text": "Run to the kirana"}], "emph": ["kirana"]},
+  {"text": "And the haldi katori quietly empties the very next week.",
+   "scene": "room_night", "mood": ["think", "sad"], "pose": "think",
+   "props": [{"type": "thought", "text": "HALDI\nTOO?", "x": 840, "y": 620}], "emph": ["haldi"]},
+  {"text": "SpiceBox keeps an eye on your dabba and shows what's running low.",
+   "scene": "phone", "mood": "happy", "pose": "down",
+   "props": [{"type": "app", "screen": "dabba", "low": ["Jeera", "Haldi"]}], "emph": ["low"]},
+  {"text": "Then it adds them to the shopping list before the tadka needs them.",
+   "scene": "phone", "mood": "happy", "pose": "down",
+   "props": [{"type": "app", "screen": "shopping", "items": ["Jeera 100 g", "Haldi 100 g", "Dhaniya"]}], "emph": ["shopping"]},
+  {"text": "Comment the masala that always runs out in your dabba. Link in bio.",
+   "scene": "phone", "mood": "happy", "pose": "wave",
+   "props": [{"type": "app", "screen": "cta"}], "emph": ["comment"]}
+ ]
+}
