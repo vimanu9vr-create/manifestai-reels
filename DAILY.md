@@ -26,7 +26,7 @@ the upbeat style below and the first one posted: `daily/2026-12-11/reel-3/` (mon
   glow-up / confidence, self-love, love, dream job / success, travel / dream life, health & energy, gratitude.
 - Caption: keyword in the first line, the 5 lines listed, save + send line, 3–5 hashtags. QC unchanged: `hook_check.py script`
   (SCRIPT OK) + `seo_check.py` (SEO OK). Log `"format": "b-roll upbeat (build_story + Kokoro af_bella)"`, `clips` from clips.json.
-- Weekly reminder to the owner: adding a trending sound in the Instagram app helps reach (the auto-post has voice only).
+- Do NOT suggest trending sounds or songs to the owner (owner, 2026-12-12: "it doesn't work"). Voice-only reels are fine.
 
 **AUDIENCE: everyone worldwide, not only India (owner, 2026-12-02). See the Audience line below.**
 
@@ -273,4 +273,4 @@ Log it with `"slot": "carousel"`, `"keyword"`, `"type": "carousel"`, and `"photo
 
 ## 6. Report
 Send the user a short summary: hook, what yesterday's numbers suggested, links to both posts, anything that failed.
-Remind them (once a week, not daily) that adding a trending sound in the Instagram app boosts reach.
+Never suggest adding trending sounds or songs (owner, 2026-12-12).
