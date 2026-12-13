@@ -1,0 +1,33 @@
+{
+ "name": "reel",
+ "title": "7 DINNERS,\nNO REPEATS",
+ "story": {
+  "moment": "Sunday night, Meera realises it's dal chawal again for the third time this week",
+  "want": "a week of dinners where nothing repeats, planned in one go",
+  "payoff_shot": 5,
+  "app_turn": 4
+ },
+ "shots": [
+  {"text": "Seven dinners this week and not one repeat. Here's the simple trick.",
+   "scene": "kitchen", "mood": ["happy", "think"], "pose": "think",
+   "props": [{"type": "thought", "text": "NO\nREPEATS?", "x": 840, "y": 620}], "emph": ["repeat"]},
+  {"text": "Our problem: dal chawal on Monday, and somehow again on Wednesday.",
+   "scene": "room_night", "mood": "tired", "pose": "down",
+   "props": [{"type": "card", "label": "AGAIN?", "text": "Dal chawal, day 3"}], "emph": ["again"]},
+  {"text": "The trick: pair a dal with rice, then a sabzi with roti, and alternate.",
+   "scene": "desk", "mood": ["think", "happy"], "pose": "think",
+   "props": [{"type": "card", "label": "THE TRICK", "text": "Dal + rice, sabzi + roti"}], "emph": ["alternate"]},
+  {"text": "Add one regional night, like idli sambar or poha, to break the pattern.",
+   "scene": "kitchen", "mood": "happy", "pose": "wave",
+   "props": [{"type": "card", "label": "FRIDAY", "text": "Idli sambar night"}], "emph": ["regional"]},
+  {"text": "SpiceBox plans the whole week for you, with no dinner repeating.",
+   "scene": "phone", "mood": "happy", "pose": "down",
+   "props": [{"type": "app", "screen": "plan", "days": [["Mon", "Rajma chawal"], ["Tue", "Aloo gobi + roti"], ["Wed", "Moong dal + rice"], ["Thu", "Bhindi + roti"], ["Fri", "Idli sambar"], ["Sat", "Toor dal + rice"], ["Sun", "Paneer + roti"]]}], "emph": ["week"]},
+  {"text": "It plans around what's at home, then writes a short shopping list.",
+   "scene": "phone", "mood": "happy", "pose": "down",
+   "props": [{"type": "app", "screen": "shopping", "items": ["Rajma 500 g", "Gobi 1", "Bhindi 250 g", "Idli batter"]}], "emph": ["shopping"]},
+  {"text": "Comment your family's favourite weeknight dinner. Link in bio.",
+   "scene": "phone", "mood": "happy", "pose": "wave",
+   "props": [{"type": "app", "screen": "cta"}], "emph": ["comment"]}
+ ]
+}

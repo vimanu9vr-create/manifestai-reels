@@ -1,0 +1,28 @@
+{
+ "name": "reel",
+ "style": "toon",
+ "format": "story",
+ "hook": {
+  "text": "Seven dinners this week and not one repeat. Here's the simple trick."
+ },
+ "beats": [
+  {
+   "text": "Our problem: dal chawal on Monday, and somehow again on Wednesday."
+  },
+  {
+   "text": "The trick: pair a dal with rice, then a sabzi with roti, and alternate."
+  },
+  {
+   "text": "Add one regional night, like idli sambar or poha, to break the pattern."
+  },
+  {
+   "text": "SpiceBox plans the whole week for you, with no dinner repeating."
+  },
+  {
+   "text": "It plans around what's at home, then writes a short shopping list."
+  },
+  {
+   "text": "Comment your family's favourite weeknight dinner. Link in bio."
+  }
+ ]
+}
