@@ -1,0 +1,65 @@
+{
+ "name": "ManifestAI_2026-12-13_reel-2",
+ "format": "affirmations",
+ "voice": "af_bella",
+ "speed": 1.08,
+ "bright": true,
+ "hook": {
+  "text": "Want to fall head over heels for yourself?",
+  "queries": [
+   "cheerful woman smiling outdoors sunny day",
+   "woman laughing hair flip sunshine"
+  ]
+ },
+ "beats": [
+  {
+   "text": "Five self love affirmations. Say them out loud, like you already believe them.",
+   "queries": [
+    "woman smiling mirror getting ready",
+    "woman applying makeup smiling bright"
+   ]
+  },
+  {
+   "text": "I am proud of the woman I'm becoming.",
+   "queries": [
+    "confident woman walking city smiling",
+    "woman smiling confidently at camera outdoors"
+   ]
+  },
+  {
+   "text": "I love my laugh, my face and my big heart.",
+   "queries": [
+    "woman laughing closeup happy",
+    "friends laughing together outdoors daylight"
+   ]
+  },
+  {
+   "text": "I am allowed to take up space and shine.",
+   "queries": [
+    "woman dancing happy sunlight",
+    "happy woman dancing outdoors sunny"
+   ]
+  },
+  {
+   "text": "I treat myself like someone I truly adore.",
+   "queries": [
+    "woman enjoying coffee cafe smiling",
+    "woman buying flowers smiling market"
+   ]
+  },
+  {
+   "text": "I am my own favourite person to spend time with.",
+   "queries": [
+    "woman laughing picnic park sunny",
+    "woman relaxing beach smiling sunshine"
+   ]
+  },
+  {
+   "text": "Save this and send it to a friend you adore. Want yours personalised? ManifestAI, link in bio.",
+   "queries": [
+    "woman smiling phone sunlight",
+    "two women friends laughing selfie"
+   ]
+  }
+ ]
+}

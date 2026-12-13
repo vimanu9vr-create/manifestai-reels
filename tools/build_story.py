@@ -118,7 +118,10 @@ def main():
     used = set()
     logp = os.path.join(ROOT, "log.json")
     if os.path.exists(logp):
-        for e in json.load(open(logp)): used.update(c["id"] for c in e.get("clips", []))
+        for e in json.load(open(logp)):
+            cl = e.get("clips", [])
+            if isinstance(cl, dict): cl = cl.get("clips", [])  # some entries logged the whole clips.json object
+            used.update(c["id"] for c in cl if isinstance(c, dict) and "id" in c)
     # optional reel-level style (owner 2026-12-11: brighter, faster cuts): "voice", "speed", "bright": true
     # optional per-beat "queries": [..] = several quick clips under one line (cut every ~1-2 s) instead of one "query"
     voice_id, speed = sc.get("voice", VOICE), sc.get("speed", SPEED)
