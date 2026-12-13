@@ -1,0 +1,117 @@
+{
+ "name": "ManifestAI_Session_2026-12-13_morning-energy",
+ "thumb": ["MORNING", "AFFIRMATIONS"],
+ "thumb_badge": "10 MIN",
+ "outfit": "yoga",
+ "parts": [
+  {
+   "title": "Welcome",
+   "scene": "room_morning",
+   "lines": [
+    {"say": "Good morning, and welcome. This is your ten minute morning affirmation session.", "mood": "happy", "pose": "wave", "pause": 1.0},
+    {"say": "Before your phone, before the rush, give yourself these few quiet minutes.", "pause": 1.5},
+    {"say": "I will say each affirmation twice. Then repeat it after me, out loud or softly in your mind.", "mood": "happy", "pause": 1.0},
+    {"say": "There is nothing to get right. Just listen, repeat, and let the day begin gently.", "mood": "calm", "pose": "namaste", "pause": 1.5}
+   ]
+  },
+  {
+   "title": "Breathe",
+   "scene": "room_morning",
+   "lines": [
+    {"say": "Let's wake up the body with three slow breaths.", "mood": "calm", "pose": "namaste", "pause": 1.0},
+    {"say": "Breathe in through your nose, and feel your chest rise.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 3.0},
+    {"say": "And breathe out slowly, through your mouth.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+    {"say": "Breathe in again, and stretch a little taller.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 3.0},
+    {"say": "And breathe out any sleepiness that is still with you.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+    {"say": "One more time. Breathe in fresh energy for today.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 3.0},
+    {"say": "And let it all go.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+    {"say": "Lovely. Let's begin.", "mood": "happy", "pause": 1.5}
+   ]
+  },
+  {
+   "title": "Part 1: A fresh start",
+   "scene": "room_morning",
+   "mood": "happy",
+   "repeat_pause": 6.0,
+   "affirmations": [
+    "Today is a fresh page, and I get to write it.",
+    "I wake up grateful for another chance to grow.",
+    "Yesterday is done, and I begin again with a clear mind.",
+    "I have everything I need to have a good day.",
+    "My energy rises with the morning light.",
+    "I choose to notice what is going well.",
+    "I greet this day with curiosity, not worry.",
+    "I am rested enough to do what matters today.",
+    "Small good choices this morning shape my whole day.",
+    "I am kind to myself from the very first minute.",
+    "I feel awake, alive and ready.",
+    "This morning belongs to me."
+   ]
+  },
+  {
+   "title": "Part 2: Focus and intention",
+   "scene": "kitchen",
+   "outfit": "casual",
+   "mood": "determined",
+   "repeat_pause": 6.0,
+   "affirmations": [
+    "I know the one thing that matters most today.",
+    "I give my full attention to one task at a time.",
+    "I start my most important work while my mind is fresh.",
+    "Distractions pass by, and I return to what I chose.",
+    "I make clear decisions without overthinking.",
+    "I move through my day with purpose.",
+    "I am allowed to say no to what is not important.",
+    "Every step I take today moves me forward.",
+    "I follow through on what I planned.",
+    "My mind is sharp, steady and calm.",
+    "I handle surprises with patience and good humour.",
+    "I do my best, and my best is enough."
+   ]
+  },
+  {
+   "title": "Part 3: Calm and kindness",
+   "scene": "path",
+   "mood": "calm",
+   "repeat_pause": 6.0,
+   "affirmations": [
+    "I carry a quiet calm with me wherever I go.",
+    "I slow down when I need to, and that is okay.",
+    "I treat the people I meet today with kindness.",
+    "I let small problems stay small.",
+    "I breathe deeply when the day gets busy.",
+    "My body feels strong, and I take good care of it.",
+    "I make time today for something that brings me joy.",
+    "I speak to myself like I speak to a good friend.",
+    "I notice beauty in ordinary moments.",
+    "I trust that today will unfold in a good way.",
+    "I am at peace with who I am right now.",
+    "Today, I choose calm, focus and joy."
+   ]
+  },
+  {
+   "title": "Visualise",
+   "scene": "terrace",
+   "outfit": "kurta_teal",
+   "lines": [
+    {"say": "Now, close your eyes for a moment, and picture the day ahead of you.", "mood": "calm", "pose": "namaste", "pause": 3.0},
+    {"say": "See yourself moving through it with a calm face and an easy smile.", "mood": "calm", "pose": "namaste", "pause": 3.0},
+    {"say": "Picture the most important task getting done, early and without stress.", "mood": "calm", "pose": "namaste", "pause": 4.0},
+    {"say": "Now picture this evening. You look back on the day, and you feel proud.", "mood": "happy", "pose": "namaste", "pause": 4.0},
+    {"say": "Ask yourself: what is one thing I will do today, no matter what?", "mood": "think", "pose": "think", "pause": 5.0},
+    {"say": "Keep that one thing in mind. That's your intention for today.", "mood": "determined", "pause": 2.0}
+   ]
+  },
+  {
+   "title": "Close",
+   "scene": "room_morning",
+   "lines": [
+    {"say": "Take one last deep breath, and slowly open your eyes.", "mood": "calm", "pose": "namaste", "pause": 2.0},
+    {"say": "Save this session, and play it tomorrow morning too. Mornings get easier with practice.", "mood": "happy", "pause": 1.0},
+    {"say": "And if you want affirmations written about your own goals, type your goal into ManifestAI. It writes them for you, with a five minute daily practice. The link is in the description.", "mood": "happy", "pose": "wave", "pause": 1.0},
+    {"say": "Thank you for starting your day with me. Have a beautiful day.", "mood": "happy", "pose": "wave", "pause": 2.5}
+   ]
+  }
+ ],
+ "thumb_part": 0
+}
