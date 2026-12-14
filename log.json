@@ -3241,5 +3241,83 @@
    }
   ],
   "notes": "Lucky girl (winning topic, last used 12-11) with the 'sign' hook + time marker. 2 contact-sheet fix rounds (hook face, faceless gift shot, teens/serious CTA clips). IG 'still processing' first try; not on account after 3 min, retried once, posted. Reel-1 at post time: YT 165 views/5 likes, IG 0 likes."
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "carousel",
+  "type": "carousel",
+  "keyword": "vision board 2027",
+  "secondary_keywords": [
+   "new year affirmations",
+   "manifest 2027"
+  ],
+  "folder": "daily/2026-12-14/carousel",
+  "hook": "Screenshot this before your vision board 2027",
+  "format": "carousel-list (6 life areas: picture + affirmation each)",
+  "cta": "save for vision board night + send to the friend making one with you + comment which line goes on first",
+  "commit": "591978e5ef703a5be9b502738f7ccbfbc446e694",
+  "instagram_media_id": "18613406914064839",
+  "photos": [
+   {
+    "id": 18644578,
+    "url": "https://www.pexels.com/photo/portrait-of-smiling-woman-18644578/",
+    "by": "TÁTI ALVES",
+    "query": "laughing woman bright sunny day happy face"
+   },
+   {
+    "id": 10598782,
+    "url": "https://www.pexels.com/photo/picture-cutouts-and-an-open-book-10598782/",
+    "by": "cottonbro studio",
+    "query": "woman cutting pictures from magazine for collage"
+   },
+   {
+    "id": 4389958,
+    "url": "https://www.pexels.com/photo/pillows-by-the-glass-window-4389958/",
+    "by": "Dương Nhân",
+    "query": "cozy living room morning sunlight plants"
+   },
+   {
+    "id": 5910735,
+    "url": "https://www.pexels.com/photo/happy-couple-having-date-in-cafe-5910735/",
+    "by": "Katerina Holmes",
+    "query": "happy couple laughing coffee cafe"
+   },
+   {
+    "id": 5444910,
+    "url": "https://www.pexels.com/photo/smiling-woman-with-smartphone-lounging-on-sofa-in-house-5444910/",
+    "by": "Sergey Makashin",
+    "query": "smiling woman looking at smartphone cozy sofa"
+   },
+   {
+    "id": 5908823,
+    "url": "https://www.pexels.com/photo/woman-in-blue-sweater-writing-on-her-planner-5908823/",
+    "by": "kaboompics",
+    "query": "woman writing in planner bright desk smiling"
+   },
+   {
+    "id": 12911741,
+    "url": "https://www.pexels.com/photo/smiling-woman-making-business-video-call-12911741/",
+    "by": "Mizuno K",
+    "query": "smiling woman working laptop bright office"
+   },
+   {
+    "id": 5928334,
+    "url": "https://www.pexels.com/photo/woman-in-blue-tank-top-and-black-leggings-doing-yoga-on-beach-5928334/",
+    "by": "Tima Miroshnichenko",
+    "query": "woman stretching outdoors sunrise smiling"
+   },
+   {
+    "id": 9118302,
+    "url": "https://www.pexels.com/photo/woman-extending-her-arms-on-grass-field-near-mountains-9118302/",
+    "by": "Игорь Лушницкий",
+    "query": "woman traveler mountains view arms open"
+   },
+   {
+    "id": 4690316,
+    "url": "https://www.pexels.com/photo/woman-in-white-shirt-sitting-on-brown-couch-4690316/",
+    "by": "cottonbro studio",
+    "query": "two friends laughing together making crafts"
+   }
+  ]
  }
 ]
