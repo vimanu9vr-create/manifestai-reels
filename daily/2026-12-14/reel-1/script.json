@@ -1,0 +1,65 @@
+{
+ "name": "ManifestAI_2026-12-14_reel-1",
+ "format": "affirmations",
+ "voice": "af_bella",
+ "speed": 1.08,
+ "bright": true,
+ "hook": {
+  "text": "If you see this today, it's your sign to feel grateful.",
+  "queries": [
+   "smiling woman looking at camera golden hour portrait",
+   "happy woman smiling at camera holding flowers bright"
+  ]
+ },
+ "beats": [
+  {
+   "text": "Five gratitude affirmations. Say them out loud, like you already believe them.",
+   "queries": [
+    "woman smiling holding coffee cup morning sunlight",
+    "woman smiling writing notebook bright window"
+   ]
+  },
+  {
+   "text": "I am so grateful for the beautiful life I'm living.",
+   "queries": [
+    "happy woman smiling spinning sunshine field",
+    "woman smiling balcony morning view"
+   ]
+  },
+  {
+   "text": "I am thankful for the people who make me laugh.",
+   "queries": [
+    "friends laughing together outdoors daylight",
+    "women friends hugging laughing park"
+   ]
+  },
+  {
+   "text": "I see blessings everywhere I look today.",
+   "queries": [
+    "woman smiling flowers market sunny",
+    "woman walking smiling city street sunny"
+   ]
+  },
+  {
+   "text": "I welcome even more good things into my life.",
+   "queries": [
+    "woman receiving gift smiling happy",
+    "woman dancing happy kitchen daylight"
+   ]
+  },
+  {
+   "text": "I am grateful for everything that's on its way to me.",
+   "queries": [
+    "woman smiling looking at sky sunshine",
+    "happy woman beach smiling sunny"
+   ]
+  },
+  {
+   "text": "This was your sign. Send it to someone you're grateful for. Want yours personalised? ManifestAI, link in bio.",
+   "queries": [
+    "woman smiling phone sunlight",
+    "happy woman smiling phone outdoors"
+   ]
+  }
+ ]
+}

@@ -14,7 +14,7 @@ script.json:
 Every beat's line is both narrated and shown on screen. "query" describes what is VISIBLE, never the meaning.
 Env: PEXELS_API_KEY (or ~/.config/manifestai/pexels_key), KOKORO_DIR (default ~/manifestai-models).
 """
-import json, os, sys, subprocess, random, urllib.request, urllib.parse
+import json, time, os, sys, subprocess, random, urllib.request, urllib.parse
 import numpy as np, soundfile as sf
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
@@ -56,7 +56,12 @@ def pexels_clip(query, need_s, used, out):
     url = "https://api.pexels.com/videos/search?" + urllib.parse.urlencode(
         {"query": query, "orientation": "portrait", "per_page": 15, "size": "medium"})
     req = urllib.request.Request(url, headers={"Authorization": key, "User-Agent": UA})
-    vids = json.load(urllib.request.urlopen(req, timeout=30)).get("videos", [])
+    for attempt in range(5):  # Pexels search returns intermittent 500s
+        try:
+            vids = json.load(urllib.request.urlopen(req, timeout=30)).get("videos", []); break
+        except urllib.error.HTTPError as e:
+            if e.code < 500 or attempt == 4: raise
+            time.sleep(3 * (attempt + 1))
     cands = [v for v in vids if v["id"] not in used and v["duration"] >= min(need_s, 6) and v["height"] > v["width"]]
     if not cands: cands = [v for v in vids if v["id"] not in used]
     if not cands: raise RuntimeError(f"no Pexels result for '{query}'")
