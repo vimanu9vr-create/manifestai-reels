@@ -1,0 +1,28 @@
+{
+ "name": "reel",
+ "style": "toon",
+ "format": "story",
+ "hook": {
+  "text": "You planned paneer for dinner, and the paneer box is empty."
+ },
+ "beats": [
+  {
+   "text": "Don't change the gravy. Just change what goes into it."
+  },
+  {
+   "text": "Swap one: tofu cubes in the same matar or palak gravy."
+  },
+  {
+   "text": "Swap two: boiled eggs in the same masala, for egg-eating homes."
+  },
+  {
+   "text": "Swap three: soaked chana or rajma, if you planned ahead."
+  },
+  {
+   "text": "SpiceBox shows what you can still cook, and what's missing."
+  },
+  {
+   "text": "Which swap would your family eat? Comment 1, 2 or 3. Link in bio."
+  }
+ ]
+}
