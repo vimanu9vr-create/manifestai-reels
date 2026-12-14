@@ -39,16 +39,16 @@ the upbeat style below and the first one posted: `daily/2026-12-11/reel-3/` (mon
 
 **AUDIENCE: everyone worldwide, not only India (owner, 2026-12-02). See the Audience line below.**
 
-## What's working (updated 2026-12-07)
-From reports/2026-W49.md. YouTube Shorts took off on 1 Dec (median 939 views/Short, ~80% US); Instagram is flat (median 1 like). Early signals, 1–3 reels per group.
-- **Topic + moment beat format.** Winners named a feeling everyone has at a specific time: Sunday-night worry (1,287), "6 plans, zero nos" (1,248), 11 PM Saturday (1,017), 1:40 AM (939). Remake each winner within 3 days with a NEW moment.
-- **New year is the strongest seasonal keyword** ("fail by Jan 4th, start today", 1,365). Use it at least twice a week until 1 Jan.
-- **Money and career were the weakest** (money list 221, money "20th" 209, career rejection 396). Money stays in (owner-approved note below: identity, ≥2×/week) but ONLY as a specific story/identity moment, never a generic "manifest millions" list.
-- **Format medians (YT views):** story 1,017 · story_affirmations 822 · affirmations 578 · tips 1,036 (one reel, best retention 65%, most subs). Keep the rotation; in `affirmations` reels pick an identity/feeling desire ("become her"), not money.
-- **Length:** viewers leave at 11–16 s on every format; the 23–30 s reels kept the most. Aim 22–30 s and put the turn before 10 s.
-- **Carousels:** 5 of 6 got 0 likes. Only before→after rewrites or lists of a topic that already won on YouTube this week.
-- Post every slot (5 Dec carousel was missed). Rules that still stand: send/save CTAs, say "ManifestAI" twice, no bare "comment X", no promises of results (MARKETING.md §5).
-- Long-form sessions: 5 posted, 1 view total (no custom thumbnails). Owner is asked to phone-verify the channel; until then keep following LONGFORM.md.
+## What's working (updated 2026-12-14)
+From reports/2026-W50.md. YouTube Shorts median fell to 223 views (W49: 942); ~95% of views are US. Instagram: 11 likes on 22 posts, followers 104. Early signals, 1–5 reels per group. The upbeat b-roll rule above still applies; these notes are how to make it work.
+- **Repeat the "If you see this…, it's your sign" shape.** It is the only upbeat b-roll reel YouTube pushed (805 views in day 1, 15 likes, a real fan). The other b-roll reels got 5–66 views: avoid "Want to…?" / "Do you feel…?" question hooks.
+- **Hook = keyword + time marker + "sign"**, e.g. "If you see this before 2027…", "…with 16 days left in 2026", "…this week, your lucky girl era starts." End by echoing it: "This was your sign."
+- **Frame 1 must be a smiling face close-up**, plus on-screen text of the hook from frame 1 (the glow-up reel opened on generic footage and held 16%).
+- **Topics that win:** new year / 2027 (3 of the top 4), vision board 2027 (1,212), lucky girl (1,059, best like rate). Use them in ≥5 of the 14 reels this week. Weak: glow up, dream life, confidence, future self, self worth (7–222) — secondary keywords only.
+- **Money:** weak on YouTube (209–255) but the "rich era" b-roll was the best Instagram reel (4 likes). Keep ≥2×/week as identity, and upload it to YouTube too.
+- **Post every reel to both Instagram and YouTube**, and post every slot (10 Dec reel-1 never went out; 11 Dec reel-3 skipped YouTube).
+- Keep reel-1 at ~00:40 UTC (US evening): all four ~1,000-view Shorts went out then.
+- Carousels: 5 of 7 got 0 likes. Only list versions of this week's winning topics (new year, vision board, lucky girl). Long-form: 12 sessions, ~17 views — unchanged until the owner decides (see report §6).
 
 ## ⏸ FORMAT E `asha_bedtime` — ON HOLD (owner did not like the sample on 2026-12-04; do NOT use it until a new direction is agreed)
 Why: four months, no viral reel. Our reels hold people ~5 s (IG avg watch 5 s of 30). The owner's reference reel

@@ -27,22 +27,25 @@ and what is spoken (both apps transcribe audio). So the keyword must appear in t
   Tags matter little; the title, description and spoken words matter most.
 
 ## 4. Keyword bank (refresh with research; seasonal first)
-Seasonal now (Dec–Jan): `new year affirmations` (best Short of W49, 1,365 views), `manifest 2027`, `new year manifestation`, `2027 goals`, `vision board 2027`.
+Seasonal now (Dec–Jan): `new year affirmations` (3 of the top 4 Shorts in W50: 1,027 · 805 in 1 day · W49 1,365), `vision board 2027` (new, 1,212), `manifest 2027`, `new year manifestation`, `2027 goals`, `winter solstice manifestation` (21 Dec only).
 
-Order updated 2026-12-07 (reports/2026-W49.md), by YouTube Shorts views since the Shorts feed picked us up on 1 Dec (median 939/Short).
-Feelings everyone knows at a specific moment won (anxiety 1,287, self love 1,248, love 1,017, sleep 939); money (209, 221) and career (396) were the weakest — money only as a specific story/identity moment, not a list. Early signals: 1–3 Shorts per cluster.
+Order updated 2026-12-14 (reports/2026-W50.md), by YouTube Shorts views over W49 + W50 (W50 median 223/Short, W49 942).
+Seasonal new year / vision board and the identity desire "lucky girl" won (1,059, best like rate). Feelings at a specific moment still work (anxiety 1,294, self love 1,252, love 1,018).
+Weak in W50: confidence 87, future self 58, self worth 222, glow up 7, dream life 66 — use them only as secondary keywords. Money: 209–255 on YouTube but the best Instagram reel (rich era, 4 likes) — keep ≥2×/week as identity, never a list. Early signals: 1–4 Shorts per cluster.
 
 | cluster | primary keywords | niche hashtags |
 |---|---|---|
-| anxiety / calm (new, W49 #2) | affirmations for anxiety, calm affirmations, overthinking affirmations, sunday scaries | #anxietyrelief #overthinking #calmmind |
-| self-love / confidence | self love affirmations, people pleaser affirmations, confidence affirmations, mirror affirmations | #selflove #confidence #mirrorwork |
-| love | love affirmations, self worth affirmations, manifest love | #loveaffirmations #selfworth #manifestlove |
-| methods | 369 method, future self, scripting manifestation, 55x5 method, how to manifest, manifestation techniques | #369method #scripting #manifestationtips |
+| new year / 2027 (seasonal, #1) | new year affirmations, manifest 2027, vision board 2027, new year manifestation, 2027 goals | #newyearaffirmations #manifest2027 #visionboard |
+| lucky girl (new, W50 #2) | lucky girl affirmations, lucky girl syndrome, it's your sign (secondary: glow up affirmations, dream life affirmations) | #luckygirlsyndrome #luckygirl #itsyoursign |
+| anxiety / calm | affirmations for anxiety, calm affirmations, overthinking affirmations | #anxietyrelief #overthinking #calmmind |
+| self-love | self love affirmations, people pleaser affirmations, mirror affirmations (secondary: confidence, self worth) | #selflove #selfloveaffirmations #mirrorwork |
+| love | love affirmations, manifest love | #loveaffirmations #manifestlove |
+| methods | 369 method, scripting manifestation, 55x5 method, how to manifest (future self only as secondary) | #369method #scripting #manifestationtips |
 | sleep / night | sleep affirmations, night affirmations, affirmations before bed | #sleepaffirmations #nightroutine |
-| affirmations (highest volume) | affirmations, daily affirmations, positive affirmations, affirmations that actually work | #affirmations #dailyaffirmations #positiveaffirmations |
-| habits | 21 day challenge, morning routine affirmations, consistency | #21daychallenge #morningroutine |
-| money (story only this week) | wealth mindset, money affirmations, abundance affirmations, manifest money | #moneyaffirmations #abundancemindset #manifestmoney |
-| career | manifest dream job, career affirmations, affirmations for success | #careergoals #successmindset |
+| affirmations (highest volume) | affirmations, daily affirmations, positive affirmations, gratitude affirmations | #affirmations #dailyaffirmations #positiveaffirmations |
+| money (identity / "rich era" only) | money affirmations, wealth mindset, abundance affirmations, rich era | #moneyaffirmations #abundancemindset #manifestmoney |
+| habits | morning routine affirmations, 21 day challenge, consistency | #21daychallenge #morningroutine |
+| career / confidence (weak, W49+W50) | manifest dream job, career affirmations, confidence affirmations | #careergoals #successmindset #confidence |
 | law of attraction | law of attraction, manifestation for beginners, manifesting tips | #lawofattraction #manifestation #manifesting |
 | app | manifestation app, affirmation app, AI affirmations | #manifestai #manifestationapp |
 
