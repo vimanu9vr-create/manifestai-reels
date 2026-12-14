@@ -1,0 +1,33 @@
+{
+ "name": "reel",
+ "title": "PANEER\nKHATAM?",
+ "story": {
+  "moment": "Evening, Meera opens the fridge for paneer and the box is empty",
+  "want": "a dinner that still works without paneer",
+  "payoff_shot": 4,
+  "app_turn": 4
+ },
+ "shots": [
+  {"text": "You planned paneer for dinner, and the paneer box is empty.",
+   "scene": "kitchen", "mood": ["surprised", "think"], "pose": "think",
+   "props": [{"type": "thought", "text": "PANEER\nKHATAM?", "x": 840, "y": 620}], "emph": ["empty"]},
+  {"text": "Don't change the gravy. Just change what goes into it.",
+   "scene": "kitchen", "mood": ["think", "happy"], "pose": "think",
+   "props": [{"type": "card", "label": "THE IDEA", "text": "Same masala, new star"}], "emph": ["gravy"]},
+  {"text": "Swap one: tofu cubes in the same matar or palak gravy.",
+   "scene": "kitchen", "mood": "happy", "pose": "wave",
+   "props": [{"type": "card", "label": "SWAP 1", "text": "Tofu matar"}], "emph": ["tofu"]},
+  {"text": "Swap two: boiled eggs in the same masala, for egg-eating homes.",
+   "scene": "kitchen", "mood": "happy", "pose": "wave",
+   "props": [{"type": "card", "label": "SWAP 2", "text": "Egg masala"}], "emph": ["eggs"]},
+  {"text": "Swap three: soaked chana or rajma, if you planned ahead.",
+   "scene": "desk", "mood": ["think", "happy"], "pose": "think",
+   "props": [{"type": "card", "label": "SWAP 3", "text": "Chana palak"}], "emph": ["chana"]},
+  {"text": "SpiceBox shows what you can still cook, and what's missing.",
+   "scene": "phone", "mood": "happy", "pose": "down",
+   "props": [{"type": "app", "screen": "cook", "dishes": [{"name": "Tofu matar + roti", "have": true}, {"name": "Chana palak + rice", "have": true}, {"name": "Palak paneer", "missing": "paneer"}]}], "emph": ["missing"]},
+  {"text": "Which swap would your family eat? Comment 1, 2 or 3. Link in bio.",
+   "scene": "phone", "mood": "happy", "pose": "wave",
+   "props": [{"type": "app", "screen": "cta"}], "emph": ["comment"]}
+ ]
+}
