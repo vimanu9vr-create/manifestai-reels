@@ -1,0 +1,84 @@
+{
+ "name": "ManifestAI_Session_2026-12-14_abundance",
+ "thumb": ["ABUNDANCE", "AFFIRMATIONS"],
+ "thumb_badge": "10 MIN",
+ "outfit": "kurta_maroon",
+ "parts": [
+  {"title": "Welcome", "scene": "balcony", "lines": [
+   {"say": "Hi, and welcome. This is your ten minute abundance affirmation session.", "mood": "happy", "pose": "wave", "pause": 1.0},
+   {"say": "Get comfortable wherever you are. Let your hands rest, and let your face soften.", "pause": 1.5},
+   {"say": "I will say each affirmation twice. Then it's your turn. Repeat it out loud, or softly in your mind.", "mood": "happy", "pause": 1.0},
+   {"say": "Abundance is not only money. It is time, love, health, ideas, and the feeling of enough.", "mood": "calm", "pose": "namaste", "pause": 1.5}
+  ]},
+  {"title": "Breathe", "scene": "balcony", "lines": [
+   {"say": "Let's start with three slow, open breaths.", "mood": "calm", "pose": "namaste", "pause": 1.0},
+   {"say": "Breathe in through your nose. One, two, three, four.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 1.5},
+   {"say": "And slowly breathe out.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+   {"say": "Breathe in again, and feel your chest open.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 3.0},
+   {"say": "And breathe out the feeling of not enough.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+   {"say": "One more time. Breathe in, and let yourself receive.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 3.0},
+   {"say": "And let it all go.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+   {"say": "Lovely. Now, let's begin.", "mood": "happy", "pause": 1.5}
+  ]},
+  {"title": "Part 1: An abundant mind", "scene": "mirror", "mood": "happy", "repeat_pause": 6.0, "affirmations": [
+   "I have more than enough, and I notice it every day.",
+   "My mind is open to new possibilities.",
+   "I release old stories about lack.",
+   "I deserve a life that feels full and generous.",
+   "Good things find their way to me.",
+   "I think in solutions, not in fear.",
+   "There is room for my success and everyone else's.",
+   "I am a magnet for good ideas and kind people.",
+   "I give myself permission to want more.",
+   "I feel calm and safe when I think about the future.",
+   "Every day I see a little more of what is possible.",
+   "Abundance feels natural to me.",
+   "I am already rich in many ways."
+  ]},
+  {"title": "Part 2: Wealth and opportunity", "scene": "cafe", "outfit": "casual", "mood": "determined", "repeat_pause": 6.0, "affirmations": [
+   "I welcome new streams of income into my life.",
+   "I spot opportunities and I act on them.",
+   "The work I do makes a real difference to people.",
+   "I am paid well for the value I bring.",
+   "I spend with intention and save with joy.",
+   "I make clear, confident decisions about my money.",
+   "Money is a tool I use to build a good life.",
+   "I grow my money skills a little more each week.",
+   "I am patient while my wealth grows.",
+   "I say yes to chances that excite me.",
+   "My bank account reflects my care and my effort.",
+   "I am building a future I feel proud of.",
+   "Wealth flows to me through honest, meaningful work."
+  ]},
+  {"title": "Part 3: Gratitude and receiving", "scene": "park", "outfit": "casual", "mood": "calm", "repeat_pause": 6.0, "affirmations": [
+   "I am thankful for everything I have right now.",
+   "I receive compliments, help and gifts with an open heart.",
+   "Gratitude makes my life feel bigger.",
+   "I share freely, and good things come back to me.",
+   "My time is precious, and I spend it on what matters.",
+   "I have enough love to give and to receive.",
+   "My body is healthy, and that is true wealth.",
+   "I enjoy simple moments without rushing.",
+   "I celebrate small wins as they happen.",
+   "I trust that life is working for me.",
+   "Every breath reminds me that I have enough.",
+   "I live with an open hand and a full heart.",
+   "Abundance is my way of life."
+  ]},
+  {"title": "Visualise", "scene": "terrace", "outfit": "kurta_teal", "lines": [
+   {"say": "Now, take a slow breath, and picture a normal day in your life, one year from now.", "mood": "calm", "pose": "namaste", "pause": 3.0},
+   {"say": "You wake up feeling rested. There is no rush, and no worry about money.", "mood": "calm", "pose": "namaste", "pause": 3.0},
+   {"say": "Look around. Where are you? Who is with you? What are you doing today?", "mood": "calm", "pose": "namaste", "pause": 4.0},
+   {"say": "Notice the feeling of enough. Let it settle in your chest, and in your shoulders.", "mood": "happy", "pose": "namaste", "pause": 4.0},
+   {"say": "Now ask yourself: what is one small step I can take this week, towards that day?", "mood": "think", "pose": "think", "pause": 5.0},
+   {"say": "Keep that one step in mind. That is where your abundance begins.", "mood": "determined", "pause": 2.0}
+  ]},
+  {"title": "Close", "scene": "balcony", "lines": [
+   {"say": "Take one more deep breath, and gently come back to the room.", "mood": "calm", "pose": "namaste", "pause": 2.0},
+   {"say": "Save this session, and come back to it whenever you want to feel abundant again.", "mood": "happy", "pause": 1.0},
+   {"say": "And if you want affirmations written about your own life, type your goal into ManifestAI. It writes them for you, with a five minute daily practice. The link is in the description.", "mood": "happy", "pose": "wave", "pause": 1.0},
+   {"say": "Thank you for being here. See you in the next session.", "mood": "happy", "pose": "wave", "pause": 2.5}
+  ]}
+ ],
+ "thumb_part": 0
+}
