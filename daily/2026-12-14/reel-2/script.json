@@ -1,0 +1,65 @@
+{
+ "name": "ManifestAI_2026-12-14_reel-2",
+ "format": "affirmations",
+ "voice": "af_bella",
+ "speed": 1.08,
+ "bright": true,
+ "hook": {
+  "text": "This is your sign: your lucky girl era starts tonight.",
+  "queries": [
+   "young woman big smile looking at camera close up",
+   "woman laughing looking at camera portrait sunny"
+  ]
+ },
+ "beats": [
+  {
+   "text": "Five lucky girl affirmations. Say them out loud, like you already believe them.",
+   "queries": [
+    "woman smiling mirror getting ready bright",
+    "woman laughing friends cafe daylight"
+   ]
+  },
+  {
+   "text": "I am so lucky. Everything always works out for me.",
+   "queries": [
+    "woman spinning happy sunshine dress",
+    "woman jumping joy beach sunny"
+   ]
+  },
+  {
+   "text": "I get good news every single day.",
+   "queries": [
+    "happy woman smiling reading phone",
+    "woman celebrating surprised happy phone"
+   ]
+  },
+  {
+   "text": "I am always in the right place at the right time.",
+   "queries": [
+    "woman walking city street smiling sunny",
+    "woman smiling travel airport happy"
+   ]
+  },
+  {
+   "text": "I attract open doors, kind people and happy surprises.",
+   "queries": [
+    "women friends laughing together outdoors",
+    "woman opening gift smiling face happy"
+   ]
+  },
+  {
+   "text": "I am the luckiest girl I know.",
+   "queries": [
+    "woman confetti celebration smiling",
+    "woman twirling happy flowers field"
+   ]
+  },
+  {
+   "text": "This was your sign. Send this to your luckiest friend. Want yours personalised? ManifestAI, link in bio.",
+   "queries": [
+    "woman laughing at phone screen happy",
+    "happy woman smiling at camera holding phone"
+   ]
+  }
+ ]
+}
