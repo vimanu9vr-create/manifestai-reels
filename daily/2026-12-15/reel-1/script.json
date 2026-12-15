@@ -1,0 +1,65 @@
+{
+ "name": "ManifestAI_2026-12-15_reel-1",
+ "format": "affirmations",
+ "voice": "af_bella",
+ "speed": 1.08,
+ "bright": true,
+ "hook": {
+  "text": "This is your sign: 2027 is your year.",
+  "queries": [
+   "young woman big smile looking at camera close up",
+   "woman laughing holding sparklers celebration"
+  ]
+ },
+ "beats": [
+  {
+   "text": "Five 2027 affirmations. Say them out loud, like you already believe them.",
+   "queries": [
+    "woman laughing looking at camera portrait sunny",
+    "woman smiling drinking coffee looking at camera"
+   ]
+  },
+  {
+   "text": "I am stepping into 2027 as my happiest self.",
+   "queries": [
+    "woman walking city street smiling sunny",
+    "happy woman smiling looking at camera sunshine"
+   ]
+  },
+  {
+   "text": "I attract good news, good people and big wins.",
+   "queries": [
+    "friends laughing together outdoor cafe",
+    "women friends laughing together sunny park"
+   ]
+  },
+  {
+   "text": "I am so proud of how far I have come.",
+   "queries": [
+    "proud woman smiling graduation cap outdoors",
+    "confident woman smiling portrait outdoors"
+   ]
+  },
+  {
+   "text": "I say yes to new adventures and new beginnings.",
+   "queries": [
+    "happy woman tourist smiling at camera sunny city",
+    "woman jumping joy beach sunny"
+   ]
+  },
+  {
+   "text": "I trust that my best chapter is just beginning.",
+   "queries": [
+    "woman smiling confetti party celebration",
+    "woman laughing new year party confetti"
+   ]
+  },
+  {
+   "text": "This was your sign. Save it and send it to your 2027 bestie. ManifestAI, link in bio.",
+   "queries": [
+    "happy woman smiling holding phone outdoors",
+    "two women friends hugging laughing outdoors"
+   ]
+  }
+ ]
+}
