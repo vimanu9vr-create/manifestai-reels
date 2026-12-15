@@ -1,0 +1,76 @@
+{
+ "photos": [
+  {
+   "id": 9714052,
+   "url": "https://www.pexels.com/photo/grayscale-photo-of-laughing-woman-9714052/",
+   "by": "Abisola Odewale",
+   "query": "happy laughing woman face close up"
+  },
+  {
+   "id": 6633736,
+   "url": "https://www.pexels.com/photo/woman-sitting-in-bed-and-writing-in-a-journal-6633736/",
+   "by": "kaboompics",
+   "query": "woman writing in journal cozy morning light"
+  },
+  {
+   "id": 9052578,
+   "url": "https://www.pexels.com/photo/smiling-woman-with-cup-9052578/",
+   "by": "Mike Jones",
+   "query": "woman smiling holding coffee cup window"
+  },
+  {
+   "id": 40091911,
+   "url": "https://www.pexels.com/photo/stylish-woman-strolling-outdoors-in-city-setting-40091911/",
+   "by": "Gabriel Tovar",
+   "query": "woman walking city street smiling sunny"
+  },
+  {
+   "id": 4350307,
+   "url": "https://www.pexels.com/photo/young-positive-asian-woman-using-smartphone-in-cafe-4350307/",
+   "by": "Ketut Subiyanto",
+   "query": "young woman texting on smartphone smiling"
+  },
+  {
+   "id": 6707635,
+   "url": "https://www.pexels.com/photo/woman-sitting-on-gray-couch-using-her-smartphone-6707635/",
+   "by": "Mikhail Nilov",
+   "query": "woman relaxing on sofa looking at phone happy"
+  },
+  {
+   "id": 4153279,
+   "url": "https://www.pexels.com/photo/woman-in-blue-long-sleeves-using-a-laptop-while-sitting-on-the-table-4153279/",
+   "by": "Mikael Blomkvist",
+   "query": "woman working on laptop at desk focused smiling"
+  },
+  {
+   "id": 6892908,
+   "url": "https://www.pexels.com/photo/pen-on-top-of-a-planner-6892908/",
+   "by": "cottonbro studio",
+   "query": "calendar planner on desk with pen"
+  },
+  {
+   "id": 2058791,
+   "url": "https://www.pexels.com/photo/woman-sitting-on-concrete-stairs-holding-sparkler-2058791/",
+   "by": "Johnny Edgardo Guzman",
+   "query": "woman looking at sparkler lights night happy"
+  },
+  {
+   "id": 6433863,
+   "url": "https://www.pexels.com/photo/portrait-of-smiling-friends-outdoors-6433863/",
+   "by": "Alexandr",
+   "query": "two women friends laughing together outdoors"
+  }
+ ],
+ "slides": [
+  "slide_01.jpg",
+  "slide_02.jpg",
+  "slide_03.jpg",
+  "slide_04.jpg",
+  "slide_05.jpg",
+  "slide_06.jpg",
+  "slide_07.jpg",
+  "slide_08.jpg",
+  "slide_09.jpg",
+  "slide_10.jpg"
+ ]
+}
