@@ -1,0 +1,65 @@
+{
+ "name": "ManifestAI_2026-12-15_reel-2",
+ "format": "affirmations",
+ "voice": "af_bella",
+ "speed": 1.08,
+ "bright": true,
+ "hook": {
+  "text": "If you see this tonight, your rich era starts now.",
+  "queries": [
+   "happy young woman smiling at camera portrait bright",
+   "happy woman laughing holding money cash"
+  ]
+ },
+ "beats": [
+  {
+   "text": "Five money affirmations. Say them out loud, like you already believe them.",
+   "queries": [
+    "woman smiling looking at camera portrait sunny",
+    "young woman laughing outdoors sunny portrait"
+   ]
+  },
+  {
+   "text": "I am so grateful money comes to me easily.",
+   "queries": [
+    "excited woman holding dollar bills smiling",
+    "woman smiling looking at phone good news"
+   ]
+  },
+  {
+   "text": "I say yes to big checks and bigger dreams.",
+   "queries": [
+    "woman celebrating success arms raised smiling",
+    "businesswoman smiling laptop celebrating"
+   ]
+  },
+  {
+   "text": "I treat myself and still watch my savings grow.",
+   "queries": [
+    "happy woman shopping bags smiling city",
+    "woman smiling cafe latte sunny"
+   ]
+  },
+  {
+   "text": "I am becoming the woman who books the trip.",
+   "queries": [
+    "happy woman traveler smiling at camera sunny",
+    "woman smiling sunglasses vacation resort"
+   ]
+  },
+  {
+   "text": "I welcome abundance with an open, happy heart.",
+   "queries": [
+    "woman laughing confetti celebration",
+    "woman smiling sunshine flowers field"
+   ]
+  },
+  {
+   "text": "This was your sign. Save it and send it to your future millionaire bestie. ManifestAI, link in bio.",
+   "queries": [
+    "happy woman smiling holding phone outdoors",
+    "two women friends laughing together outdoors sunny"
+   ]
+  }
+ ]
+}
