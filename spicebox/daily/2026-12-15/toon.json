@@ -1,0 +1,33 @@
+{
+ "name": "reel",
+ "title": "LIST vs\nBAG",
+ "story": {
+  "moment": "Meera comes back from the kirana with a full bag, and none of it matches the list",
+  "want": "a shopping list that matches what's actually missing at home",
+  "payoff_shot": 5,
+  "app_turn": 5
+ },
+ "shots": [
+  {"text": "You went to the kirana for five things and came back with eleven.",
+   "scene": "street", "mood": ["happy", "surprised"], "pose": "think",
+   "props": [{"type": "thought", "text": "5 ITEMS?\n11 BAGS!", "x": 840, "y": 620}], "emph": ["eleven"]},
+  {"text": "One: a second packet of jeera, because you forgot one was at home.",
+   "scene": "kitchen", "mood": ["think", "surprised"], "pose": "think",
+   "props": [{"type": "card", "label": "1. BOUGHT TWICE", "text": "Jeera"}], "emph": ["jeera"]},
+  {"text": "Two: biscuits, namkeen and a new achaar that nobody asked for.",
+   "scene": "kitchen", "mood": "happy", "pose": "wave",
+   "props": [{"type": "card", "label": "2. NOT ON THE LIST", "text": "Biscuits, namkeen, achaar"}], "emph": ["achaar"]},
+  {"text": "Three: the one thing you actually went for. Dhaniya. Forgotten.",
+   "scene": "kitchen", "mood": ["surprised", "tired"], "pose": "think",
+   "props": [{"type": "card", "label": "3. FORGOT", "text": "Dhaniya"}], "emph": ["forgotten"]},
+  {"text": "The fix is simple: check the shelf first, then write the list.",
+   "scene": "desk", "mood": ["think", "happy"], "pose": "think",
+   "props": [{"type": "card", "label": "THE FIX", "text": "Check first, then list"}], "emph": ["shelf"]},
+  {"text": "SpiceBox writes the list from what's actually running low at home.",
+   "scene": "phone", "mood": "happy", "pose": "down",
+   "props": [{"type": "app", "screen": "shopping", "items": ["Dhaniya", "Tomatoes 1 kg", "Toor dal 1 kg", "Curd"]}], "emph": ["low"]},
+  {"text": "Which one is you? Comment 1, 2 or 3. Link in bio.",
+   "scene": "phone", "mood": "happy", "pose": "wave",
+   "props": [{"type": "app", "screen": "cta"}], "emph": ["comment"]}
+ ]
+}

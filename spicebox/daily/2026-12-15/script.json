@@ -1,0 +1,28 @@
+{
+ "name": "reel",
+ "style": "toon",
+ "format": "story",
+ "hook": {
+  "text": "You went to the kirana for five things and came back with eleven."
+ },
+ "beats": [
+  {
+   "text": "One: a second packet of jeera, because you forgot one was at home."
+  },
+  {
+   "text": "Two: biscuits, namkeen and a new achaar that nobody asked for."
+  },
+  {
+   "text": "Three: the one thing you actually went for. Dhaniya. Forgotten."
+  },
+  {
+   "text": "The fix is simple: check the shelf first, then write the list."
+  },
+  {
+   "text": "SpiceBox writes the list from what's actually running low at home."
+  },
+  {
+   "text": "Which one is you? Comment 1, 2 or 3. Link in bio."
+  }
+ ]
+}
