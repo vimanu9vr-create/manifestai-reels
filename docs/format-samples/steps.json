@@ -1,0 +1,9 @@
+{"name":"sample_steps","format":"steps","voice":"af_bella","speed":1.08,"bright":true,
+ "hook":{"text":"The 5-step morning affirmation routine that feels amazing.","queries":["young woman big smile looking at camera close up","woman stretching smiling morning bedroom sunlight"]},
+ "beats":[
+  {"text":"Step 1: Before your phone, take three slow, happy breaths.","queries":["woman smiling eyes closed sunlight window","woman breathing relaxed balcony morning"]},
+  {"text":"Step 2: Smile at yourself in the mirror. Yes, really.","queries":["woman smiling mirror getting ready bright","woman laughing mirror bathroom"]},
+  {"text":"Step 3: Say three affirmations out loud, like you already believe them.","queries":["woman smiling talking happy portrait","confident woman smiling portrait outdoors"]},
+  {"text":"Step 4: Write one of them on a sticky note.","queries":["woman smiling writing notebook bright window","woman writing journal coffee smiling"]},
+  {"text":"Step 5: Picture one good thing that happens today.","queries":["woman smiling daydreaming coffee cafe","woman laughing friends cafe daylight"]},
+  {"text":"Save this for tomorrow morning. Want affirmations written for you? ManifestAI, link in bio.","queries":["woman smiling phone sunlight","happy woman smiling phone outdoors"]}]}

@@ -1,0 +1,8 @@
+{"name":"sample_one_affirmation","format":"one_affirmation","voice":"af_bella","speed":1.08,"bright":true,
+ "affirmation":"Everything is working out for me",
+ "hook":{"text":"Say this one affirmation three times before bed.","queries":["young woman big smile looking at camera close up","woman smiling cozy sweater warm light"]},
+ "beats":[
+  {"text":"Everything is working out for me.","queries":["woman smiling eyes closed sunlight window","woman smiling coffee balcony morning"]},
+  {"text":"Slower now. Everything is working out for me.","queries":["woman smiling relaxed sofa daylight","woman smiling reading book bright room"]},
+  {"text":"And once more, like you know it. Everything is working out for me.","queries":["confident woman smiling portrait outdoors","woman laughing friends sunny park"]},
+  {"text":"Save this and say it tonight.","queries":["woman smiling phone sunlight","happy woman smiling phone outdoors"]}]}

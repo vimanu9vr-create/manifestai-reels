@@ -1,0 +1,6 @@
+{"name":"sample_one_idea","format":"one_idea","voice":"af_bella","speed":1.08,"bright":true,
+ "hook":{"text":"This is why your words shape your year.","queries":["young woman big smile looking at camera close up","woman laughing looking at camera portrait sunny"]},
+ "beats":[
+  {"text":"What you say to yourself every day decides what you notice.","queries":["woman smiling walking city street sunny","woman smiling looking around market happy"]},
+  {"text":"And what you notice decides what you go for.","queries":["woman celebrating success laptop excited","woman running happy beach sunrise"]},
+  {"text":"So say it out loud: good things find me easily.","queries":["woman smiling arms raised sunshine","happy woman spinning sunshine field"]}]}

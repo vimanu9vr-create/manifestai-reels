@@ -142,6 +142,65 @@ def script_tips(path, s, toon):
     if errs: print("SCRIPT FAIL:\n- " + "\n- ".join(errs)); sys.exit(1)
     print(f"SCRIPT OK  hook={sc} (tips format, goal={goal})")
 
+# ---- Million-view formats (owner, 2026-12-15: "copy those format as it is"). See DAILY.md "MILLION-VIEW FORMATS".
+def _dur_check(path, lo, hi, hook_max, errs):
+    cj = os.path.join(os.path.dirname(path), "clips.json")
+    if os.path.exists(cj):
+        c = json.load(open(cj)); hs = c.get("hook_seconds"); d = c.get("duration", 0)
+        if hs is not None and hs > hook_max: errs.append(f"hook takes {hs:.1f}s to say (<={hook_max}s)")
+        if d and not lo <= d <= hi: errs.append(f"duration {d}s (want {lo}-{hi}s)")
+
+def _common(s, errs, max_hook_words=12, max_beat_words=16):
+    hook = s["hook"]["text"]; low = hook.lower()
+    if len(hook.split()) > max_hook_words: errs.append(f"hook is {len(hook.split())} words (<={max_hook_words})")
+    if low.startswith(BANNED_OPENERS): errs.append("hook opens with a banned opener")
+    for i, b in enumerate([s["hook"]] + s["beats"]):
+        t = b["text"].lower()
+        if any(g in t for g in GUARANTEE): errs.append(f"line {i} promises a guaranteed result")
+        if i and len(b["text"].split()) > max_beat_words: errs.append(f"beat {i} is {len(b['text'].split())} words (<={max_beat_words})")
+
+def _done(errs, name):
+    if errs: print("SCRIPT FAIL:\n- " + "\n- ".join(errs)); sys.exit(1)
+    print(f"SCRIPT OK  ({name} format)")
+
+def script_send_this(path, s):
+    """INAFISH 'send this to that person!!' (6.3M, 12 s) / 'im Jane doe' (7.3M, 15 s): a tiny, warm message made to be SENT."""
+    errs = []; _common(s, errs, 10, 14); beats = s["beats"]; hook = s["hook"]["text"].lower()
+    if not re.search(r"\b(send|share|tag)\b", hook): errs.append("hook must say 'send this to…' (the whole point is the share)")
+    if not 1 <= len(beats) <= 3: errs.append(f"{len(beats)} beats (want 1-3: it's a 12-18 s reel)")
+    if beats and not re.search(r"\b(send|share|tag)\b", beats[-1]["text"].lower()): errs.append("last beat must repeat the send/tag ask")
+    _dur_check(path, 9, 18, 3.6, errs); _done(errs, "send_this")
+
+def script_steps(path, s):
+    """EXTRACTS 'The 7-Step Affirmation Routine That Actually Works' (7.8M, 344K likes, 59 s): numbered how-to."""
+    errs = []; _common(s, errs, 12, 18); beats = s["beats"]
+    if not re.search(r"\d+[- ]step|\b(three|four|five|six|seven)[- ]step", s["hook"]["text"].lower()): errs.append("hook must name the number of steps ('The 5-step … routine')")
+    steps = [b for b in beats if re.match(r"^step \d+", b["text"].lower())]
+    if not 3 <= len(steps) <= 7: errs.append(f"{len(steps)} 'Step N:' beats (want 3-7, each starting 'Step 1:' …)")
+    if not re.search(r"\b(save|send|share|comment|link in bio)\b", beats[-1]["text"].lower()): errs.append("last beat needs a save/send CTA")
+    _dur_check(path, 28, 60, 4.0, errs); _done(errs, "steps")
+
+def script_one_idea(path, s):
+    """StikSpire 'This is why your words become your reality' (5.1M, 17 s): one idea, explained fast, ends on a line to say."""
+    errs = []; _common(s, errs, 10, 16); beats = s["beats"]
+    if not s["hook"]["text"].lower().startswith(("this is why", "here's why", "this is how", "the reason")): errs.append("hook must start 'This is why…' / 'This is how…'")
+    if not 2 <= len(beats) <= 4: errs.append(f"{len(beats)} beats (want 2-4: a 14-22 s reel)")
+    if not any(re.search(r"\b(say|tell yourself|repeat)\b", b["text"].lower()) for b in beats): errs.append("must end with a line for them to say ('So say: …')")
+    _dur_check(path, 10, 24, 3.2, errs); _done(errs, "one_idea")
+
+def script_one_affirmation(path, s):
+    """'Say this POWERFUL affirmation' (Innertune 2.0-2.5M) / 'Everything Works Out In My Favor! ONE AFFIRMATION' (2.2M): one line, repeated."""
+    errs = []; _common(s, errs, 12, 16); beats = s["beats"]
+    if not re.search(r"\b(say|repeat)\b", s["hook"]["text"].lower()): errs.append("hook must tell them to say/repeat the affirmation")
+    aff = s.get("affirmation", "").strip().lower().rstrip(".!")
+    if not aff: errs.append('script.json needs "affirmation": the one line')
+    else:
+        reps = sum(aff in b["text"].lower() for b in beats)
+        if reps < 3: errs.append(f"the affirmation is said {reps}x (want >=3, it's the whole reel)")
+        if not re.match(r"^(i\b|i'm\b|my\b|everything\b|every\b|life\b)", aff): errs.append("the affirmation must be first person / present tense")
+    if not re.search(r"\b(save|send|share|comment|link in bio)\b", beats[-1]["text"].lower()): errs.append("last beat needs a save/send CTA")
+    _dur_check(path, 12, 45, 3.5, errs); _done(errs, "one_affirmation")
+
 def script(path):
     s = json.load(open(path)); errs = []
     tj = os.path.join(os.path.dirname(path), "toon.json")
@@ -150,6 +209,10 @@ def script(path):
     if fmt == "affirmations": return script_affirmations(path, s)
     if fmt == "story_affirmations": return script_story_affirmations(path, s, toon)
     if fmt == "tips": return script_tips(path, s, toon)
+    if fmt == "send_this": return script_send_this(path, s)
+    if fmt == "steps": return script_steps(path, s)
+    if fmt == "one_idea": return script_one_idea(path, s)
+    if fmt == "one_affirmation": return script_one_affirmation(path, s)
     hook = s["hook"]["text"]; sc, notes = score(hook)
     if sc < 75: errs.append(f"hook scores {sc} (<75): {'; '.join(notes)}")
     hw = len(hook.split())

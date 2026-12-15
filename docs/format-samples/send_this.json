@@ -1,0 +1,5 @@
+{"name":"sample_send_this","format":"send_this","voice":"af_bella","speed":1.08,"bright":true,
+ "hook":{"text":"Send this to the friend who makes 2026 better.","queries":["two women friends laughing looking at camera","best friends hugging smiling outdoors sunny"]},
+ "beats":[
+  {"text":"You are so lucky to have each other. 2027 is your year, together.","queries":["friends laughing together outdoor cafe","women friends dancing happy sunshine"]},
+  {"text":"Send it now. Tag your person.","queries":["woman smiling holding phone outdoors","happy woman smiling reading phone"]}]}

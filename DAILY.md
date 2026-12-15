@@ -1,8 +1,39 @@
 # Daily ManifestAI content — runbook
 
+## 🏆 MILLION-VIEW FORMATS — the reel FORMAT rotation (owner, 2026-12-15: "copy those format as it is")
+Each format copies the structure of a YouTube Short with 1M+ views (checked 15 Dec 2026). Copy the STRUCTURE, length and
+title shape exactly; the words, footage (Pexels) and voice (Kokoro af_bella, speed 1.08, bright true, two "queries" per
+line) are ours. Never reupload their video, never use a celebrity's name, voice or clip, never copy their script word for
+word. All the upbeat rules below still apply. Set `"format"` in script.json to the format id; `hook_check.py script`
+checks each one. Log `"reel_format": "<id>"`.
+**Rotation:** continue from the last reel's `reel_format` in log.json (both slots share one cycle, so reel-1 and reel-2
+are never the same format on a day): `send_this` → `steps` → `one_idea` → `one_affirmation` → `affirmations` → repeat.
+Example scripts that pass QC: `docs/format-samples/<id>.json`.
+
+1. **`send_this`** — copies INAFISH "send this to that person!!😁" (6.3M views, 12 s) and "im Jane doe🫂" (7.3M, 15 s).
+   10–18 s. Hook (≤ 10 words) = "Send this to the friend who …" (warm, specific, upbeat). 1–3 beats: one short, lovely
+   message to that person (a compliment / "2027 is your year, together"). Last beat repeats "Send it now. Tag your person."
+   No ManifestAI in the voice (caption only). Title: "send this to <person>!! <emoji> #shorts". Caption: one line + tag ask.
+2. **`steps`** — copies EXTRACTS "The 7-Step Affirmation Routine That Actually Works" (7.8M, 344K likes, 59 s).
+   30–60 s (aim 45–55 s with 6–7 steps). Hook = "The <N>-step <keyword> routine that …" (never "guaranteed").
+   Each beat starts "Step 1: …" (≤ 18 words, a concrete, doable, happy action). ManifestAI may be the last step or in the
+   CTA. Last beat: "Save this for tomorrow morning. … ManifestAI, link in bio." Title: "The <N>-Step <Keyword> Routine …".
+3. **`one_idea`** — copies StikSpire "This is why your words become your reality" (5.1M, 17 s). 10–24 s.
+   Hook starts "This is why …" / "This is how …". 2–4 beats explain ONE idea honestly (what you say shapes what you notice
+   and act on — never "the universe will deliver"), last beat gives a line to say: "So say it out loud: …".
+4. **`one_affirmation`** — copies "Say this POWERFUL affirmation" (Innertune, 2.0–2.5M, 38–53 s) and "Everything Works Out
+   In My Favor! ONE AFFIRMATION" (2.2M). 12–45 s. script.json gets `"affirmation": "<one first-person line>"`.
+   Hook = "Say this one affirmation …". The same line is said ≥ 3 times (normal → "slower now" → "once more, like you know
+   it"), then "Save this and say it tonight." Title: "Say This ONE Affirmation <emoji> | <keyword>".
+5. **`affirmations`** — the 5-line list (copies "Attract wealth | money affirmations", 2.0M, 57 s, and our own best
+   "If you see this, it's your sign"): the existing shape in the next sections.
+Not copyable with our setup (don't try): the magic-trick reel (9M), celebrity-voice reels, real-person-on-camera
+(BK Shivani 2.9M) and affirmation songs (5.8–7.3M) — the owner may decide to add a face or an original song later.
+The DAILY VIRAL CHECK below still runs every reel: use its winner for the TOPIC and title wording inside today's format.
+
 ## 🔥 DAILY VIRAL CHECK — do this FIRST in every reel run (owner, 2026-12-15)
-Owner: "check in web daily and post what went viral". Each reel copies the SHAPE of something that went viral this
-week (hook wording, list length, structure, CTA, on-screen text). Never reupload or copy someone else's video,
+Owner: "check in web daily and post what went viral". Each reel uses the TOPIC/title of something that went viral this
+week, inside today's MILLION-VIEW FORMAT above (hook wording, list length, structure, CTA, on-screen text). Never reupload or copy someone else's video,
 footage, voice or exact script: we make our own version with our own words, Pexels b-roll and Kokoro. All the
 upbeat rules in the next section still apply (a viral reel that is sad, fear-based or promises results is skipped).
 1. **YouTube (real numbers, via Zapier `youtube_make_api_get_request`):** GET `https://www.googleapis.com/youtube/v3/search`
