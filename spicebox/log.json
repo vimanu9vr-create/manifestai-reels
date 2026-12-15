@@ -167,5 +167,18 @@
   ],
   "notes": "New from PLAN.md #11. Used execute_zapier_*_action with SpiceBox connection_ids; both accounts verified (spicebox / spicebox.app). Instagram first attempt 'still processing'; not live after 3 min, retried once OK. Waitlist 0 total / 0 last 24h.",
   "instagram_url": "https://www.instagram.com/reel/Dg7ih-4RvE4/"
+ },
+ {
+  "date": "2026-12-15",
+  "hook": "You went to the kirana for five things and came back with eleven.",
+  "folder": "spicebox/daily/2026-12-15",
+  "youtube_id": "yctcSJ3GX8g",
+  "instagram_media_id": "17892000447622421",
+  "published": [
+   "youtube",
+   "instagram"
+  ],
+  "notes": "New from PLAN.md #12. Used execute_zapier_*_action with SpiceBox connection_ids; both accounts verified (spicebox / spicebox.app). Instagram first attempt 'still processing'; not live after 3 min, retried once OK. Waitlist 0 total / 0 last 24h.",
+  "instagram_url": "https://www.instagram.com/reel/Dg-HNpvNo0N/"
  }
 ]
