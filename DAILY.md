@@ -1,5 +1,29 @@
 # Daily ManifestAI content — runbook
 
+## 🔥 DAILY VIRAL CHECK — do this FIRST in every reel run (owner, 2026-12-15)
+Owner: "check in web daily and post what went viral". Each reel copies the SHAPE of something that went viral this
+week (hook wording, list length, structure, CTA, on-screen text). Never reupload or copy someone else's video,
+footage, voice or exact script: we make our own version with our own words, Pexels b-roll and Kokoro. All the
+upbeat rules in the next section still apply (a viral reel that is sad, fear-based or promises results is skipped).
+1. **YouTube (real numbers, via Zapier `youtube_make_api_get_request`):** GET `https://www.googleapis.com/youtube/v3/search`
+   with `part=snippet, type=video, videoDuration=short, order=viewCount, publishedAfter=<today − 7 days>T00:00:00Z,
+   maxResults=15, relevanceLanguage=en`, once each for q = `affirmations #shorts`, `manifestation #shorts`, and today's
+   desire (e.g. `money affirmations`). Then GET `/youtube/v3/videos?part=statistics,snippet&id=<ids>` for view counts.
+   Keep English, on-niche Shorts (drop prayers, zodiac, memes, other languages). Viral = ≥ 10,000 views in ≤ 7 days.
+2. **Web (Instagram/TikTok trends):** 1–2 WebSearch calls (e.g. "viral affirmation reel this week", "manifestation
+   trend TikTok December 2026"). Instagram view counts aren't available to us, so use these only for named trends/formats.
+3. **Pick ONE winner** that fits the upbeat rules and isn't the shape we used in the last 2 reels. Write down what to
+   copy: hook pattern, number of lines, how the list is shown, CTA, title wording. Use its title pattern for our
+   YouTube title too (keyword still first).
+4. **Log it:** add `"viral_ref": {"url", "title", "channel", "views", "days_old", "copied": "<what we copied>"}` to the
+   reel's log.json entry, and name it in the owner summary ("Inspired by: <title>, <views> views in <n> days").
+5. If nothing on-niche passes 10K views this week, fall back to our own best performer (the "If you see this, it's
+   your sign" shape) and say so in the summary.
+First check (15 Dec): "Life-Changing Affirmations 🔥" (CoachBSR) 213K views in 6 days; "12:12 Affirmations ✨" (CoachBSR)
+44K in 3 days; "SAY THESE EVERY DAY IN DECEMBER ❄️ Short Gratitude Affirmations" (Wake Me Up) 18.6K, 828 likes, 100
+comments in 5 days; "The Most Powerful Way To Start Your Morning 🙏" 10.9K in 5 days. Pattern: short title + one
+emoji, a time hook (this month / 12:12 / morning), "say these every day".
+
 ## ⚠️ BOTH REELS: UPBEAT B-ROLL (owner, 2026-12-11) — overrides EVERYTHING below about format, tone, hooks and Asha
 Why: the owner said the reels "feel depressed", "no one is watching", "even I'm not watching", and followers are unfollowing
 (Instagram 109 → 104 in a week). Almost every hook since November opened on failure ("Rejected again", "You quit on day 4",
