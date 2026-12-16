@@ -1,0 +1,65 @@
+{
+ "name": "ManifestAI_2026-12-16_reel-2",
+ "format": "steps",
+ "voice": "af_bella",
+ "speed": 1.08,
+ "bright": true,
+ "hook": {
+  "text": "The 6-step confidence affirmations routine for every morning.",
+  "queries": [
+   "confident young woman big smile looking at camera close up",
+   "smiling woman portrait sunny park looking at camera"
+  ]
+ },
+ "beats": [
+  {
+   "text": "Step 1: Stand tall, shoulders back, and smile like you just heard amazing news.",
+   "queries": [
+    "confident woman smiling arms crossed looking at camera",
+    "woman laughing excited happy close up"
+   ]
+  },
+  {
+   "text": "Step 2: Say your first confidence affirmation out loud: I am proud of who I'm becoming.",
+   "queries": [
+    "confident woman smiling talking portrait outdoors",
+    "woman smiling proud portrait sunlight"
+   ]
+  },
+  {
+   "text": "Step 3: Look in the mirror and say: I walk into every room like I belong.",
+   "queries": [
+    "woman smiling at camera applying makeup bright",
+    "confident woman walking into office smiling"
+   ]
+  },
+  {
+   "text": "Step 4: Wear one thing that makes you feel amazing. Your favourite song counts too.",
+   "queries": [
+    "happy woman smiling at camera stylish outfit sunny street",
+    "woman dancing happy headphones kitchen"
+   ]
+  },
+  {
+   "text": "Step 5: Say it again: Today is my day, and I'm ready for every good thing.",
+   "queries": [
+    "happy woman smiling close up sunshine city",
+    "happy woman spinning outdoors sunshine"
+   ]
+  },
+  {
+   "text": "Step 6: Text one friend something kind. Confidence grows when you share it.",
+   "queries": [
+    "woman smiling texting phone cafe",
+    "two women friends hugging laughing sunny"
+   ]
+  },
+  {
+   "text": "Save this for tomorrow morning. Want affirmations written just for you? ManifestAI, link in bio.",
+   "queries": [
+    "young woman smiling at phone outdoors sunny",
+    "happy woman smiling phone outdoors"
+   ]
+  }
+ ]
+}
