@@ -3777,5 +3777,145 @@
   "youtube_id": "sVetgK1sigs",
   "folder": "longform/2026-12-16",
   "thumbnail_set": false
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "reel-2",
+  "keyword": "confidence affirmations",
+  "type": "reel",
+  "folder": "daily/2026-12-16/reel-2",
+  "hook": "The 6-step confidence affirmations routine for every morning.",
+  "reel_format": "steps",
+  "format": "b-roll upbeat (build_story + Kokoro af_bella)",
+  "cta": "Save this for tomorrow morning. Want affirmations written just for you? ManifestAI, link in bio.",
+  "duration": 44.0,
+  "instagram_media_id": "18149962804595654",
+  "instagram_url": "https://www.instagram.com/reel/DhAvefGoZ1u/",
+  "youtube_id": "QOz_hD7K8Ko",
+  "video_url": "https://raw.githubusercontent.com/vimanu9vr-create/manifestai-reels/d37f92fe315d6755448fddacdb8fb064cc3b58f5/daily/2026-12-16/reel-2/ManifestAI_2026-12-16_reel-2.mp4",
+  "clips": [
+   {
+    "id": 8496263,
+    "url": "https://www.pexels.com/video/beautiful-model-looking-at-camera-8496263/",
+    "by": "Ivan S",
+    "query": "confident young woman big smile looking at camera close up",
+    "key": "000"
+   },
+   {
+    "id": 6145956,
+    "url": "https://www.pexels.com/video/a-girl-smiling-6145956/",
+    "by": "Keira Burton",
+    "query": "smiling woman portrait sunny park looking at camera",
+    "key": "001"
+   },
+   {
+    "id": 7490447,
+    "url": "https://www.pexels.com/video/a-woman-posing-for-the-camera-7490447/",
+    "by": "RDNE Stock project",
+    "query": "confident woman smiling arms crossed looking at camera",
+    "key": "010"
+   },
+   {
+    "id": 8724248,
+    "url": "https://www.pexels.com/video/happy-woman-looking-at-camera-8724248/",
+    "by": "Tima Miroshnichenko",
+    "query": "woman laughing excited happy close up",
+    "key": "011"
+   },
+   {
+    "id": 5975261,
+    "url": "https://www.pexels.com/video/a-woman-having-phone-call-5975261/",
+    "by": "Ono  Kosuki",
+    "query": "confident woman smiling talking portrait outdoors",
+    "key": "020"
+   },
+   {
+    "id": 7089151,
+    "url": "https://www.pexels.com/video/a-woman-posing-for-the-camera-7089151/",
+    "by": "Polina ⠀",
+    "query": "woman smiling proud portrait sunlight",
+    "key": "021"
+   },
+   {
+    "id": 6668619,
+    "url": "https://www.pexels.com/video/a-woman-applying-makeup-6668619/",
+    "by": "cottonbro studio",
+    "query": "woman smiling at camera applying makeup bright",
+    "key": "030"
+   },
+   {
+    "id": 38870232,
+    "url": "https://www.pexels.com/video/confident-businesswoman-in-modern-office-38870232/",
+    "by": "Yusuf Çelik",
+    "query": "confident woman walking into office smiling",
+    "key": "031"
+   },
+   {
+    "id": 18826728,
+    "url": "https://www.pexels.com/video/green-coat-white-sneakers-jeans-black-hat-18826728/",
+    "by": "Viktoria Stasik",
+    "query": "happy woman smiling at camera stylish outfit sunny street",
+    "key": "040"
+   },
+   {
+    "id": 6868325,
+    "url": "https://www.pexels.com/video/a-woman-with-colorful-hair-dancing-6868325/",
+    "by": "olia danilevich",
+    "query": "woman dancing happy headphones kitchen",
+    "key": "041"
+   },
+   {
+    "id": 6529562,
+    "url": "https://www.pexels.com/video/food-plate-healthy-morning-6529562/",
+    "by": "RDNE Stock project",
+    "query": "happy woman smiling close up sunshine city",
+    "key": "050"
+   },
+   {
+    "id": 9734078,
+    "url": "https://www.pexels.com/video/woman-with-a-beautiful-view-spinning-around-9734078/",
+    "by": "ROMAN ODINTSOV",
+    "query": "happy woman spinning outdoors sunshine",
+    "key": "051"
+   },
+   {
+    "id": 7218878,
+    "url": "https://www.pexels.com/video/woman-sitting-on-bench-using-a-cellphone-7218878/",
+    "by": "Blue Bird",
+    "query": "woman smiling texting phone cafe",
+    "key": "060"
+   },
+   {
+    "id": 10673302,
+    "url": "https://www.pexels.com/video/young-women-having-a-picnic-at-a-park-10673302/",
+    "by": "Ron Lach",
+    "query": "two women friends hugging laughing sunny",
+    "key": "061"
+   },
+   {
+    "id": 8519571,
+    "url": "https://www.pexels.com/video/a-woman-using-her-cellphone-8519571/",
+    "by": "Artem Podrez",
+    "query": "young woman smiling at phone outdoors sunny",
+    "key": "070"
+   },
+   {
+    "id": 13801225,
+    "url": "https://www.pexels.com/video/woman-doing-facetime-13801225/",
+    "by": "Mizuno K",
+    "query": "happy woman smiling phone outdoors",
+    "key": "071"
+   }
+  ],
+  "viral_ref": {
+   "url": "https://www.youtube.com/watch?v=1yvtEuPpCcQ",
+   "title": "Speak These 5 Lines Every Morning ✨ | Your Life Will Change",
+   "channel": "@The_Asthetic72",
+   "views": 38493,
+   "days_old": 4,
+   "copied": "topic (confidence lines spoken every morning) + 'every morning' title wording + ✨ emoji; structure is steps; no deity/celebrity name, our own lines"
+  },
+  "format_ref": "EXTRACTS 'The 7-Step Affirmation Routine That Actually Works' (7.8M, 59 s)",
+  "notes": "Instagram first call returned 'still processing'; after 3 min the reel was not in newest media, retried once -> posted (single post verified). Reel-1 at ~19:20 IST: YouTube 140 views/1 like, Instagram 0 likes/0 comments (insights not permitted for the app)."
  }
 ]
