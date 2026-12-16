@@ -1,0 +1,7 @@
+{"name": "ManifestAI_2026-12-16_reel-1", "format": "send_this", "voice": "af_bella", "speed": 1.08, "bright": true,
+ "hook": {"text": "Send this to the friend you're grateful for this December.", "queries": ["two women friends laughing looking at camera", "two smiling women friends walking city sunny day"]},
+ "beats": [
+  {"text": "Gratitude affirmations, just for you: I'm so lucky you're my friend.", "queries": ["women friends laughing together cafe", "friends smiling taking selfie sunny"]},
+  {"text": "Thank you for every laugh. 2027 is our year, together.", "queries": ["group of friends laughing at dinner table", "women friends celebrating christmas lights smiling"]},
+  {"text": "Send it now. Tag your person.", "queries": ["young woman smiling at phone close up", "happy woman smiling reading phone"]}
+ ]}
