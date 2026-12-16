@@ -180,5 +180,18 @@
   ],
   "notes": "New from PLAN.md #12. Used execute_zapier_*_action with SpiceBox connection_ids; both accounts verified (spicebox / spicebox.app). Instagram first attempt 'still processing'; not live after 3 min, retried once OK. Waitlist 0 total / 0 last 24h.",
   "instagram_url": "https://www.instagram.com/reel/Dg-HNpvNo0N/"
+ },
+ {
+  "date": "2026-12-16",
+  "hook": "We just built the first real screen of SpiceBox. Want to see it?",
+  "folder": "spicebox/daily/2026-12-16",
+  "youtube_id": "GG6js_UPsSY",
+  "instagram_media_id": "17883061473563182",
+  "published": [
+   "youtube",
+   "instagram"
+  ],
+  "notes": "New from PLAN.md #13 (B, cook-right-now screen). Used execute_zapier_*_action with SpiceBox connection_ids; both accounts verified (spicebox / spicebox.app). Instagram first attempt 'still processing'; not live after 3 min, retried once OK. Waitlist 0 total / 0 last 24h.",
+  "instagram_url": "https://www.instagram.com/reel/DhAsH5IIjzx/"
  }
 ]
