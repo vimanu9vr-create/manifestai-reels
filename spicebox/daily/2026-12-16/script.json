@@ -1,0 +1,28 @@
+{
+ "name": "reel",
+ "style": "toon",
+ "format": "story",
+ "hook": {
+  "text": "We just built the first real screen of SpiceBox. Want to see it?"
+ },
+ "beats": [
+  {
+   "text": "It answers one question at 7 pm: what can I cook right now?"
+  },
+  {
+   "text": "It checks what's at home and shows the dinners you can make."
+  },
+  {
+   "text": "Missing just one thing? One tap adds it to the shopping list."
+  },
+  {
+   "text": "So dinner starts with what you have, not another trip to the kirana."
+  },
+  {
+   "text": "Should it show two dishes or five? Comment 2 or 5."
+  },
+  {
+   "text": "Free early access is open now. Link in bio."
+  }
+ ]
+}

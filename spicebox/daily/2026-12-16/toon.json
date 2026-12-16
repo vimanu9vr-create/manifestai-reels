@@ -1,0 +1,36 @@
+{
+ "name": "reel",
+ "title": "COOK\nRIGHT NOW",
+ "story": {
+  "moment": "Build in public: showing the first SpiceBox screen, 'what can I cook right now'",
+  "want": "to know at 7 pm what dinner is possible with what's already at home",
+  "payoff_shot": 3,
+  "app_turn": 3
+ },
+ "shots": [
+  {"text": "We just built the first real screen of SpiceBox. Want to see it?",
+   "scene": "desk", "mood": ["determined", "happy"], "pose": "hold",
+   "props": [{"type": "notebook"}], "emph": ["first"]},
+  {"text": "It answers one question at 7 pm: what can I cook right now?",
+   "scene": "kitchen", "mood": "think", "pose": "think",
+   "props": [{"type": "thought", "text": "AAJ KYA\nBANAYE?", "x": 840, "y": 620}], "emph": ["right"]},
+  {"text": "It checks what's at home and shows the dinners you can make.",
+   "scene": "phone", "mood": ["surprised", "happy"], "pose": "down",
+   "props": [{"type": "app", "screen": "cook", "dishes": [
+     {"name": "Jeera aloo + roti", "have": true},
+     {"name": "Masoor dal + rice", "have": true},
+     {"name": "Bhindi masala", "missing": "bhindi"}]}], "emph": ["home"]},
+  {"text": "Missing just one thing? One tap adds it to the shopping list.",
+   "scene": "phone", "mood": "happy", "pose": "down",
+   "props": [{"type": "app", "screen": "shopping", "items": ["Bhindi 500 g", "Curd", "Dhaniya"]}], "emph": ["tap"]},
+  {"text": "So dinner starts with what you have, not another trip to the kirana.",
+   "scene": "kitchen", "mood": "happy", "pose": "wave",
+   "props": [{"type": "card", "label": "THE IDEA", "text": "Cook from what you have"}], "emph": ["have"]},
+  {"text": "Should it show two dishes or five? Comment 2 or 5.",
+   "scene": "cafe", "mood": ["think", "happy"], "pose": "wave",
+   "props": [{"type": "comment", "text": "2 OR 5?"}], "emph": ["Comment"]},
+  {"text": "Free early access is open now. Link in bio.",
+   "scene": "phone", "mood": "happy", "pose": "wave",
+   "props": [{"type": "app", "screen": "cta"}], "emph": ["Free"]}
+ ]
+}
