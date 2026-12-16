@@ -1,0 +1,94 @@
+{
+ "name": "ManifestAI_Session_2026-12-16_sleep-quiet-mind",
+ "thumb": ["QUIET", "MIND"],
+ "thumb_badge": "10 MIN",
+ "outfit": "pajamas",
+ "parts": [
+  {"title": "Welcome", "scene": "room_night",
+   "lines": [
+    {"say": "Hello, and welcome. This is your ten minute sleep session for a quiet mind.", "mood": "happy", "pose": "wave", "pause": 1.0},
+    {"say": "Find a comfortable position. Lie back, pull your blanket close, and let your hands rest.", "mood": "calm", "pause": 1.5},
+    {"say": "You will hear each affirmation twice. In the pause, whisper it back, or just let the words wash over you.", "mood": "happy", "pause": 1.0},
+    {"say": "If your mind wanders, that's okay. Simply come back to my voice.", "mood": "calm", "pose": "namaste", "pause": 1.5}
+   ]},
+  {"title": "Breathe", "scene": "room_night",
+   "lines": [
+    {"say": "First, let's slow everything down with three deep breaths.", "mood": "calm", "pose": "namaste", "pause": 1.0},
+    {"say": "Breathe in slowly, and fill your belly with air.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 3.0},
+    {"say": "Now breathe out, a little longer than you breathed in.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+    {"say": "Breathe in again, and notice the bed beneath you.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 3.0},
+    {"say": "And breathe out, letting your forehead go smooth.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+    {"say": "Last one. Breathe in calm.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 3.0},
+    {"say": "And breathe out anything you are still holding.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+    {"say": "Lovely. Let's begin.", "mood": "calm", "pause": 1.5}
+   ]},
+  {"title": "Part 1: Slowing my thoughts", "scene": "room_night", "mood": "calm",
+   "affirmations": [
+    "My thoughts are slowing down, like a car coming gently to a stop.",
+    "I notice my thoughts, and I let them pass.",
+    "I do not have to follow every thought tonight.",
+    "My mind is allowed to be quiet now.",
+    "Whatever I am thinking about can wait for daylight.",
+    "I trade worry for slow, easy breathing.",
+    "I am not my busy thoughts. I am the calm behind them.",
+    "Each breath out makes my mind a little softer.",
+    "I let my questions rest until tomorrow.",
+    "There is space between my thoughts, and I rest in that space.",
+    "My mind feels lighter with every word I hear.",
+    "I choose peace over planning tonight.",
+    "I am learning to quiet my mind, and it gets easier each night."
+   ],
+   "repeat_pause": 6.0},
+  {"title": "Part 2: My body is ready to rest", "scene": "terrace", "mood": "calm",
+   "affirmations": [
+    "My eyes feel heavy, and that feels good.",
+    "My jaw is loose, and my tongue rests softly.",
+    "My shoulders drop away from my ears.",
+    "My arms and hands feel warm and still.",
+    "My chest rises and falls in a slow rhythm.",
+    "My back sinks deeper into the bed.",
+    "My legs are heavy, relaxed and comfortable.",
+    "My feet are warm, and my toes let go.",
+    "My whole body feels safe and supported.",
+    "I am comfortable exactly where I am.",
+    "My body knows how to fall asleep, and I let it.",
+    "Rest is flowing into every part of me.",
+    "I am calm from my head to my feet."
+   ],
+   "repeat_pause": 6.0},
+  {"title": "Part 3: Peaceful night, bright morning", "scene": "room_night", "mood": "calm",
+   "affirmations": [
+    "I deserve a full night of peaceful rest.",
+    "Sleep finds me easily tonight.",
+    "I sleep deeply and wake up refreshed.",
+    "If I wake in the night, I drift back to sleep with ease.",
+    "My dreams are gentle, calm and kind.",
+    "I trust that tomorrow will take care of itself.",
+    "I did my best today, and my best is enough.",
+    "I am thankful for this quiet moment of rest.",
+    "While I sleep, my body and mind grow stronger.",
+    "I wake up with energy, clarity and a light heart.",
+    "Tomorrow I greet the day with a smile.",
+    "I am safe, I am calm, and I am at peace.",
+    "I welcome sleep now, like an old friend."
+   ],
+   "repeat_pause": 6.0},
+  {"title": "Visualise", "scene": "terrace",
+   "lines": [
+    {"say": "Now, keep breathing slowly, and imagine you are lying under a soft night sky.", "mood": "calm", "pose": "namaste", "pause": 3.0},
+    {"say": "The air is cool and fresh. The stars are quietly shining above you.", "mood": "calm", "pose": "namaste", "pause": 4.0},
+    {"say": "Each thought that comes up becomes a small star, and floats away into the dark.", "mood": "calm", "pose": "namaste", "pause": 5.0},
+    {"say": "The sky gets quieter. Your mind gets quieter too.", "mood": "calm", "pose": "namaste", "pause": 5.0},
+    {"say": "Now picture the morning light, and you waking up rested, calm and happy.", "mood": "happy", "pose": "namaste", "pause": 4.0},
+    {"say": "Hold that peaceful feeling, and let it carry you into sleep.", "mood": "calm", "pose": "namaste", "pause": 3.0}
+   ]},
+  {"title": "Close", "scene": "room_night",
+   "lines": [
+    {"say": "Stay here and rest for as long as you need. You don't have to do anything else.", "mood": "calm", "pose": "namaste", "pause": 2.0},
+    {"say": "Save this video, so it's here for you on any busy night.", "mood": "happy", "pause": 1.0},
+    {"say": "And if you'd like affirmations written about your own life, type your goal into ManifestAI. It writes them for you, with a five minute daily practice. The link is in the description.", "mood": "happy", "pause": 1.0},
+    {"say": "Rest well. Sweet dreams.", "mood": "calm", "pose": "namaste", "pause": 3.0}
+   ]}
+ ],
+ "thumb_part": 0
+}
