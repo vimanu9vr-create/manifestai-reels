@@ -4098,5 +4098,103 @@
   "youtube_id": "LJ8WltLCbIs",
   "folder": "longform/2026-12-17",
   "thumbnail_set": false
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "reel-2",
+  "keyword": "self love affirmation",
+  "type": "reel",
+  "folder": "daily/2026-12-17/reel-2",
+  "hook": "Say this one self love affirmation out loud tonight.",
+  "reel_format": "one_affirmation",
+  "format": "b-roll upbeat (build_story + Kokoro af_bella)",
+  "cta": "Save this, say it tonight, and send it to your best friend.",
+  "duration": 17.9,
+  "instagram_media_id": "18074334209790634",
+  "instagram_url": "https://www.instagram.com/reel/DhDT-akOkJT/",
+  "youtube_id": "YTpyAbs7vXY",
+  "video_commit": "c95db75179099f7c49de2dcbe0f1b69677b604ff",
+  "video_url": "https://raw.githubusercontent.com/vimanu9vr-create/manifestai-reels/c95db75179099f7c49de2dcbe0f1b69677b604ff/daily/2026-12-17/reel-2/ManifestAI_2026-12-17_reel-2.mp4",
+  "clips": [
+   {
+    "id": 6145945,
+    "url": "https://www.pexels.com/video/young-woman-sitting-on-a-wooden-bench-6145945/",
+    "by": "Keira Burton",
+    "query": "woman laughing looking at camera sunny outdoors",
+    "key": "000"
+   },
+   {
+    "id": 12322759,
+    "url": "https://www.pexels.com/video/a-woman-applying-makeup-12322759/",
+    "by": "RDNE Stock project",
+    "query": "woman smiling applying makeup mirror bright room",
+    "key": "001"
+   },
+   {
+    "id": 7846004,
+    "url": "https://www.pexels.com/video/woman-is-dancing-7846004/",
+    "by": "Leeloo The First",
+    "query": "happy woman dancing sunshine smiling",
+    "key": "010"
+   },
+   {
+    "id": 11760021,
+    "url": "https://www.pexels.com/video/a-young-woman-posing-while-sitting-on-top-of-a-car-11760021/",
+    "by": "ROMAN ODINTSOV",
+    "query": "woman smiling hair flip sunlight",
+    "key": "011"
+   },
+   {
+    "id": 7477118,
+    "url": "https://www.pexels.com/video/close-up-video-of-a-woman-s-face-7477118/",
+    "by": "Angela Roma",
+    "query": "woman smiling eyes closed sunlight window",
+    "key": "020"
+   },
+   {
+    "id": 6798981,
+    "url": "https://www.pexels.com/video/a-woman-drinking-a-coffee-6798981/",
+    "by": "Michelle Leman",
+    "query": "woman smiling coffee balcony morning",
+    "key": "021"
+   },
+   {
+    "id": 12788758,
+    "url": "https://www.pexels.com/video/boy-and-girl-sitting-and-talking-in-park-12788758/",
+    "by": "Mizuno K",
+    "query": "woman laughing friends sunny park",
+    "key": "030"
+   },
+   {
+    "id": 6082950,
+    "url": "https://www.pexels.com/video/woman-wearing-hijab-smiling-6082950/",
+    "by": "Keira Burton",
+    "query": "confident woman smiling portrait outdoors",
+    "key": "031"
+   },
+   {
+    "id": 7535490,
+    "url": "https://www.pexels.com/video/woman-using-mobile-phone-7535490/",
+    "by": "Los Muertos Crew",
+    "query": "woman smiling texting phone outdoors sunny",
+    "key": "040"
+   },
+   {
+    "id": 8508888,
+    "url": "https://www.pexels.com/video/happy-women-posing-together-8508888/",
+    "by": "Anastasia  Shuraeva",
+    "query": "two women friends laughing hugging outdoors",
+    "key": "041"
+   }
+  ],
+  "viral_ref": {
+   "url": "https://www.youtube.com/watch?v=8IOBiAW1Py8",
+   "title": "I Don't Chase, I Attract | Christmas Affirmation",
+   "channel": "Linen & Ink",
+   "views": 15988,
+   "days_old": 7,
+   "copied": "topic (self love / 'I don't chase, I attract') + title wording inside our one_affirmation format; our own line 'I don't chase, I attract what's mine', our footage and voice"
+  },
+  "format_ref": "Innertune 'Say this POWERFUL affirmation' (2.0-2.5M) / 'Everything Works Out In My Favor! ONE AFFIRMATION' (2.2M)"
  }
 ]
