@@ -193,5 +193,18 @@
   ],
   "notes": "New from PLAN.md #13 (B, cook-right-now screen). Used execute_zapier_*_action with SpiceBox connection_ids; both accounts verified (spicebox / spicebox.app). Instagram first attempt 'still processing'; not live after 3 min, retried once OK. Waitlist 0 total / 0 last 24h.",
   "instagram_url": "https://www.instagram.com/reel/DhAsH5IIjzx/"
+ },
+ {
+  "date": "2026-12-17",
+  "hook": "We can build only one SpiceBox feature next. You get to pick.",
+  "folder": "spicebox/daily/2026-12-17",
+  "youtube_id": "gyLx_71utdM",
+  "instagram_media_id": "18038371604877094",
+  "published": [
+   "youtube",
+   "instagram"
+  ],
+  "notes": "New from PLAN.md #6 (B, feature vote 1/2/3: week plan, shopping list, family diets). Used execute_zapier_*_action with SpiceBox connection_ids; both accounts verified (spicebox / spicebox.app). Instagram first attempt 'still processing'; not live after 3 min, retried once OK. Waitlist 0 total / 0 last 24h.",
+  "instagram_url": "https://www.instagram.com/reel/DhDQhhVJliL/"
  }
 ]
