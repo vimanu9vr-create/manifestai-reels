@@ -1,0 +1,37 @@
+{
+ "name": "ManifestAI_2026-12-17_reel-1",
+ "format": "one_idea",
+ "voice": "af_bella",
+ "speed": 1.08,
+ "bright": true,
+ "hook": {
+  "text": "This is why lucky girl syndrome actually works.",
+  "queries": [
+   "happy woman laughing portrait sunshine",
+   "woman laughing happily with friends outdoors sunny"
+  ]
+ },
+ "beats": [
+  {
+   "text": "When you expect good luck, you start noticing every good chance.",
+   "queries": [
+    "smiling young woman walking street sunny looking around",
+    "happy woman finding something surprised smiling"
+   ]
+  },
+  {
+   "text": "So you say yes more, smile at more people, and try more things.",
+   "queries": [
+    "happy women friends laughing at table summer",
+    "woman dancing happy outdoors sunshine"
+   ]
+  },
+  {
+   "text": "So say it out loud: I'm the luckiest girl I know.",
+   "queries": [
+    "happy woman smiling at camera celebrating confetti",
+    "happy woman laughing looking at camera sunny park"
+   ]
+  }
+ ]
+}
