@@ -1,0 +1,94 @@
+{
+ "name": "ManifestAI_Session_2026-12-17_gratitude-thankful-heart",
+ "thumb": ["GRATITUDE", "AFFIRMATIONS"],
+ "thumb_badge": "10 MIN",
+ "outfit": "kurta_maroon",
+ "parts": [
+  {"title": "Welcome", "scene": "room_night",
+   "lines": [
+    {"say": "Hi, and welcome. This is your ten minute gratitude session, for a thankful heart.", "mood": "happy", "pose": "wave", "pause": 1.0},
+    {"say": "As the year comes to a close, let's pause and notice everything that carried you this far.", "mood": "calm", "pause": 1.5},
+    {"say": "I will say each affirmation twice. In the quiet after it, say it back, out loud or in your mind.", "mood": "happy", "pause": 1.0},
+    {"say": "If a line doesn't feel true yet, that's okay. Simply let it sit with you for a moment.", "mood": "calm", "pose": "namaste", "pause": 1.5}
+   ]},
+  {"title": "Breathe", "scene": "room_night",
+   "lines": [
+    {"say": "Let's settle in with three gentle breaths.", "mood": "calm", "pose": "namaste", "pause": 1.0},
+    {"say": "Breathe in slowly. One, two, three, four.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 1.5},
+    {"say": "And let the breath leave you, nice and slow.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+    {"say": "Breathe in again, and feel your feet resting on the ground.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 3.0},
+    {"say": "And breathe out.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+    {"say": "One more. Breathe in warmth.", "mood": "calm", "pose": "namaste", "hint": "Breathe in", "pause": 3.0},
+    {"say": "And breathe out anything you are ready to put down.", "mood": "calm", "pose": "namaste", "hint": "Breathe out", "pause": 4.0},
+    {"say": "Beautiful. Let's begin.", "mood": "happy", "pause": 1.5}
+   ]},
+  {"title": "Part 1: Thankful for this year", "scene": "desk", "mood": "happy",
+   "affirmations": [
+    "I am thankful for every day this year has given me.",
+    "I honour the hard moments, because they taught me something.",
+    "I am grateful that I kept going when it was not easy.",
+    "I look back on this year with kindness, not judgement.",
+    "I am thankful for the small wins I almost forgot to celebrate.",
+    "Every season of this year helped me grow.",
+    "I am grateful for the doors that opened, and the ones that closed.",
+    "I appreciate the person I was at the start of this year.",
+    "I am proud of the quiet progress I made.",
+    "I thank myself for showing up, again and again.",
+    "This year gave me memories I will always treasure.",
+    "I carry the good forward, and I let the rest go.",
+    "I close this chapter with a grateful heart."
+   ],
+   "repeat_pause": 6.0},
+  {"title": "Part 2: Everyday gifts", "scene": "cafe", "mood": "happy",
+   "affirmations": [
+    "I am grateful for warm food and a place to rest.",
+    "I notice the gifts hidden in ordinary days.",
+    "I am thankful for laughter, even on tired days.",
+    "I appreciate the friends who check in on me.",
+    "I am grateful for every message that made me smile.",
+    "I give thanks for music, sunlight and fresh air.",
+    "I am thankful for the people who make my world softer.",
+    "My home is a place of comfort, and I am grateful for it.",
+    "I see kindness everywhere I look.",
+    "I am grateful for second chances and new mornings.",
+    "Simple moments bring me real joy.",
+    "I say thank you with my words and with my actions.",
+    "There is always something good, and I choose to find it."
+   ],
+   "repeat_pause": 6.0},
+  {"title": "Part 3: Ready for what's next", "scene": "balcony", "outfit": "kurta_teal", "mood": "calm",
+   "affirmations": [
+    "Gratitude opens my heart to new blessings.",
+    "I am thankful for the good that is already on its way.",
+    "I welcome the new year with hope and an open mind.",
+    "The more I give thanks, the more I notice to be thankful for.",
+    "I am grateful for my dreams, and I trust my path.",
+    "I appreciate my strength, my patience and my growth.",
+    "I am thankful for this moment, exactly as it is.",
+    "I receive good things with ease and a full heart.",
+    "My grateful heart attracts peace and joy.",
+    "I am ready for the beautiful things ahead.",
+    "I step into tomorrow feeling calm and thankful.",
+    "Life is kind to me, and I am kind to life.",
+    "Today and every day, I am grateful to be me."
+   ],
+   "repeat_pause": 6.0},
+  {"title": "Visualise", "scene": "terrace",
+   "lines": [
+    {"say": "Now, breathe gently, and picture a small notebook resting in your hands.", "mood": "calm", "pose": "namaste", "pause": 3.0},
+    {"say": "On its pages are all the good moments from this year. Big ones and tiny ones.", "mood": "calm", "pose": "namaste", "pause": 4.0},
+    {"say": "Turn to one page. Who is there with you? What were you feeling?", "mood": "calm", "pose": "namaste", "pause": 5.0},
+    {"say": "Let that warm feeling spread through your chest, and all the way to your fingertips.", "mood": "happy", "pose": "namaste", "pause": 4.0},
+    {"say": "Now picture a fresh, empty page, waiting for next year's good moments.", "mood": "think", "pose": "think", "pause": 4.0},
+    {"say": "Say quietly to yourself: thank you for what was, and thank you for what is coming.", "mood": "happy", "pose": "namaste", "pause": 3.0}
+   ]},
+  {"title": "Close", "scene": "room_night",
+   "lines": [
+    {"say": "Take one last slow breath, and gently come back to the room.", "mood": "calm", "pose": "namaste", "pause": 2.0},
+    {"say": "Save this session, and return to it whenever your heart needs a reset.", "mood": "happy", "pause": 1.0},
+    {"say": "And if you'd like affirmations written about your own life, type your goal into ManifestAI. It writes them for you, with a five minute daily practice. The link is in the description.", "mood": "happy", "pose": "wave", "pause": 1.0},
+    {"say": "Thank you for spending these minutes with me. See you next time.", "mood": "happy", "pose": "wave", "pause": 2.5}
+   ]}
+ ],
+ "thumb_part": 0
+}
