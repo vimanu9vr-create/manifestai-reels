@@ -1,0 +1,28 @@
+{
+ "name": "reel",
+ "style": "toon",
+ "format": "story",
+ "hook": {
+  "text": "We can build only one SpiceBox feature next. You get to pick."
+ },
+ "beats": [
+  {
+   "text": "Option one: a week of dinners planned, dal with rice, sabzi with roti."
+  },
+  {
+   "text": "Option two: a shopping list that writes itself from what's running low."
+  },
+  {
+   "text": "Option three: one menu that fits everyone's diet and allergies at home."
+  },
+  {
+   "text": "Which one would make your evenings easier? Comment 1, 2 or 3."
+  },
+  {
+   "text": "The one with the most votes gets built first, and we'll show it here."
+  },
+  {
+   "text": "Free early access is open now. Link in bio."
+  }
+ ]
+}

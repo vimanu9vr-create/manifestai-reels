@@ -1,0 +1,33 @@
+{
+ "name": "reel",
+ "title": "YOU PICK\nWHAT WE BUILD",
+ "story": {
+  "moment": "Build in public: SpiceBox can build only one feature next, and the audience gets to vote",
+  "want": "to build the feature that makes Indian evenings easier first",
+  "payoff_shot": 4,
+  "app_turn": 1
+ },
+ "shots": [
+  {"text": "We can build only one SpiceBox feature next. You get to pick.",
+   "scene": "desk", "mood": ["think", "happy"], "pose": "hold",
+   "props": [{"type": "notebook"}], "emph": ["one", "pick"]},
+  {"text": "Option one: a week of dinners planned, dal with rice, sabzi with roti.",
+   "scene": "phone", "mood": "happy", "pose": "down",
+   "props": [{"type": "app", "screen": "plan", "days": [["Mon", "Rajma chawal"], ["Tue", "Aloo gobi + roti"], ["Wed", "Masoor dal + rice"], ["Thu", "Bhindi + roti"]]}], "emph": ["week"]},
+  {"text": "Option two: a shopping list that writes itself from what's running low.",
+   "scene": "street", "mood": ["think", "surprised"], "pose": "phone",
+   "props": [{"type": "card", "label": "OPTION 2", "text": "Shopping list that writes itself"}], "emph": ["shopping"]},
+  {"text": "Option three: one menu that fits everyone's diet and allergies at home.",
+   "scene": "kitchen", "mood": "happy", "pose": "namaste",
+   "props": [{"type": "card", "label": "OPTION 3", "text": "One menu for the whole family"}], "emph": ["everyone's"]},
+  {"text": "Which one would make your evenings easier? Comment 1, 2 or 3.",
+   "scene": "cafe", "mood": ["think", "happy"], "pose": "wave",
+   "props": [{"type": "comment", "text": "1, 2 OR 3?"}], "emph": ["Comment"]},
+  {"text": "The one with the most votes gets built first, and we'll show it here.",
+   "scene": "terrace", "mood": "determined", "pose": "wave",
+   "props": [{"type": "sparkles"}], "emph": ["first"]},
+  {"text": "Free early access is open now. Link in bio.",
+   "scene": "phone", "mood": "happy", "pose": "wave",
+   "props": [{"type": "app", "screen": "cta"}], "emph": ["Free"]}
+ ]
+}
