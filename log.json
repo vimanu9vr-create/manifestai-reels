@@ -3996,5 +3996,89 @@
     "query": "two women friends hugging smiling outdoors"
    }
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "reel-1",
+  "keyword": "lucky girl syndrome",
+  "type": "reel",
+  "folder": "daily/2026-12-17/reel-1",
+  "hook": "This is why lucky girl syndrome actually works.",
+  "reel_format": "one_idea",
+  "format": "b-roll upbeat (build_story + Kokoro af_bella)",
+  "cta": "So say it out loud: I'm the luckiest girl I know.",
+  "duration": 14.8,
+  "instagram_media_id": "17934236799425043",
+  "instagram_url": "https://www.instagram.com/reel/DhB65hticyp/",
+  "youtube_id": "iZwzwT2DaO0",
+  "video_commit": "cd473b5666b12ec6f5ca60d51960503531cdf621",
+  "video_url": "https://raw.githubusercontent.com/vimanu9vr-create/manifestai-reels/cd473b5666b12ec6f5ca60d51960503531cdf621/daily/2026-12-17/reel-1/ManifestAI_2026-12-17_reel-1.mp4",
+  "clips": [
+   {
+    "id": 5974618,
+    "url": "https://www.pexels.com/video/portrait-of-smiley-young-woman-5974618/",
+    "by": "KATRIN  BOLOVTSOVA",
+    "query": "happy woman laughing portrait sunshine",
+    "key": "000"
+   },
+   {
+    "id": 8503164,
+    "url": "https://www.pexels.com/video/a-woman-dipping-and-eating-a-french-fry-8503164/",
+    "by": "Anastasia  Shuraeva",
+    "query": "woman laughing happily with friends outdoors sunny",
+    "key": "001"
+   },
+   {
+    "id": 17160861,
+    "url": "https://www.pexels.com/video/beauty-happy-teen-girl-smiling-in-a-park-with-trees-and-people-in-the-background-girl-touching-his-hair-17160861/",
+    "by": "RYMAK SANTILLÁN",
+    "query": "smiling young woman walking street sunny looking around",
+    "key": "010"
+   },
+   {
+    "id": 8627757,
+    "url": "https://www.pexels.com/video/a-woman-smiling-and-looking-at-the-camera-8627757/",
+    "by": "Pavel Danilyuk",
+    "query": "happy woman finding something surprised smiling",
+    "key": "011"
+   },
+   {
+    "id": 8087194,
+    "url": "https://www.pexels.com/video/three-elderly-women-blowing-out-a-candles-8087194/",
+    "by": "Yaroslav Shuraev",
+    "query": "happy women friends laughing at table summer",
+    "key": "020"
+   },
+   {
+    "id": 20414569,
+    "url": "https://www.pexels.com/video/paz-20414569/",
+    "by": "Marcella Soáres",
+    "query": "woman dancing happy outdoors sunshine",
+    "key": "021"
+   },
+   {
+    "id": 6225467,
+    "url": "https://www.pexels.com/video/woman-blowing-sparkles-6225467/",
+    "by": "RDNE Stock project",
+    "query": "happy woman smiling at camera celebrating confetti",
+    "key": "030"
+   },
+   {
+    "id": 8524230,
+    "url": "https://www.pexels.com/video/a-mother-and-daughter-having-fun-8524230/",
+    "by": "olia danilevich",
+    "query": "happy woman laughing looking at camera sunny park",
+    "key": "031"
+   }
+  ],
+  "viral_ref": {
+   "url": "https://www.youtube.com/watch?v=zfy9zJ-SGRY",
+   "title": "It's Official: I Have Lucky Girl Syndrome",
+   "channel": "Linen & Ink",
+   "views": 27439,
+   "days_old": 2,
+   "copied": "topic (lucky girl syndrome) + 'it's official / it works' framing in the title"
+  },
+  "format_ref": "StikSpire 'This is why your words become your reality' (5.1M, 17 s)"
  }
 ]
