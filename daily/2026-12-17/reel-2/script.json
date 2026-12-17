@@ -1,0 +1,45 @@
+{
+ "name": "ManifestAI_2026-12-17_reel-2",
+ "format": "one_affirmation",
+ "voice": "af_bella",
+ "speed": 1.08,
+ "bright": true,
+ "affirmation": "I don't chase, I attract what's mine",
+ "hook": {
+  "text": "Say this one self love affirmation out loud tonight.",
+  "queries": [
+   "woman laughing looking at camera sunny outdoors",
+   "woman smiling applying makeup mirror bright room"
+  ]
+ },
+ "beats": [
+  {
+   "text": "I don't chase, I attract what's mine.",
+   "queries": [
+    "happy woman dancing sunshine smiling",
+    "woman smiling hair flip sunlight"
+   ]
+  },
+  {
+   "text": "Slower now. I don't chase, I attract what's mine.",
+   "queries": [
+    "woman smiling eyes closed sunlight window",
+    "woman smiling coffee balcony morning"
+   ]
+  },
+  {
+   "text": "And once more, like you know it. I don't chase, I attract what's mine.",
+   "queries": [
+    "woman laughing friends sunny park",
+    "confident woman smiling portrait outdoors"
+   ]
+  },
+  {
+   "text": "Save this, say it tonight, and send it to your best friend.",
+   "queries": [
+    "woman smiling texting phone outdoors sunny",
+    "two women friends laughing hugging outdoors"
+   ]
+  }
+ ]
+}
